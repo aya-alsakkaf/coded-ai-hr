@@ -9,8 +9,8 @@ CODE = "ai-hr"
 BRAND = "CODED · Professionals"
 TOOL_MODE = "ai"
 CLIENT = None                          # CODED only: an open workshop
-DATES = "Tue 17 to Thu 19 November 2026"
-DAYDATE = {1: "Tuesday 17 Nov", 2: "Wednesday 18 Nov", 3: "Thursday 19 Nov"}
+DATES = "Sun 13 to Tue 15 December 2026"
+DAYDATE = {1: "Sunday 13 Dec", 2: "Monday 14 Dec", 3: "Tuesday 15 Dec"}
 HOURS = "09:00-15:00"
 VENUE = "CODED, Alsharekh room, Frontend Campus"
 TOOL = "Copilot"
@@ -252,11 +252,11 @@ class _Forms(dict):
     def __contains__(self, k): return k not in self.HIDDEN and dict.__contains__(self, k)
 
 FORMS = _Forms({
-    "pre":    {"name": "Pre-MAP test", "when": "Day 1 · Tue 17 Nov · 09:10", "slug": "coded-ai-fundamentals-for-hr-map-test-pre-day-1",
-               "url": PORTAL + "coded-ai-fundamentals-for-hr-map-test-pre-day-1", "id": "57d00a52-7a47-47e3-be99-0632b171174e"},
-    "post":   {"name": "Post-MAP test and final survey", "when": "Day 3 · Thu 19 Nov · 14:20", "slug": "coded-ai-fundamentals-for-hr-map-test-post-day-3",
-               "url": PORTAL + "coded-ai-fundamentals-for-hr-map-test-post-day-3", "id": "310d6449-0665-4781-b5bc-f2c10c07b263"},
-    "survey": {"name": "Final satisfaction survey", "when": "Day 3 · Thu 19 Nov · 14:30", "slug": "coded-ai-fundamentals-for-hr-final-satisfaction-survey",
+    "pre":    {"name": "Pre-MAP test", "when": "Day 1 · Sun 13 Dec · 09:10", "slug": "coded-ai-fundamentals-for-hr-dec-2026-map-test-pre-day-1",
+               "url": PORTAL + "coded-ai-fundamentals-for-hr-dec-2026-map-test-pre-day-1", "id": "e31ee46f-6c5b-41e5-b83c-1e48550dad4b"},
+    "post":   {"name": "Post-MAP test and final survey", "when": "Day 3 · Tue 15 Dec · 14:20", "slug": "coded-ai-fundamentals-for-hr-dec-2026-map-test-post-day-3",
+               "url": PORTAL + "coded-ai-fundamentals-for-hr-dec-2026-map-test-post-day-3", "id": "e5b0fc7e-5816-47a8-872b-8787df1bdb96"},
+    "survey": {"name": "Final satisfaction survey", "when": "Day 3 · Tue 15 Dec · 14:30", "slug": "coded-ai-fundamentals-for-hr-final-satisfaction-survey",
                "url": PORTAL + "coded-ai-fundamentals-for-hr-final-satisfaction-survey", "id": "b84d43f1-d405-42f7-8ba0-d4f0c5e2183c"},
 })
 MAP_MIN = 10
@@ -314,8 +314,8 @@ RUNBOOK_PREFLIGHT = ["Sign in to Microsoft 365 Copilot on the presenting laptop 
                      "Copy today's sample files to the presenting laptop and to a USB stick.",
                      "Test the projector with the deck at full screen (F). Open the backup results for today on your own screen, in case Copilot is slow."]
 FACILITATOR = [
- ("open", "Before Day 1", "confirm by Sunday 15 November", [("ul", [
-    "The three portal surveys are linked to cohort AIFHR-Nov/Nov-26. The QR codes on the slides open them.",
+ ("open", "Before Day 1", "confirm by Thursday 10 December", [("ul", [
+    "The two portal forms (pre-MAP, and post-MAP with the final survey) are linked to cohort AIFHR-Dec/Dec-26. The QR codes on the slides open them.",
     "Send the joining note: bring a laptop signed in to Microsoft 365 with Copilot, charged, and know your password.",
     "Ask participants to check the label under their name on the Microsoft 365 home page before Day 1: Copilot Chat (Basic), M365 Copilot (Basic) or M365 Copilot (Premium).",
     "Keep 5 backup laptops with working accounts. Past Copilot rooms had uneven licenses and hit daily limits on Day 2."])]),
@@ -617,7 +617,7 @@ LABS = {
 # ------------------------------------------------------------------ portal survey words (Arabic; surveys.py builds the payloads)
 SURVEY = {
  "program": "the CODED Professionals open workshop", "program_ar": "أساسيات الذكاء الاصطناعي للموارد البشرية",
- "client": "", "cohort": "AIFHR-Nov/Nov-26", "subtitle": {"en": "CODED Professionals", "ar": "CODED للمحترفين"},
+ "client": "", "cohort": "AIFHR-Dec/Dec-26", "subtitle": {"en": "CODED Professionals", "ar": "CODED للمحترفين"},
  "folder": "a8f8146d-144f-47ed-9121-ef8e437f2f11", "name_prefix": "CODED ·", "note": "", "test_min": 10,
  "dept_label": ("Your company", "اسم الشركة"),
  "confidence_ar": ["أستطيع أن أشرح كيف يُنتج Copilot إجابته، وما الذي يمكنه رؤيته، ولماذا أتحقق منها.",

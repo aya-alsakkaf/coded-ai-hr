@@ -6,7 +6,7 @@ H = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [os.path.join(H, "..", "kit"), os.path.join(H, "..", "build")]
 import content as C
 L = lambda en, ar: {"en": en, "ar": ar}
-DATES = {1: "Tue 17 Nov 2026", 2: "Wed 18 Nov 2026", 3: "Thu 19 Nov 2026"}
+DATES = {1: "Sun 13 Dec 2026", 2: "Mon 14 Dec 2026", 3: "Tue 15 Dec 2026"}
 TITLES = {d: C.DAYS[d]["title"] for d in (1, 2, 3)}
 INTRO_EN = " It is not graded: it shows us how much you learned in the workshop."
 INTRO_AR = " لا يُحتسب هذا الاختبار في أي تقييم: إنه يبيّن لنا مقدار ما تعلّمته في ورشة العمل."
@@ -34,13 +34,13 @@ def mapfix(name, sitting):
     u = p["_update"]["brandingTitle"]
     u["en"] = u["en"].replace("MAP Test PRE", "MAP Test: PRE").replace("MAP Test POST", "MAP Test: POST")
     days = " · ".join(f"Day {d} ({DATES[d]}): {TITLES[d]}" for d in (1, 2, 3))
-    p["description"] = (f"MAP Skills Test for the CODED Professionals open workshop \"{C.TITLE}\", 3 days, 17 to 19 November 2026, 09:00 to 15:00, CODED, Alsharekh room. "
+    p["description"] = (f"MAP Skills Test for the CODED Professionals open workshop \"{C.TITLE}\", 3 days, 13 to 15 December 2026, 09:00 to 15:00, CODED, Alsharekh room. "
                         f"{days}. {sitting} Part 1: {len(C.CONFIDENCE)} confidence self-ratings (never scored). Part 2: {len(C.MAP)} knowledge questions (" + ", ".join(f"Day {d}: {sum(1 for q in C.MAP if q['day'] == d)}" for d in (1, 2, 3)) + "). "
                         f"About 10 minutes. Not graded. Answer key: {C.MAP_KEY}.")
     save(name, p)
 
-mapfix("pre", "PRE sitting: Day 1, Tue 17 Nov, 09:10, before teaching. The POST sitting (Day 3, Thu 19 Nov, 14:20) has the identical questions.")
-mapfix("post", "POST sitting: Day 3, Thu 19 Nov, 14:20, before the final satisfaction survey. The PRE sitting (Day 1, Tue 17 Nov, 09:10) has the identical questions.")
+mapfix("pre", "PRE sitting: Day 1, Sun 13 Dec, 09:10, before teaching. The POST sitting (Day 3, Tue 15 Dec, 14:20) has the identical questions.")
+mapfix("post", "POST sitting: Day 3, Tue 15 Dec, 14:20, before the final satisfaction survey. The PRE sitting (Day 1, Sun 13 Dec, 09:10) has the identical questions.")
 
 # final survey: open-workshop ids, the two Copilot items, the 0 to 10 item, and the word "workshop" (feminine Arabic: ورشة العمل)
 p = load("final")
@@ -75,7 +75,7 @@ for q in [q for q in p["questions"] if q["id"] not in EXTRA]:
     if q["id"] == "q_11": out.append(EXTRA["q_nps"])
 for i, q in enumerate(out): q["order"] = i
 p["questions"] = out
-p["description"] = (f"End-of-workshop satisfaction survey for the CODED Professionals open workshop \"{C.TITLE}\", 3 days (17 to 19 November 2026, CODED, Alsharekh room). "
+p["description"] = (f"End-of-workshop satisfaction survey for the CODED Professionals open workshop \"{C.TITLE}\", 3 days (13 to 15 December 2026, CODED, Alsharekh room). "
                     "Taken at the end of Day 3 after the POST MAP test, about 5 minutes. Same 6-point agreement scale as other CODED programs (1 = Strongly disagree ... 6 = Strongly agree). Bilingual EN/AR.")
 save("final", p)
 print("patched: pre", len(load("pre")["questions"]), "· post", len(load("post")["questions"]), "· final", len(out), "questions")

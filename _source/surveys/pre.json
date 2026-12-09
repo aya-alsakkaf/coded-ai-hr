@@ -1,6 +1,6 @@
 {
  "name": "CODED · AI Fundamentals for HR: MAP Test PRE (Day 1)",
- "description": "MAP Skills Test for the CODED Professionals open workshop \"AI Fundamentals for HR\", 3 days, 17 to 19 November 2026, 09:00 to 15:00, CODED, Alsharekh room. Day 1 (Tue 17 Nov 2026): Copilot Foundations for HR Documents and Communication · Day 2 (Wed 18 Nov 2026): Meetings, Reporting and Presentations · Day 3 (Thu 19 Nov 2026): HR Agents, Workflows and an Introduction to Power Automate. PRE sitting: Day 1, Tue 17 Nov, 09:10, before teaching. The POST sitting (Day 3, Thu 19 Nov, 14:20) has the identical questions. Part 1: 6 confidence self-ratings (never scored). Part 2: 14 knowledge questions (Day 1: 6, Day 2: 4, Day 3: 4). About 10 minutes. Not graded. Answer key: 1 b · 2 c · 3 c · 4 d · 5 a · 6 c · 7 a · 8 b · 9 d · 10 d · 11 b · 12 b · 13 d · 14 c.",
+ "description": "MAP Skills Test for the CODED Professionals open workshop \"AI Fundamentals for HR\", 3 days, 13 to 15 December 2026, 09:00 to 15:00, CODED, Alsharekh room. Day 1 (Sun 13 Dec 2026): Copilot Foundations for HR Documents and Communication · Day 2 (Mon 14 Dec 2026): Meetings, Reporting and Presentations · Day 3 (Tue 15 Dec 2026): HR Agents, Workflows and an Introduction to Power Automate. PRE sitting: Day 1, Sun 13 Dec, 09:10, before teaching. The POST sitting (Day 3, Tue 15 Dec, 14:20) has the identical questions. Part 1: 6 confidence self-ratings (never scored). Part 2: 14 knowledge questions (Day 1: 6, Day 2: 4, Day 3: 4). About 10 minutes. Not graded. Answer key: 1 b · 2 c · 3 c · 4 d · 5 a · 6 c · 7 a · 8 b · 9 d · 10 d · 11 b · 12 b · 13 d · 14 c.",
  "audience": "teacher_student",
  "isAnonymous": false,
  "folderId": "a8f8146d-144f-47ed-9121-ef8e437f2f11",
@@ -890,7 +890,7 @@
    "ar": "CODED للمحترفين"
   },
   "clientName": "",
-  "cohortName": "AIFHR-Nov/Nov-26",
-  "slug": "coded-ai-fundamentals-for-hr-map-test-pre-day-1"
+  "cohortName": "AIFHR-Dec/Dec-26",
+  "slug": "coded-ai-fundamentals-for-hr-dec-2026-map-test-pre-day-1"
  }
 }

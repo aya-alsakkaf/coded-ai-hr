@@ -925,7 +925,7 @@
 "flat": "8 min. · Expect: Most entries miss the Check column at first. · Say: “Eight minutes. Save your two best requests from today. Then read one aloud to your neighbor: could they use it without asking you anything? (Start the timer.)”"
 },
 {
-"say": "Now that you have used it, here is the map of where Copilot lives. Today: Chat, Word and Outlook. Tomorrow: Excel and PowerPoint. On Thursday you build an agent, and I show you Power Automate. The checklist works in all of them.",
+"say": "Now that you have used it, here is the map of where Copilot lives. Today: Chat, Word and Outlook. Tomorrow: Excel and PowerPoint. On Tuesday you build an agent, and I show you Power Automate. The checklist works in all of them.",
 "do": null,
 "expect": null,
 "silent": null,
@@ -935,7 +935,7 @@
 "t": "b5",
 "k": "list",
 "h": "One checklist, many seats.",
-"flat": "Say: “Now that you have used it, here is the map of where Copilot lives. Today: Chat, Word and Outlook. Tomorrow: Excel and PowerPoint. On Thursday you build an agent, and I show you Power Automate. The checklist works in all of them.”"
+"flat": "Say: “Now that you have used it, here is the map of where Copilot lives. Today: Chat, Word and Outlook. Tomorrow: Excel and PowerPoint. On Tuesday you build an agent, and I show you Power Automate. The checklist works in all of them.”"
 },
 {
 "say": "If you read Microsoft's own guidance, you will see four words: goal, context, source, expectations. Same idea, grouped differently. Use whichever you remember.",

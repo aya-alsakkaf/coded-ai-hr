@@ -1,7 +1,8 @@
 # AI Fundamentals for HR
 
 The workshop site for **AI Fundamentals for HR**, a three-day CODED Professionals open workshop on Microsoft Copilot for HR teams.
-Tue 17 to Thu 19 November 2026, 09:00-15:00, CODED, Alsharekh room, Frontend Campus. Trainer: Aya. Cohort: AIFHR-Nov/Nov-26.
+Cohort 2: Sun 13 to Tue 15 December 2026, 09:00-15:00, CODED, Alsharekh room, Frontend Campus. Trainer: Aya. Cohort: AIFHR-Dec/Dec-26.
+Cohort 1 (AIFHR-Nov/Nov-26) ran Tue 17 to Thu 19 November 2026 with the same content; its portal forms are listed at the end.
 
 Live site: https://coded-ai-hr.vercel.app
 
@@ -26,9 +27,10 @@ The 31 fictional sample files (Mutla Oil Company) are served from the site root,
 
 | Short link | Form | When |
 | --- | --- | --- |
-| `/pre` | [Pre-MAP test](https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-map-test-pre-day-1) | Day 1 · Tue 17 Nov · 09:10 |
-| `/post` | [Post-MAP test](https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-map-test-post-day-3) | Day 3 · Thu 19 Nov · 14:20 |
-| `/survey` | [Final satisfaction survey](https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-final-satisfaction-survey) | Day 3 · Thu 19 Nov · 14:30 |
+| `/pre` | [Pre-MAP test](https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-dec-2026-map-test-pre-day-1) | Day 1 · Sun 13 Dec · 09:10 |
+| `/post` and `/survey` | [Post-MAP test and final survey](https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-dec-2026-map-test-post-day-3) (one form) | Day 3 · Tue 15 Dec · 14:20 |
+
+Cohort 1 forms (closed cohort, kept for its results): [pre](https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-map-test-pre-day-1) (57d00a52), [post and final survey](https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-map-test-post-day-3) (310d6449).
 
 ## Build
 

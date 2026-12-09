@@ -11,12 +11,12 @@
   },
   {
    "source": "/pre",
-   "destination": "https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-map-test-pre-day-1",
+   "destination": "https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-dec-2026-map-test-pre-day-1",
    "permanent": false
   },
   {
    "source": "/post",
-   "destination": "https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-map-test-post-day-3",
+   "destination": "https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-dec-2026-map-test-post-day-3",
    "permanent": false
   },
   {
@@ -186,7 +186,7 @@
   },
   {
    "source": "/survey",
-   "destination": "https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-map-test-post-day-3",
+   "destination": "https://platform.joincoded.com/sv/coded-ai-fundamentals-for-hr-dec-2026-map-test-post-day-3",
    "permanent": false
   }
  ],

@@ -1,6 +1,6 @@
 # Class plan: AI Fundamentals for HR
 
-Tue 17 to Thu 19 November 2026 · 09:00-15:00 · CODED, Alsharekh room, Frontend Campus
+Sun 13 to Tue 15 December 2026 · 09:00-15:00 · CODED, Alsharekh room, Frontend Campus
 
 Generated from the kit (`_source/kit/content.py` and `content_demos.py`) by `_source/class_plan.py`. Do not edit by hand.
 

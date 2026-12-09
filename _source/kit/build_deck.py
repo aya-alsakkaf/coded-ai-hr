@@ -432,7 +432,7 @@ def day1():
          "<b>Agent Builder:</b> an agent with your instructions and approved files (Day 3).", "<b>Power Automate:</b> a flow that runs on its own when something happens (a Day 3 demo)."],
         "The request matters more than the seat.",
         n=N(say="Now that you have used it, here is the map of where Copilot lives. Today: Chat, Word and Outlook. Tomorrow: Excel and PowerPoint. "
-                "On Thursday you build an agent, and I show you Power Automate. The checklist works in all of them.")))
+                "On Tuesday you build an agent, and I show you Power Automate. The checklist works in all of them.")))
     s.append(tslide("b5gcse", "b5", "Microsoft's words", "The same idea, <span class=\"hl\">in Microsoft's words.</span>", ["Microsoft says", "Our checklist"],
         [[a, b] for a, b in D.GCSE], "Use whichever words you remember. Give Copilot all of it.",
         n=N(say="If you read Microsoft's own guidance, you will see four words: goal, context, source, expectations. Same idea, grouped differently. Use whichever you remember.")))
@@ -937,7 +937,7 @@ def day3():
         "Show your agent's best test, or the biggest problem in your map and who still decides.", 15,
         n=N(time="14:05-14:20", do="(Go round the room fast. Keep to one minute each.)", say="One minute each. I will start with mine, so you can see how short it is.",
             silent="Share your own example first: the training request map, the printing step, and the manager who still approves.")))
-    s.append(mapslide("e7map", "e7", "after", n=N(more=["One code now: the test and the final survey are one form (19 Nov). Ignore any note about a second code.",
+    s.append(mapslide("e7map", "e7", "after", n=N(more=["One code: the test and the final survey are one form. Ignore any note about a second code.",
                                                         "The form is about 15 minutes: Parts 1 and 2 are the test, Part 3 is the feedback."])))
     s.append(wrap("w3", "close", "Build it. Test it. <span class=\"hl\">Improve the process.</span>",
         [(1, "You built", "A scheduled request, a better request with Prompt Coach, and a tested Onboarding Buddy."), (2, "You saw", "Three flows: an approval, a weekly AI brief and a scored quotation. A person decides in each one."),

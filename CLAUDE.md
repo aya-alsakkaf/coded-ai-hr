@@ -1,7 +1,8 @@
 # CLAUDE.md
 
 AI Fundamentals for HR: a three-day CODED Professionals open workshop on Microsoft Copilot (and a Power Automate demo) for HR teams
-(Tue 17 to Thu 19 November 2026, 09:00-15:00, CODED, Alsharekh room, Frontend Campus). Cohort AIFHR-Nov/Nov-26.
+(Cohort 2: Sun 13 to Tue 15 December 2026, 09:00-15:00, CODED, Alsharekh room, Frontend Campus). Cohort AIFHR-Dec/Dec-26.
+Cohort 1 (AIFHR-Nov/Nov-26) ran 17 to 19 November 2026. See Decision 43.
 
 ## How this repo works
 
@@ -156,4 +157,9 @@ AI Fundamentals for HR: a three-day CODED Professionals open workshop on Microso
     checks, so the slides, pages and validator show one QR code (the POST form, now "Post-MAP test and final survey"); REDIRECTS
     sends /survey to the POST form; MAP_LEDE explains the one form. The repo's payloads post.json and final.json are still the two
     separate forms: do not push them to the portal.
-
+43. 9 Dec 2026 (Aya): cohort 2, AIFHR-Dec/Dec-26, Sun 13 to Tue 15 Dec 2026, 09:00-15:00, Alsharekh, same content. DATES, DAYDATE,
+    the trainer checklist and SURVEY cohort changed; "On Thursday" in the Day 1 notes is now "On Tuesday". New portal forms, copied
+    from cohort 1 with the same questions and published: PRE e31ee46f (slug coded-ai-fundamentals-for-hr-dec-2026-map-test-pre-day-1)
+    and POST + final survey e5b0fc7e (slug coded-ai-fundamentals-for-hr-dec-2026-map-test-post-day-3), both tagged AIFHR-Dec/Dec-26,
+    viewers as in Decision 30. FORMS points at them; /pre, /post and /survey redirect to them. Cohort 1 forms (57d00a52, 310d6449,
+    b84d43f1) keep their results and are no longer linked. The fictional practice data keeps its November dates.

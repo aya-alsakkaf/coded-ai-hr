@@ -1,5 +1,12 @@
 # Changelog
 
+## 9 December 2026 · Cohort 2: Sun 13 to Tue 15 December
+
+- Same content as cohort 1. The site, decks, day pages and trainer pages show Sunday 13, Monday 14 and Tuesday 15 December 2026,
+  09:00-15:00, CODED, Alsharekh room. Cohort AIFHR-Dec/Dec-26.
+- New portal forms for cohort 2 (same questions): the pre-MAP test, and the post-MAP test with the final survey in one form. The QR
+  codes and /pre, /post, /survey open them. Cohort 1 results stay in its own forms.
+
 ## 19 November 2026 · Day 3: one QR code for the post-MAP test and the final survey
 
 - The portal's POST form now holds the test and the final survey: Parts 1 and 2 are the test, Part 3 is the feedback. The 6
