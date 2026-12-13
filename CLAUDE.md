@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 AI Fundamentals for HR: a three-day CODED Professionals open workshop on Microsoft Copilot (and a Power Automate demo) for HR teams
-(Cohort 2: Sun 13 to Tue 15 December 2026, 09:00-15:00, CODED, Alsharekh room, Frontend Campus). Cohort AIFHR-Dec/Dec-26.
+(Cohort 2: Sun 13 to Tue 15 December 2026, 09:00-14:00, CODED, Alsharekh room, Frontend Campus). Cohort AIFHR-Dec/Dec-26.
 Cohort 1 (AIFHR-Nov/Nov-26) ran 17 to 19 November 2026. See Decision 43.
 
 ## How this repo works
@@ -163,3 +163,6 @@ Cohort 1 (AIFHR-Nov/Nov-26) ran 17 to 19 November 2026. See Decision 43.
     and POST + final survey e5b0fc7e (slug coded-ai-fundamentals-for-hr-dec-2026-map-test-post-day-3), both tagged AIFHR-Dec/Dec-26,
     viewers as in Decision 30. FORMS points at them; /pre, /post and /survey redirect to them. Cohort 1 forms (57d00a52, 310d6449,
     b84d43f1) keep their results and are no longer linked. The fictional practice data keeps its November dates.
+44. 13 Dec 2026, morning of Day 1 (Aya): cohort 2 runs 09:00-14:00. Only `HOURS` changed (headers, day pages, decks, lesson
+    plan, class plan). The run of show, block times, segments and slide-note times still follow the 09:00-15:00 plan; Aya runs
+    the clock live. Content, MAP and surveys did not change.

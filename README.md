@@ -1,7 +1,7 @@
 # AI Fundamentals for HR
 
 The workshop site for **AI Fundamentals for HR**, a three-day CODED Professionals open workshop on Microsoft Copilot for HR teams.
-Cohort 2: Sun 13 to Tue 15 December 2026, 09:00-15:00, CODED, Alsharekh room, Frontend Campus. Trainer: Aya. Cohort: AIFHR-Dec/Dec-26.
+Cohort 2: Sun 13 to Tue 15 December 2026, 09:00-14:00, CODED, Alsharekh room, Frontend Campus. Trainer: Aya. Cohort: AIFHR-Dec/Dec-26.
 Cohort 1 (AIFHR-Nov/Nov-26) ran Tue 17 to Thu 19 November 2026 with the same content; its portal forms are listed at the end.
 
 Live site: https://coded-ai-hr.vercel.app

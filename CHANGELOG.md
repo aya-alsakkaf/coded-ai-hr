@@ -1,5 +1,10 @@
 # Changelog
 
+## 13 December 2026 · Cohort 2 runs 09:00-14:00
+
+- The site, decks, day pages and trainer pages show 09:00-14:00. The run of show and slide times did not change: the trainer
+  runs the clock live. Same content, same forms.
+
 ## 9 December 2026 · Cohort 2: Sun 13 to Tue 15 December
 
 - Same content as cohort 1. The site, decks, day pages and trainer pages show Sunday 13, Monday 14 and Tuesday 15 December 2026,
