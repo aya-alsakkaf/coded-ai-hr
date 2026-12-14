@@ -43,12 +43,11 @@ Clear meetings, checked figures, safe data.
 | 10:45-11:00 | Break |  |
 | 11:00-11:35 | Block 3 · Excel: figures you can check | A control total, a chart, payroll or cleaning data · Tasks 2.5 and 2.6 |
 | 11:35-12:15 | Lunch and Dhuhr prayer |  |
-| 12:15-13:20 | Block 4 · Microsoft Forms: find the training needs | Requirements first, a form with Copilot, then the answers in Excel or Forms · Tasks 2.7, 2.8 and 2.9 |
-| 13:20-13:35 | Break |  |
-| 13:35-14:20 | Block 5 · PowerPoint: present what you found | From a prompt, from your findings, fix a messy deck · Tasks 2.10 and 2.11 |
-| 14:20-14:50 | Block 6 · Protecting employee data | Green, amber, red; redact, then ask · Task 2.12 |
-| 14:50-15:00 | Which app for which job, and wrap | Outlook, Teams, Excel, Forms, PowerPoint |
-| 15:00-16:05 | Extra · Copilot Notebooks: your policies in one place | If time allows. Build a notebook from three policies, then answer three employees from it · Tasks 2.13 and 2.14 |
+| 12:15-13:00 | Block 4 · PowerPoint: build and check a deck | From a prompt, from the Q3 HR report, fix a messy deck · Tasks 2.7 and 2.8 |
+| 13:00-13:30 | Block 5 · Protecting employee data | Green, amber, red; redact, then ask · Task 2.9 |
+| 13:30-13:40 | Which app for which job, and wrap | Outlook, Teams, Excel, PowerPoint |
+| 13:40-14:45 | Extra · Microsoft Forms: find the training needs | If time allows. Requirements first, a form with Copilot, then the answers in Excel or Forms · Tasks 2.10, 2.11 and 2.12 |
+| 14:45-15:50 | Extra · Copilot Notebooks: your policies in one place | If time allows. Build a notebook from three policies, then answer three employees from it · Tasks 2.13 and 2.14 |
 
 **Tasks**
 
@@ -60,14 +59,14 @@ Clear meetings, checked figures, safe data.
 | Task 2.4 | Your track's message | 10 | on your own | mutla-case-je-reevaluation-request.docx, mutla-case-compensation-allowance-update.docx, mutla-case-manpower-new-section.docx, mutla-case-personnel-attendance-change.docx, mutla-case-ld-training-requests.docx | The right reader, the facts as written, nothing promised. |
 | Task 2.5 | Training requests: find the duplicates | 12 | in pairs | mutla-hr-trackers-q3-2026.xlsx | Too high: look for duplicates. Then check them yourself. |
 | Task 2.6 | Payroll, or clean and chart | 12 | in pairs | mutla-payroll-check-oct-nov-2026.xlsx, mutla-overtime-export-oct-2026.xlsx | Clean it, count it, check it against a reference. Never fix a number yourself. |
-| Task 2.7 | Brainstorm the requirements | 12 | in pairs | mutla-training-needs-brief-2027.docx | Every question serves a decision. Nothing asks about one person. |
-| Task 2.8 | Build your form | 15 | on your own | mutla-training-needs-brief-2027.docx | The form matches the plan. Nothing extra, nothing personal. |
-| Task 2.9 | Analyze the 2027 responses | 15 | in pairs | mutla-training-needs-responses-2027.xlsx | Clean, then count. Personal comments never travel. |
-| Task 2.10 | From a prompt, then from your findings | 12 | on your own | mutla-training-needs-responses-2027.xlsx | Every number on a slide matches the findings. |
-| Task 2.11 | Fix a messy deck, or build your own | 18 | on your own | mutla-q3-hr-update-messy.pptx, mutla-case-je-reevaluation-request.docx, mutla-case-compensation-allowance-update.docx, mutla-case-manpower-new-section.docx, mutla-case-personnel-attendance-change.docx, mutla-case-ld-training-requests.docx | Fix in rounds. Check every number after each round. |
+| Task 2.7 | From a prompt, then from the Q3 HR report | 12 | on your own | mutla-hr-quarterly-report-q3-2026.docx | Every number on a slide matches the report. |
+| Task 2.8 | Fix a messy deck, or build your own | 18 | on your own | mutla-q3-hr-update-messy.pptx, mutla-case-je-reevaluation-request.docx, mutla-case-compensation-allowance-update.docx, mutla-case-manpower-new-section.docx, mutla-case-personnel-attendance-change.docx, mutla-case-ld-training-requests.docx | Fix in rounds. Check every number after each round. |
+| Task 2.9 | Redact a case note | 11 | on your own | mutla-case-note-unredacted.docx | Replace names with roles. Remove IDs, numbers, salaries and medical details. |
+| Task 2.10 | Brainstorm the requirements | 12 | in pairs | mutla-training-needs-brief-2027.docx | Every question serves a decision. Nothing asks about one person. |
+| Task 2.11 | Build your form | 15 | on your own | mutla-training-needs-brief-2027.docx | The form matches the plan. Nothing extra, nothing personal. |
+| Task 2.12 | Analyze the 2027 responses | 15 | in pairs | mutla-training-needs-responses-2027.xlsx | Clean, then count. Personal comments never travel. |
 | Task 2.13 | Build your HR policy notebook | 22 | on your own | mutla-leave-policy-2026.docx, mutla-attendance-rules-2026.docx, mutla-training-policy-2026.docx | Set it up once. Check every answer against its file. |
 | Task 2.14 | Answer three employees from your notebook | 20 | on your own |  | A good answer names its source. A good notebook says when it does not know. |
-| Task 2.12 | Redact a case note | 11 | on your own | mutla-case-note-unredacted.docx | Replace names with roles. Remove IDs, numbers, salaries and medical details. |
 
 ## Day 3: HR Agents, Workflows and an Introduction to Power Automate
 

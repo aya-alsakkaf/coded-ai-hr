@@ -38,7 +38,7 @@ assert len(ALL_FILES) == len(set(ALL_FILES))
 FILE_ABOUT = {
  F["leave"]: ("Mutla's approved leave policy: annual, emergency, sick and Hajj leave, and carry-over.", "Every employee; Personnel answers questions from it.", "Day 1 demos and Task 1.1, the optional Notebooks extra on Day 2, and the HR assistant's knowledge on Day 3."),
  F["answer"]: ("An answer Copilot wrote to an employee's leave questions. Nobody has checked it yet.", "Personnel, before the answer is sent.", "Task 1.1: check it against the leave policy."),
- F["case"]: ("An Employee Relations case note about a phased return to work. It still has personal details in it.", "Employee Relations and Personnel.", "Task 2.12: remove the personal details before anything goes to Copilot."),
+ F["case"]: ("An Employee Relations case note about a phased return to work. It still has personal details in it.", "Employee Relations and Personnel.", "Task 2.9: remove the personal details before anything goes to Copilot."),
  F["oldjd"]: ("An old job description from 2019, in the old format.", "Job Evaluation, as background only.", "Background only: an example of the old style. Do not copy from it."),
  F["tpl"]: ("The approved 2026 job description template: the headings, in order, and the rules.", "Everyone who writes a job description.", "Demo 1.0 and Task 3.4."),
  F["roles"]: ("The approved duties for one role in each HR unit. The source for every job description.", "Job Evaluation and line managers.", "Demo 1.0."),
@@ -54,12 +54,12 @@ FILE_ABOUT = {
  F["trackers"]: ("The Q3 HR trackers exported from the HR system: training requests, manpower and control totals.", "L&D and Manpower, before the quarterly report.", "Demo 2.5 and Task 2.5."),
  F["payroll"]: ("October and November payroll for one payroll group, and the list of approved changes for November.", "Compensation and Personnel, before the bank file is sent.", "Task 2.6, option A."),
  F["overtime"]: (f"The {D.OT_MONTH} overtime claims as the time and attendance system exported them, before anyone cleaned them, and the approved totals.", "Personnel and Administration checks it; Compensation pays from it.", "Task 2.6, option B: clean it, chart it, check it."),
- F["brief"]: ("A one-page brief on the new attendance rules for line managers, with the pilot result.", "Line managers and the Head of HR.", "Demos 2.10 and 2.11."),
+ F["brief"]: ("A one-page brief on the new attendance rules for line managers, with the pilot result.", "Line managers and the Head of HR.", "Demos 2.7 and 2.8."),
  F["otmemo"]: ("A Production Superintendent's first draft of a memo to staff about overtime, and the approved overtime rules.", "Personnel checks it before it goes to staff.", "Extra practice: rewrite it in plain English for staff. The approved rules at the end win."),
- F["q3report"]: ("The HR quarterly report for July to September 2026: people, recruitment, attendance, training, pay and risks.", "The HR Director, then the Management Committee.", "Extra practice: summarize it in five bullets with section numbers."),
- F["tnbrief"]: ("The Head of L&D's brief for the 2027 training needs survey: the decisions L&D must make, the rules for the form, the units and the course list.", "Learning and Development, before the survey opens on " + D.TNS["open"] + ".", "Demos 2.7 and 2.8, Tasks 2.7 and 2.8: requirements first, then the form."),
- F["tnresp"]: (f"A practice export of the 2027 training needs survey, as Microsoft Forms gives it when the survey closes: {len(D.TN_EXPORT)} answers from line managers, and the list of managers invited.", "Learning and Development, before the 2027 training plan.", "Demo 2.9 and Task 2.9: clean, count and check the results. Your findings feed Task 2.10."),
- F["messydeck"]: ("A nine-slide Q3 HR update that someone made in a hurry: too much text, repeated slides, a wrong number and personal data.", "It was meant for the Management Committee.", "Task 2.11, option A: fix it."),
+ F["q3report"]: ("The HR quarterly report for July to September 2026: people, recruitment, attendance, training, pay and risks.", "The HR Director, then the Management Committee.", "Task 2.7: five slides from it. Extra practice: summarize it in five bullets with section numbers."),
+ F["tnbrief"]: ("The Head of L&D's brief for the 2027 training needs survey: the decisions L&D must make, the rules for the form, the units and the course list.", "Learning and Development, before the survey opens on " + D.TNS["open"] + ".", "Demos 2.10 and 2.11, Tasks 2.10 and 2.11: requirements first, then the form."),
+ F["tnresp"]: (f"A practice export of the 2027 training needs survey, as Microsoft Forms gives it when the survey closes: {len(D.TN_EXPORT)} answers from line managers, and the list of managers invited.", "Learning and Development, before the 2027 training plan.", "The Forms extra, Demo 2.12 and Task 2.12: clean, count and check the results."),
+ F["messydeck"]: ("A nine-slide Q3 HR update that someone made in a hurry: too much text, repeated slides, a wrong number and personal data.", "It was meant for the Management Committee.", "Task 2.8, option A: fix it."),
  F["stories"]: ("Five short stories of how HR work is done today, one for each HR unit.", "You, to practice mapping a process.", "Demo 3.6 and Tasks 3.6 and 3.7."),
  F["maptpl"]: ("An empty table for a process map: step, who, in, out, wait, problem.", "You, to map a process.", "Tasks 3.6 and 3.7."),
  F["card"]: ("An empty card for an improved workflow: trigger, inputs, steps, approvals, what you removed.", "You, to plan a better process.", "Task 3.8 (optional)."),
@@ -76,7 +76,7 @@ FILE_ABOUT = {
  F["hireguide"]: ("Mutla's hiring guide: our tone, the inclusive language rules, the competency framework and how to run a structured interview.", "Hiring managers and Personnel and Administration.", "Task 3.4 (optional): the JD and Interview Generator's knowledge."),
  F["catchbank"]: ("Eight requests that were tested in class, ready to copy.", "Anyone who missed a task or wants a model.", "Catch-up file for every day."),
 }
-for _k, _n in D.TRACKS: FILE_ABOUT[D.CASES[_k]["file"]] = (f"The {_n} case: {D.CASES[_k]['title'].lower()}. The facts, the people, the meeting and the open question.", f"{_n}.", "Tasks 2.1, 2.4 and 2.11.")
+for _k, _n in D.TRACKS: FILE_ABOUT[D.CASES[_k]["file"]] = (f"The {_n} case: {D.CASES[_k]['title'].lower()}. The facts, the people, the meeting and the open question.", f"{_n}.", "Tasks 2.1, 2.4 and 2.8.")
 assert set(FILE_ABOUT) == set(ALL_FILES), set(ALL_FILES) ^ set(FILE_ABOUT)
 BOX_FILES = [F["case"], F["transcript"], F["trackers"], F["payroll"], F["overtime"], F["tnbrief"], F["tnresp"], F["otmemo"], F["q3report"], F["messydeck"],
              F["stories"], F["maptpl"], F["card"], F["palog"], F["catchbank"]] + CASE_FILES
@@ -87,7 +87,7 @@ def about(f): return f"{f}: {FILE_ABOUT[f][0]}"
 BLOCK = {1: (1, "Opener"), 2: (1, "Block 1 · How Copilot works"), 3: (1, "Block 2 · A clear prompt"),
          5: (1, "Block 3 · Word, then Outlook"),
          6: (2, "Block 1 · Prepare and recap"), 7: (2, "Block 2 · Outlook follow-ups"), 8: (2, "Block 3 · Excel: check figures"),
-         9: (2, "Block 4 · Forms: training needs"), 10: (2, "Block 5 · PowerPoint"), 11: (2, "Block 6 · Protect employee data"), 17: (2, "Extra · Copilot Notebooks (if time allows)"),
+         9: (2, "Extra · Microsoft Forms"), 10: (2, "Block 4 · PowerPoint"), 11: (2, "Block 5 · Protect employee data"), 17: (2, "Extra · Copilot Notebooks"),
          12: (3, "Block 1 · Built-in agents"), 13: (3, "Block 2 · Build your own agent"), 14: (3, "Block 3 · Power Automate: when to automate"),
          15: (3, "Block 4 · Map a workflow"), 16: (3, "Copilot, agent or flow?")}
 
@@ -437,14 +437,14 @@ MAP_FILE = five([["Task", "Turn process story 1 in the attached file into a step
 AT = D.ATT
 L = D.STORIES["ld"]
 
-demo("d21", day=2, skill="2.12", sec=11, title="Green, amber or red: eight HR tasks", tool="Card sort", kind="sort",
+demo("d21", day=2, skill="2.9", sec=11, title="Green, amber or red: eight HR tasks", tool="Card sort", kind="sort",
  setup=["[T] Read each card aloud. The room calls green, amber or red, then tap the card."],
  prompts=[], expected="Red: anything with a civil ID, a named salary, medical details or a named person in a case. Amber: internal HR information with no names, in the company's approved Copilot account. Green: fictional files and your own drafting.",
  say="The answer may be right and the decision still wrong. Look at the light before you type.", point="Policy first. Then green, amber or red.",
  backup=[("h", "The card sort answers"), tbl(["Task", "Color"], [(t, c) for t, c in C.SORT])],
  fallback="If the slide fails, read the cards from the backup table and ask for a show of hands.", hint="Ask: is there personal data? Is this my company's approved account?")
 
-demo("d21b", day=2, skill="2.12b", sec=11, title="Redact, then ask", tool="Copilot Chat",
+demo("d21b", day=2, skill="2.9b", sec=11, title="Redact, then ask", tool="Copilot Chat",
  setup=["[T] Show the note before redaction on the trainer screen only. Never paste it.", "[T] Redact it aloud: roles for names, no ID, phone, salary or medical detail.",
         "[T] Open a new Copilot Chat. Paste the request with the redacted note in it. Read the summary: does it guess the removed detail?"],
  prompts=[("Summarize a redacted note", joined(RED))],
@@ -455,7 +455,7 @@ demo("d21b", day=2, skill="2.12b", sec=11, title="Redact, then ask", tool="Copil
  fallback="Show the backup table on the trainer screen.",
  hint="If the summary guesses a removed detail, add: do not guess anything removed.")
 
-demo("t21", day=2, skill="2.12", sec=11, title="Redact a case note", tool="Your eyes + Word", files=[F["case"]], kind="task", hands_on=True, minutes=11, solo="on your own",
+demo("t21", day=2, skill="2.9", sec=11, title="Redact a case note", tool="Your eyes + Word", files=[F["case"]], kind="task", hands_on=True, minutes=11, solo="on your own",
  setup=[f"Open {F['case']} in Word. Save a copy with -redacted at the end of the name.", "Find every detail that identifies a person or is sensitive.",
         "Replace names with roles (Employee A, Colleague B). Remove the civil ID, phone number, salary and medical reason.", "Read it once more. Could anyone outside HR tell who this is?"],
  prompts=[("Only on the redacted copy", "Read the attached note. List any detail that could still identify a person or is sensitive. Do not repeat the detail itself; give its paragraph number.")],
@@ -670,7 +670,7 @@ TN_FINDINGS = [f"{len(D.TN_VALID)} of {D.TN_INVITED_TOTAL} line managers answere
                f"Two rows were not counted: a test answer and a manager's first answer. One comment held personal details and was left out.",
                f"Next step: L&D follows up with {D.TN_LOW_UNIT} before the plan is due on {D.TNS['plan']}."]
 
-demo("dfm1", day=2, skill="2.7", sec=9, title="From a vague ask to requirements", tool="Copilot Chat", files=[TNB],
+demo("dfm1", day=2, skill="2.10", sec=9, title="From a vague ask to requirements", tool="Copilot Chat", files=[TNB],
  setup=["[T] Open a new Copilot Chat. Paste the weak request first, with no file. Read the questions aloud.",
         f"[T] Ask the room: which of these questions helps L&D decide anything? Who would answer it, staff or managers?",
         f"[T] Open a new chat. Attach {TNB}. Paste the requirements request. Read the table row by row.",
@@ -684,7 +684,7 @@ demo("dfm1", day=2, skill="2.7", sec=9, title="From a vague ask to requirements"
  fallback="Show the backup table on the trainer screen.",
  hint="For every question, ask: which decision does it serve?")
 
-demo("tfm1", day=2, skill="2.7", sec=9, title="Brainstorm the requirements", tool="Copilot Chat", files=[TNB], kind="task", hands_on=True, minutes=12, solo="in pairs",
+demo("tfm1", day=2, skill="2.10", sec=9, title="Brainstorm the requirements", tool="Copilot Chat", files=[TNB], kind="task", hands_on=True, minutes=12, solo="in pairs",
  setup=[f"Choose one. A: the company's 2027 training needs survey, from {TNB}. B: a training needs form for your own unit or department.",
         "Write your own checklist request: the decisions first, then the information each decision needs, then one question for each. A: attach the brief. B: write three or four facts about your unit as your Data.",
         "Test every question three ways: Which decision does it serve? Can a manager answer it in under a minute? Does it ask for anyone's personal data? Delete what fails.",
@@ -706,11 +706,11 @@ demo("tfm1", day=2, skill="2.7", sec=9, title="Brainstorm the requirements", too
  hint="Start from the five decisions in the brief. Which question does each one need?",
  stretch=["Ask Copilot: which of my questions could a manager misread? Rewrite the two weakest."])
 
-demo("dfm2", day=2, skill="2.8", sec=9, title="Draft the form with Copilot in Forms", tool="Microsoft Forms · Copilot", files=[TNB],
+demo("dfm2", day=2, skill="2.11", sec=9, title="Draft the form with Copilot in Forms", tool="Microsoft Forms · Copilot", files=[TNB],
  setup=["[T] Open forms.cloud.microsoft (or forms.office.com) with the training account. Select New Form. In the Draft with Copilot box, paste the request. Select Keep it.",
         "[T] Check every question against the plan: the type, the 8 units, the course list with Other, the numbers, required or not. Fix one thing by hand on screen.",
         "[T] Open Settings: only people in my organization can respond. Talk about whether to record names (see the discussion).",
-        "[T] Select Collect responses, then copy the link or show the QR code. The room answers once with made-up answers: two minutes. Keep the form open for Demo 2.9.",
+        "[T] Select Collect responses, then copy the link or show the QR code. The room answers once with made-up answers: two minutes. Keep the form open for Demo 2.12.",
         "[T] No Draft with Copilot: ask Copilot Chat for the same questions as a numbered list with each choice on its own line, paste it into Word, save it, then Forms > Quick import."],
  prompts=[("Draft the form", FORMQ)],
  expected="A nine-question form called Mutla 2027 training needs survey. Copilot may add a question (often name or email), turn a number into ranges, or make the comment required. Each of these gets fixed by hand before the link goes out.",
@@ -721,14 +721,14 @@ demo("dfm2", day=2, skill="2.8", sec=9, title="Draft the form with Copilot in Fo
  fallback="No Copilot in Forms: Copilot Chat writes the questions, then Quick import from Word (choice and text questions only), or build the nine questions by hand.",
  hint="Did Copilot add a question you did not ask for?")
 
-demo("tfm2", day=2, skill="2.8", sec=9, title="Build your form", tool="Microsoft Forms · Copilot", files=[TNB], kind="task", hands_on=True, minutes=15, solo="on your own",
+demo("tfm2", day=2, skill="2.11", sec=9, title="Build your form", tool="Microsoft Forms · Copilot", files=[TNB], kind="task", hands_on=True, minutes=15, solo="on your own",
  setup=["Open forms.cloud.microsoft (or forms.office.com) and select New Form.",
-        "In the Draft with Copilot box, write a request from your Task 2.7 plan: the title, who answers, every question with its type and choices, which are required. Select Keep it.",
+        "In the Draft with Copilot box, write a request from your Task 2.10 plan: the title, who answers, every question with its type and choices, which are required. Select Keep it.",
         "Check every question against your plan. Delete what you did not ask for. Fix types and choices by hand.",
         "Settings: only people in your organization can respond. Preview it on your phone.",
         "Send the link to your partner. Answer each other's form twice, with made-up answers."],
  prompts=[],
- expected="A working form that matches the plan from Task 2.7, shared with a partner, with at least two test answers.",
+ expected="A working form that matches the plan from Task 2.10, shared with a partner, with at least two test answers.",
  say="Your plan, your form. Copilot does the typing.",
  point="The form matches the plan. Nothing extra, nothing personal.",
  backup=[("h", "No Draft with Copilot?"), ("ol", ["Ask Copilot Chat: write my questions as a numbered list, each choice on its own line.", "Paste the list into Word and save it.", "In Forms, select Quick import and upload the file. Check every question it made.", "Number questions arrive as text: set them to Number by hand."])],
@@ -738,7 +738,7 @@ demo("tfm2", day=2, skill="2.8", sec=9, title="Build your form", tool="Microsoft
  hint="Copilot follows a list best. Give it every question, its type and its choices.",
  stretch=["Ask Copilot in Forms to review your form. Accept only the suggestions that serve your plan."])
 
-demo("dfm3", day=2, skill="2.9", sec=9, title="From responses to findings", tool="Forms · Excel · Copilot", files=[TNR],
+demo("dfm3", day=2, skill="2.12", sec=9, title="From responses to findings", tool="Forms · Excel · Copilot", files=[TNR],
  setup=["[T] In the demo form, open Responses. Show the room's answers. Open Copilot in Forms and ask for the main training needs by unit, with the number of answers behind each point. Check one number against the chart.",
         f"[T] Then: imagine it is {D.TNS['close']} and the survey has closed. Open {TNR} in Excel with Copilot, or attach it to Copilot Chat.",
         "[T] Run the count request. Write the top three on the board.",
@@ -755,12 +755,12 @@ demo("dfm3", day=2, skill="2.9", sec=9, title="From responses to findings", tool
  fallback="If Copilot in Forms is not available, use Open results in Excel. If the upload fails, show the backup tables.",
  hint="Before you trust a count, look for tests, repeats and the same answer written two ways.")
 
-demo("tfm3", day=2, skill="2.9", sec=9, title="Analyze the 2027 responses", tool="Excel · Forms · Copilot", files=[TNR], kind="task", hands_on=True, minutes=15, solo="in pairs",
+demo("tfm3", day=2, skill="2.12", sec=9, title="Analyze the 2027 responses", tool="Excel · Forms · Copilot", files=[TNR], kind="task", hands_on=True, minutes=15, solo="in pairs",
  setup=[f"Choose one. A (recommended): the practice export, {TNR}, in Excel with Copilot or in Copilot Chat. B: your own form's answers, with Copilot in Forms.",
         "A: find the rows not to count and the skills written more than one way. Change nothing yet.",
         "A: count again, cleaned. Write the top three skills with answers and people, and the answers by unit against the Invited sheet.",
         "B: on the Responses page, ask Copilot for the main needs. Check two numbers against the answers (Open results in Excel).",
-        "Write your findings in five lines for the Head of L&D, starting with the DRAFT line. You use them in Task 2.10."],
+        "Write your findings in five lines for the Head of L&D, starting with the DRAFT line."],
  prompts=[("A · Find the problems", TNPROB)],
  stretch_prompts=[("A · Count again, cleaned", TNCLEAN)],
  expected=(f"A: two rows not counted (rows {D.TN_FIRST_ID} and {D.TN_TEST_ID}), Excel counted once, " + "; ".join(f"{s} {c} answers and {n} people" for s, c, n in _TN_TOP) +
@@ -779,7 +779,7 @@ demo("tfm3", day=2, skill="2.9", sec=9, title="Analyze the 2027 responses", tool
  stretch=["Ask for a chart of the top five needs, cleaned, with the axis from zero. Check one bar against your count."])
 
 DECK_PROMPT = f"Create a five-slide presentation for {D.COMPANY} line managers about the new attendance rules."
-demo("d210", day=2, skill="2.10", sec=10, title="From a prompt, then from a document", tool="Copilot Chat · PowerPoint", files=[F["brief"]],
+demo("d210", day=2, skill="2.7", sec=10, title="From a prompt, then from a document", tool="Copilot Chat · PowerPoint", files=[F["brief"]],
  setup=["[T] First, from a prompt only: in PowerPoint, Copilot > Create a presentation about..., with the one-line request and no file. Read the times on the slides aloud.",
         "[T] Then from a document: Create a presentation from file, and pick the brief. In Copilot Chat: attach the brief and paste the full request.",
         "[T] Put the two decks side by side. Check the times and the pilot number against the brief."],
@@ -793,27 +793,31 @@ demo("d210", day=2, skill="2.10", sec=10, title="From a prompt, then from a docu
  fallback="Show the backup outline on the trainer screen.",
  hint="Which deck has times that are not in the brief?")
 
-demo("t210", day=2, skill="2.10", sec=10, title="From a prompt, then from your findings", tool="Copilot Chat · PowerPoint", files=[TNR], kind="task", hands_on=True, minutes=12, solo="on your own",
- setup=["From a prompt: ask PowerPoint (or Copilot Chat) for five slides on Mutla's 2027 training needs, with no file. Circle every number it made up.",
-        "From a document: paste your five findings from Task 2.9 into a Word file and save it. Create a presentation from it, or ask Copilot Chat for a five-slide outline with speaker notes.",
-        "Check every number on every slide against your findings. No comment from a manager goes on a slide. Delete the first deck."],
+Q3 = D.Q3
+_Q3_FACTS = [f"Headcount {Q3['hc_start']:,} on 30 June and {Q3['hc_end']:,} on 30 September: {Q3['joiners']} joiners, {Q3['leavers']} leavers, turnover {Q3['turnover']}%.",
+             f"{Q3['vac_open']} vacancies open, {Q3['vac_filled']} filled in the quarter; {Q3['time_to_fill']} days to fill against a {Q3['time_target']}-day target.",
+             f"{D.TRAIN_TRUE} training requests (checked), {Q3['courses']} courses, {Q3['part_days']:,} participant days.",
+             f"Overtime {Q3['ot_hours']:,} hours, KWD {Q3['ot_cost']:,}. Job evaluation: {Q3['je_done']} of {Q3['je_sub']} jobs evaluated.",
+             "Open questions stay questions: Ramadan hours, and field staff on rotation."]
+demo("t210", day=2, skill="2.7", sec=10, title="From a prompt, then from the Q3 HR report", tool="Copilot Chat · PowerPoint", files=[F["q3report"]], kind="task", hands_on=True, minutes=12, solo="on your own",
+ setup=["From a prompt: ask PowerPoint (or Copilot Chat) for five slides on Mutla's Q3 2026 HR results, with no file. Circle every number it made up.",
+        "From a document: in PowerPoint, Copilot > Create a presentation from file, and pick the Q3 HR report. Or attach the report to Copilot Chat and ask for a five-slide outline with speaker notes.",
+        "Check every number on every slide against the report. Open questions stay questions. Delete the first deck."],
  prompts=[],
- expected=("The prompt-only deck has needs and numbers Copilot made up. The deck from the findings shows " + f"{len(D.TN_VALID)} of {D.TN_INVITED_TOTAL} answers, " +
-           "; ".join(f"{s} {c} answers and {n} people" for s, c, n in _TN_TOP) + f", {D.TN_LOW_UNIT} to follow up, and the next step, every number matching the findings."),
+ expected=("The prompt-only deck has figures Copilot made up. The deck from the report uses the report's own figures: " + " ".join(_Q3_FACTS)),
  say="Fast to make, quick to check. Read every number once.",
- point="Every number on a slide matches the findings.",
- backup=[("h", "The findings every slide must match"), ("ul", TN_FINDINGS)],
- answer=[("h", "Facts to check"), ("ul", [f"{len(D.TN_VALID)} of {D.TN_INVITED_TOTAL} managers answered ({D.TN_RATE}%).", "The top three needs, cleaned: " + ", ".join(f"{s} ({c}, {n} people)" for s, c, n in _TN_TOP) + ".",
-          f"{D.TN_LOW_UNIT}: {D.TN_BY_UNIT[D.TN_LOW_UNIT]} of {D.TN_INVITED[D.TN_LOW_UNIT]} answered.", "No names, no employee codes and no comment from a manager on any slide."])],
- deliverable="Five slides, or a five-slide outline, each number checked against your findings.",
- fallback="Without Copilot in PowerPoint, the outline from Copilot Chat is enough. No findings from Task 2.9: use the findings on the trainer screen.",
- hint="Check the top three and the response rate on every slide where they appear.")
+ point="Every number on a slide matches the report.",
+ backup=[("h", "The figures every slide must match"), ("ul", _Q3_FACTS)],
+ answer=[("h", "Facts to check"), ("ul", _Q3_FACTS + ["No names on any slide."])],
+ deliverable="Five slides, or a five-slide outline, each number checked against the report.",
+ fallback="Without Copilot in PowerPoint, the outline from Copilot Chat is enough.",
+ hint="Check headcount, vacancies and the training figure on every slide where they appear.")
 
 DECK_EDIT = five([["Task", "In the deck you just made, add a slide after slide 2 called \"What changes for managers\" with three bullets. Then rewrite slide 4 in plain English for line managers. Then add two sentences of speaker notes to every slide."],
                   ["Constraints", "Use only the facts already in the deck and the brief. Change no date, time or number."],
                   ["Output format", "Short bullets, no more than eight words each."]])
-demo("d211", day=2, skill="2.11", sec=10, title="Edit a deck with Copilot", tool="PowerPoint · Copilot Chat", files=[F["brief"]],
- setup=["[T] Stay in the deck from Demo 2.10. Open Copilot in PowerPoint. (Without it: paste the outline into Copilot Chat with the same request.)",
+demo("d211", day=2, skill="2.8", sec=10, title="Edit a deck with Copilot", tool="PowerPoint · Copilot Chat", files=[F["brief"]],
+ setup=["[T] Stay in the deck from Demo 2.7. Open Copilot in PowerPoint. (Without it: paste the outline into Copilot Chat with the same request.)",
         "[T] Paste the edit request. Show the new slide, the rewritten slide and the notes.", "[T] Use Designer for a layout if it is available. Then check every number on screen against the brief."],
  prompts=[("Edit the deck", joined(DECK_EDIT))],
  expected=f"A new slide 3 with three bullets for managers, a plainer slide 4, and speaker notes on every slide. The times ({AT['flex_from']} to {AT['flex_to']}) and the pilot result ({AT['pilot_drop']}%) are unchanged.",
@@ -823,7 +827,7 @@ demo("d211", day=2, skill="2.11", sec=10, title="Edit a deck with Copilot", tool
  fallback="Show the backup on the trainer screen. Without Copilot in PowerPoint, run the request in Copilot Chat on the outline.",
  hint="Did any time or number change during the edits?")
 
-demo("t211", day=2, skill="2.11", sec=10, title="Fix a messy deck, or build your own", tool="PowerPoint · Copilot Chat", files=[F["messydeck"]] + CASE_FILES, kind="task", hands_on=True, minutes=18, solo="on your own",
+demo("t211", day=2, skill="2.8", sec=10, title="Fix a messy deck, or build your own", tool="PowerPoint · Copilot Chat", files=[F["messydeck"]] + CASE_FILES, kind="task", hands_on=True, minutes=18, solo="on your own",
  setup=["Choose one. A: fix the messy Q3 HR update. B: slides for your track's meeting, from your Task 2.1 agenda and brief.",
         "A: delete the About box on slide 1. Ask Copilot for a fix list, slide by slide. Then fix in rounds: merge, cut text, remove personal data, add notes.",
         "A: check every number against your checked figures and the brief. Mark anything with no source.",
@@ -1272,7 +1276,7 @@ RUNGUIDE = {
           "discuss": [("How long does a ten-slide deck take you today?", "Two hours to half a day. The drafting part shrinks; the checking part stays."),
                       ("Which number on a slide would embarrass you most if it were wrong?", "Headcount, budget, a date. Those are the ones to check first.")]},
  "d211": {"prove": "Editing a deck is a series of rounds. Each round is a new draft, so the numbers are checked again after every round.",
-          "script": ["(Stay in the deck from Demo 2.10. Paste the edit request.) A new slide for managers, a plainer slide 4, notes on every slide.",
+          "script": ["(Stay in the deck from Demo 2.7. Paste the edit request.) A new slide for managers, a plainer slide 4, notes on every slide.",
                      "(Read the new slide aloud. Then check the times and the pilot number again.) Did anything move while Copilot edited?",
                      "(Open the speaker notes.) Could a colleague present this tomorrow from these notes?"],
           "discuss": [("Who presents decks that someone else made, in your team?", "Section heads, supervisors. Speaker notes are what make that possible."),
@@ -1280,7 +1284,7 @@ RUNGUIDE = {
  "d21": {"prove": "Before any prompt, the task is sorted green, amber or red. The answer can be right and the prompt still wrong.",
          "script": ["(Read the first card aloud.) Green, amber or red? Call it out. (Tap the card.)",
                     "(When the room disagrees, stop.) Why amber and not red? What would make it red? (Usually: names, IDs, salaries, health.)",
-                    "(After the last card.) Remember the survey comment from Block 4? Which color was it? (Red.)"],
+                    "(After the last card.) The messy deck had names and salaries on a committee slide. Which color is that? (Red.)"],
          "discuss": [("Which task from your own week sits in amber?", "Policy summaries, counts with employee codes, internal reports."),
                      ("If your company has no approved Copilot account, what happens to amber?", "Amber becomes red.")]},
  "d21b": {"prove": "Redaction happens before the prompt, not inside it. Copilot gives a useful summary from a note that names nobody, and it should not guess what was removed.",
@@ -1334,9 +1338,10 @@ RUNGUIDE.update({
 })
 for _k, _v in RUNGUIDE.items(): DEMOS[_k].update(_v)
 
-# ===================================================================== Day 2 teaching order (Aya, 18 Nov 2026): meetings, Outlook, Excel, Forms, PowerPoint, then safe data last
-_D2_LAST = ("d21", "d21b", "t21")
-_order = sorted(DEMOS, key=lambda k: (DEMOS[k]["day"], 1 if (DEMOS[k]["day"] == 2 and k in _D2_LAST) else 0, list(DEMOS).index(k)))
+# ===================================================================== Day 2 teaching order (Aya, 14 Dec 2026): meetings, Outlook, Excel, PowerPoint, safe data,
+# then the extras: Microsoft Forms (sec 9), Copilot Notebooks (sec 17)
+_D2_RANK = {6: 0, 7: 1, 8: 2, 10: 3, 11: 4, 9: 5, 17: 6}
+_order = sorted(DEMOS, key=lambda k: (DEMOS[k]["day"], _D2_RANK.get(DEMOS[k]["sec"], 0) if DEMOS[k]["day"] == 2 else 0, list(DEMOS).index(k)))
 _items = [(k, DEMOS[k]) for k in _order]; DEMOS.clear(); DEMOS.update(_items)
 
 # lab prompts that live in this file: filled into the Day 2 and Day 3 labs (content.py cannot import this file)

@@ -10,12 +10,12 @@ import data as D
 
 SECTIONS = {
  1: [("Opening", "g-mark", ["open"]), ("How AI works", "g-code", ["b1"]), ("Prompting", "g-frame", ["b2"]), ("Word and Outlook", "g-code", ["b4"]), ("Close", "g-progress", ["b5", "close"])],
- 2: [("Opening", "g-mark", ["open", "c0"]), ("Meetings", "g-frame", ["c2", "c3"]), ("Excel", "g-impact", ["c4"]), ("Forms", "g-code", ["c5"]), ("PowerPoint", "g-frame", ["c6"]), ("Safe data", "g-code", ["c1"]), ("Wrap", "g-progress", ["c8"]), ("Extra", "g-impact", ["c9"]), ("Close", "g-progress", ["close"])],
+ 2: [("Opening", "g-mark", ["open", "c0"]), ("Meetings", "g-frame", ["c2", "c3"]), ("Excel", "g-impact", ["c4"]), ("PowerPoint", "g-frame", ["c6"]), ("Safe data", "g-code", ["c1"]), ("Wrap", "g-progress", ["c8"]), ("Extras", "g-impact", ["c5", "c9"]), ("Close", "g-progress", ["close"])],
  3: [("Opening", "g-mark", ["open", "e0"]), ("Agents", "g-code", ["e1", "e2"]), ("Power Automate", "g-frame", ["e3"]), ("Workflows", "g-impact", ["e4"]), ("Close", "g-progress", ["e5", "e6", "e7", "close"])],
 }
 FLOW = {
  1: (["AI", "Prompt", "Word, Outlook", "Save"], {"b1": 0, "b2": 1, "b4": 2, "b5": 3}),
- 2: (["Meetings", "Outlook", "Excel", "Forms", "PowerPoint", "Safe data", "Extra"], {"c2": 0, "c3": 1, "c4": 2, "c5": 3, "c6": 4, "c1": 5, "c9": 6}),
+ 2: (["Meetings", "Outlook", "Excel", "PowerPoint", "Safe data", "Extra"], {"c2": 0, "c3": 1, "c4": 2, "c6": 3, "c1": 4, "c5": 5, "c9": 5}),
  3: (["Ready-made", "Your agent", "Automate", "Map", "Compare"], {"e1": 0, "e2": 1, "e3": 2, "e4": 3, "e5": 4}),
 }
 COVER_NOTES = {
@@ -24,8 +24,8 @@ COVER_NOTES = {
       say="Good morning, everyone. Please open your laptop and sign in to Copilot Chat with your work account while I set up. "
           "If anything does not work, raise your hand and one of us will come to you. We start in two minutes."),
  2: N(time="09:00", do="(Before 09:00: check that every laptop has Copilot Chat open, and that people downloaded today's files from the Day 2 page.)",
-      more=["Housekeeping: breaks at 10:45 and 13:20, lunch and Dhuhr at 11:35.", "Block 4 needs Microsoft Forms: ask people to open forms.cloud.microsoft once before lunch and check they can sign in."],
-      say="Good morning, and welcome back. Yesterday you learned to ask clearly and check everything. Today we run meetings, check numbers, build a training needs form, make slides, and finish with the most important habit: protecting people's data. Please open Copilot Chat while I start."),
+      more=["Housekeeping: a break at 10:45, lunch and Dhuhr at 11:35. We finish by 14:00.", "Forms and Notebooks are extras at the end, only if time allows."],
+      say="Good morning, and welcome back. Yesterday you learned to ask clearly and check everything. Today we run meetings, check numbers, make slides, and finish with the most important habit: protecting people's data. Please open Copilot Chat while I start."),
  3: N(time="09:00", do="(Before 09:00: check Schedule this prompt in Copilot Chat, open Agents and Agent Builder on the presenting laptop, start one Researcher run, and play the first seconds of the three demo videos in this deck.)",
       more=["Remind the room: post-MAP and survey at 14:20, certificates at 14:40.", "Ask everyone to download today's files from the Day 3 page."],
       say="Good morning, and welcome to the last day. This morning: a request that runs on a timer, then agents, the ones Microsoft built and one you build yourself. Then three automations that run on their own. After lunch we look at a whole HR process."),
@@ -527,13 +527,99 @@ def day2():
         n=N(do="(Ask each pair for one sentence: what was wrong, and how they found it.)",
             say="Two points from this block. First, the payroll system calculates salaries; Copilot should never recalculate them. It is a second pair of eyes before the file goes to the bank. "
                 "Second, a fixed rule, like flag any change above a set amount, catches big numbers. Copilot can also say which change has no approved reason behind it, and ask why. Lunch and Dhuhr now. We start again at 12:15.")))
-    # Block 4 · Microsoft Forms: find the training needs (Aya, 18 Nov 2026)
-    s.append(story("c5story", "c5", "Block 4 · Microsoft Forms: find the training needs", "Monday 16 November, 12:15",
+    # Block 4 · PowerPoint
+    s.append(story("c6story", "c6", "Block 4 · PowerPoint: build and check a deck", "Thursday 5 November, 12:15",
+        "The Head of HR asks for the attendance update as slides for Sunday's managers' meeting. Noura has the brief in Word. <b>Building ten slides by hand takes her the whole afternoon.</b>",
+        "The facts are ready. <span class=\"hl\">The slides are not.</span>", "Build slides from a prompt and from a document, fix a messy deck, and check every number on every slide.",
+        n=N(time="12:15-13:00", say="Welcome back. A tool many of you asked about: PowerPoint. (Read the story.) How long does a ten-slide deck take you today?",
+              expect="Two hours, half a day.")))
+    s.append(listslide("c6can", "c6", "Block 4 · Copilot in PowerPoint", "What Copilot <span class=\"hl\">can do in PowerPoint.</span>",
+        ["<b>Create</b> a deck from a Word file or a request.", "<b>Edit:</b> add a slide, rewrite a slide for a different reader, add speaker notes.",
+         "<b>Summarize</b> a long deck someone sent you, slide by slide.", "<b>Without it:</b> ask Copilot Chat for the outline, then paste it into PowerPoint and use Designer for the layout."],
+        "Copilot builds the slides. You check every number on every slide.",
+        n=N(time="3 min", say="Four things to know. It can build a first deck from a request or from a document, edit it in rounds, and summarize a deck you received. "
+                "If your label does not include Copilot in PowerPoint, Copilot Chat writes the outline and you paste it in. The result is the same: a first draft you check.",
+            more=["Copilot in PowerPoint needs the M365 Copilot (Basic) or (Premium) label. Everyone else: Copilot Chat for the outline, then Designer in PowerPoint."])))
+    s.append(live("c6live1", "c6", "d210", "From a prompt, then <span class=\"hl\">from a document.</span>",
+        "Five slides from one line and no file. Then five slides from the policy brief.", "Which deck has times and numbers that are not in the brief.",
+        n=N(time="6 min, live", say="(Run the one-line request, no file.) Tidy slides in a minute. Read the start times with me. Where did they come from? Nowhere: Copilot guessed. "
+                "(Create the deck from the brief.) Now every time comes from the brief. (Check each time and number against the brief.) A prompt gives you a structure. A document gives you the facts.")))
+    s.append(task("c6task1", "c6", "t210", n=N(say="Your turn, the same two ways. First a deck from one line, and you circle what it made up. "
+                "Then the deck from the Q3 HR report. Check every number on every slide. Twelve minutes. (Start the timer.)")))
+    s.append(live("c6live2", "c6", "d211", "Edit the deck <span class=\"hl\">in rounds.</span>",
+        "One request that adds a slide for managers, rewrites a slide in plainer words and adds speaker notes.", "Whether any time or number changed while Copilot edited.",
+        n=N(time="4 min, live", say="(Run the edit request on the deck from Demo 2.7.) A new slide, a plainer slide, notes everywhere. "
+                "After every round of edits, I check the numbers again, because each round is a new draft.")))
+    s.append(task("c6task2", "c6", "t211", n=N(say="Second exercise, and you choose. A: a deck someone made in a hurry, with nine problems in nine slides. Fix it in rounds. "
+                "B: your own meeting, from this morning's agenda and brief. Fourteen minutes. (Start the timer.)",
+                more=["A: the deck repeats the training slide with two numbers, shows names and salaries, and overstates the pilot.", "Source for the features: Microsoft Support, Create a presentation from a file, and Add speaker notes with Copilot."])))
+    s.append(check("c6chk", "c6", f"Slide 3 says Q3 training requests: <b>{D.TRAIN_ROWS_EXPORT}</b>. Your checked summary says <b>{D.TRAIN_TRUE}</b>. <b>What do you do?</b>",
+        [("Keep both numbers, with a footnote", 0, "Two numbers confuse the reader."),
+         ("Fix the slide to match the checked summary", 1, "Right. The checked figure wins, everywhere."),
+         ("Ask Copilot to make a new deck", 0, "A new deck can repeat the same mistake.")],
+        n=N(say="(Tap after hands.) The checked figure wins, on every page and every slide.")))
+    s.append(rule("c6deb", "c6", "Block 4 · debrief", "Copilot builds the deck. <span class=\"hl\">You check every slide.</span>",
+        "The decks that were ready to present had every number from the source, the open question asked on screen, and notes a colleague could present from.",
+        n=N(do="(Ask one person to show one slide and its notes.)", say="Look at the speaker notes. If a colleague had to present your deck tomorrow, could they? That is the test. One last block: the habit that protects everything you made today.")))
+    # Block 5 · Protecting employee data (last block of the day)
+    s.append(story("c1story", "c1", "Block 5 · Protecting employee data", "Tuesday 10 November, 13:00",
+        "A line manager emails HR a case note about a technician. Fatma wants a neat summary for the file. She is about to paste the whole note into Copilot: <b>two names, a civil ID, a mobile number, a salary and a medical reason.</b>",
+        "The summary would be fine. <span class=\"hl\">The prompt is not.</span>", "Sort every task as green, amber or red, and redact a note before Copilot sees it.",
+        n=N(time="13:00-13:30", say="All day you worked on practice files. The messy deck even had names and salaries on a slide for a committee. Tomorrow you give agents files, and next week you go back to real work. So we end with the most important habit. (Read the story.) "
+              "Stop Fatma. What should she do before she presses Send? Call it out.", expect="Remove the names. Do not use Copilot. Ask IT.")))
+    s.append(rule("c1an", "c1", "Block 5 · the picture", "A traffic light <span class=\"hl\">before every prompt.</span>",
+        "Green: go ahead. Amber: only in your company's approved account, with names removed. Red: stop. It never goes into a prompt.",
+        n=N(say="Think of a traffic light at a junction. You do not decide at the last second; you look at the light first. "
+                "We do the same with every task, before we type a single word. Let us see what makes a task green, amber or red.")))
+    s.append(cards3("c1safe", "c1", "Block 5 · green, amber, red", "Look at the light <span class=\"hl\">before you type.</span>",
+        [(t, d, "; ".join(x), "") for _k, t, d, x in C.SAFE], "When you are not sure, treat it as red and ask.",
+        n=N(time="4 min", say="Here are the three lights. (Read one example from each card.) Notice amber: it depends on your company. "
+                "If your company has not approved a Copilot account for HR work, every amber task becomes red. Your company's policy always comes first.",
+            silent="Ask: which light is a salary list with names?")))
+    s.append(sortslide("c1sort", "c1", "Demo 2.9 · card sort", 'Green, amber or red? <span class="hl">Tap a card.</span>', C.SORT, C.SORT_LABELS, did="d21",
+        n=N(say="Eight tasks from real HR work. I read each card, you call the color, then I tap it. If the room disagrees, we stop and talk about it. (Read the first card.)")))
+    s.append(term("c1t1", "c1", "Block 5 · the idea", "Redact first. <span class=\"hl\">Then ask.</span>", "Redaction",
+        "Replacing names with roles, and removing IDs, phone numbers, salaries and medical details, <b>before</b> a document goes anywhere near a prompt.",
+        "A note about Bader and Sara…", "…becomes a note about <b>Employee A and Colleague B</b>.", "Redaction happens before the prompt, not inside it.",
+        n=N(say="Redaction is the skill that turns many red tasks into amber ones. You remove who the person is, and you keep what happened. "
+                "One warning: asking Copilot to keep a secret does not protect anything. The protection is what you never typed.")))
+    s.append(check("c1chk1", "c1", "Your company has an approved Copilot account. A manager asks you to summarize a grievance letter that names two employees. <b>What first?</b>",
+        [("Paste it as it is: the account is approved", 0, "An approved account still gets the minimum data."),
+         ("Replace the names and IDs, then use the approved account", 1, "Right. Redact first, then the approved account."),
+         ("Use your personal Copilot at home tonight", 0, "Never. Work data stays in the approved account.")],
+        n=N(say="Quick check. (Wait for hands, then tap.) Approved account and redaction: you need both.")))
+    s.append(live("c1live", "c1", "d21b", "Redact first. <span class=\"hl\">Then ask.</span>",
+        "A case note redacted on the trainer screen, then a summary request that holds only the redacted text.", "Whether the summary guesses anything that was removed.",
+        n=N(say="(Show the original note on your own screen only.) I am not pasting this anywhere. (Redact it aloud: names, ID, phone, salary, medical reason.) "
+                "Now Copilot sees only roles and facts. (Run the request.) Read the summary with me. Did it invent a reason for the absence? It should not, and if it does, we delete it.")))
+    s.append(task("c1task", "c1", "t21", n=N(say="Your turn. The same kind of note, on your own laptop, in Word. You redact by hand: no Copilot until nothing sensitive is left. "
+                                                "Ten minutes. (Start the timer.)")))
+    s.append(rule("c1deb", "c1", "Block 5 · debrief", "Six details out. <span class=\"hl\">The case is still clear.</span>",
+        "Redaction removed who the people are, not what happened. A summary of the redacted note is just as useful to the file.",
+        n=N(do="(Ask one person which item was hardest to spot.)", expect="The salary or the medical reason, because they sit inside a sentence.",
+            say="The easy ones are the names. The dangerous ones hide inside a sentence, like a salary in brackets, or a medical reason in the middle of a line. Read every sentence, not only the headings. Now, today on one slide.")))
+    # Wrap · which app for which job
+    s.append(tslide("c8apps", "c8", "Which app for which job", "Five apps. <span class=\"hl\">One habit.</span>", ["HR job", "Where", "Remember"],
+        [["Prepare a meeting", "Copilot Chat or Word", "Only approved facts"], ["Recap a meeting", "Teams (Premium) or Chat with the transcript", "What, who, by when"],
+         ["Follow up and remind", "Outlook", "Same owners, same dates"], ["Check a figure", "Excel, or Chat with the file", "Against a control total"],
+         ["Present to managers", "PowerPoint, or Chat for the outline", "Every number matches its source"],
+         ["Anything with people's data", "Any app", "Green, amber or red first; redact, then ask"]],
+        "Copilot drafts. You check. Authorized HR staff decide.",
+        n=N(time="13:30-13:40", say="Here is today on one slide. Six jobs, the app that fits, and the one check you never skip. "
+              "Take a photo if you like; it is also on the cheat sheet. Which row will you use first at work?", expect="Recaps and follow-ups.")))
+    s.append(wrap("w2", "c8", "Clear meetings, checked figures, <span class=\"hl\">safe data.</span>",
+        [(1, "You built", "A meeting pack and recap, follow-ups, checked figures and a chart, two decks and a redacted note."),
+         (2, "You found", "An idea nobody agreed, duplicate requests, payroll or overtime items to confirm, figures a prompt made up, and six sensitive details."),
+         (3, "The habit", "Copilot drafts. You check. Authorized HR staff decide.")],
+        "Tomorrow: built-in agents, your own HR agent, three Power Automate demos, and how to map an HR workflow.",
+        n=N(say="Look at what you made today. (Read the three cards.) Tomorrow we build tools that other people can use, and we look at whole HR processes, not single tasks.", do="(If time allows, go on to the extras: Microsoft Forms, then Copilot Notebooks. If not, go to the last slide.)")))
+    # Extra · Microsoft Forms (Block 4 until 14 Dec 2026, Aya: Day 2 core is Outlook, Excel and PowerPoint). Run it only if time allows.
+    s.append(story("c5story", "c5", "Extra · Microsoft Forms: find the training needs", "Monday 16 November, 13:40",
         f"Last year L&D emailed a Word form to {D.TN_INVITED_TOTAL} line managers. <b>31 answered</b>, by email, on paper and in meetings. Noura typed every answer into Excel by hand and found the same course written five ways. This year the survey opens on {D.TNS['open']}.",
         f"{D.TN_INVITED_TOTAL} managers. 31 answers. <span class=\"hl\">A week of typing.</span>", "Turn a training question into requirements, build the form with Copilot, then clean and count the answers.",
-        n=N(time="12:15-13:20", say="Welcome back. Remember the memo you wrote yesterday about the 2027 training needs survey? Today we build the survey itself. (Read the story.) "
+        n=N(time="13:40-14:45, if time allows", say="We have time for an extra. Remember the memo you wrote yesterday about the 2027 training needs survey? Now we build the survey itself. (Read the story.) "
               "Who has sent a survey and then struggled with the answers? (Take two answers.)", expect="Answers in many formats, people who never replied, free text that cannot be counted.")))
-    s.append(listslide("c5can", "c5", "Block 4 · Copilot in Forms", "What Copilot <span class=\"hl\">can do in Forms.</span>",
+    s.append(listslide("c5can", "c5", "Extra · Copilot in Forms", "What Copilot <span class=\"hl\">can do in Forms.</span>",
         ["<b>Draft</b> a whole form from a description: questions, types and choices.", "<b>Review</b> your form in the Copilot pane and suggest fixes, including settings.",
          "<b>Analyze</b> the answers on the Responses page, or open them in Excel.", "<b>Without it:</b> Copilot Chat writes the questions, then Quick import from Word, or build it by hand."],
         "Copilot builds the form. You decide what it asks.",
@@ -541,7 +627,7 @@ def day2():
                 "But a form is only useful if it asks the right questions. So we start before the form: with the decisions.",
             more=["Copilot in Forms needs a Microsoft 365 Copilot license (Microsoft Support, Welcome to Copilot in Forms). Everyone else: Copilot Chat for the questions, then Quick import.",
                   "Quick import takes a Word or PDF file from your computer and converts choice and text questions (Microsoft Support, Convert a Word or PDF form or quiz to Microsoft Forms)."])))
-    s.append(cards3("c5tests", "c5", "Block 4 · requirements first", "Three tests <span class=\"hl\">for every question.</span>",
+    s.append(cards3("c5tests", "c5", "Extra · requirements first", "Three tests <span class=\"hl\">for every question.</span>",
         [("Decision", "Which decision does it serve?", "No decision behind it? Delete it.", ""), ("One minute", "Can a manager answer it quickly?", "Choices where you have a list. One idea per question.", ""),
          ("People", "Does it ask about one person?", "No names, IDs, ratings, salaries or health. Not even in a comment box.", "")],
         "Decisions first. Then the information. Then the questions.",
@@ -569,102 +655,16 @@ def day2():
          ("Group the spellings, count again, and say you did", 1, "Right. Clean, then count, and say what you cleaned."),
          ("Delete the Other answers", 0, "That throws away five real answers.")],
         n=N(say="(Tap after hands.) Clean, then count. And write down what you cleaned, so someone else gets the same number.")))
-    s.append(rule("c5deb", "c5", "Block 4 · debrief", "Clean, then count. <span class=\"hl\">The ranking changed.</span>",
+    s.append(rule("c5deb", "c5", "Extra · debrief", "Clean, then count. <span class=\"hl\">The ranking changed.</span>",
         f"Before cleaning, Safety leadership looked first. After, Excel for HR reporting was first with {D.TN_COUNT['Excel for HR reporting']} answers. A form with choices prevents most of this; checking against who was invited catches the rest.",
         n=N(do="(Ask one pair for their five findings.)", expect="Most pairs found the test answer; fewer found the manager who answered twice.",
             say="Two lessons. A good form prevents messy answers: choices wherever you have a list. And a check against who was invited finds what should not be counted. "
-                "Keep your findings: you present them after the break. (Press the cup button.)")))
-    # Block 6 · PowerPoint
-    s.append(story("c6story", "c6", "Block 5 · PowerPoint: present what you found", "Thursday 5 November, 13:35",
-        "The Head of HR asks for the attendance update as slides for Sunday's managers' meeting. Noura has the brief in Word. <b>Building ten slides by hand takes her the whole afternoon.</b>",
-        "The facts are ready. <span class=\"hl\">The slides are not.</span>", "Build slides from a prompt and from a document, fix a messy deck, and check every number on every slide.",
-        n=N(time="13:35-14:20", say="Welcome back. A tool many of you asked about: PowerPoint. Your training needs findings become slides. (Read the story.) How long does a ten-slide deck take you today?",
-              expect="Two hours, half a day.")))
-    s.append(listslide("c6can", "c6", "Block 5 · Copilot in PowerPoint", "What Copilot <span class=\"hl\">can do in PowerPoint.</span>",
-        ["<b>Create</b> a deck from a Word file or a request.", "<b>Edit:</b> add a slide, rewrite a slide for a different reader, add speaker notes.",
-         "<b>Summarize</b> a long deck someone sent you, slide by slide.", "<b>Without it:</b> ask Copilot Chat for the outline, then paste it into PowerPoint and use Designer for the layout."],
-        "Copilot builds the slides. You check every number on every slide.",
-        n=N(time="3 min", say="Four things to know. It can build a first deck from a request or from a document, edit it in rounds, and summarize a deck you received. "
-                "If your label does not include Copilot in PowerPoint, Copilot Chat writes the outline and you paste it in. The result is the same: a first draft you check.",
-            more=["Copilot in PowerPoint needs the M365 Copilot (Basic) or (Premium) label. Everyone else: Copilot Chat for the outline, then Designer in PowerPoint."])))
-    s.append(live("c6live1", "c6", "d210", "From a prompt, then <span class=\"hl\">from a document.</span>",
-        "Five slides from one line and no file. Then five slides from the policy brief.", "Which deck has times and numbers that are not in the brief.",
-        n=N(time="6 min, live", say="(Run the one-line request, no file.) Tidy slides in a minute. Read the start times with me. Where did they come from? Nowhere: Copilot guessed. "
-                "(Create the deck from the brief.) Now every time comes from the brief. (Check each time and number against the brief.) A prompt gives you a structure. A document gives you the facts.")))
-    s.append(task("c6task1", "c6", "t210", n=N(say="Your turn, the same two ways. First a deck from one line, and you circle what it made up. "
-                "Then the deck from your Task 2.9 findings. Check every number on every slide. Twelve minutes. (Start the timer.)")))
-    s.append(live("c6live2", "c6", "d211", "Edit the deck <span class=\"hl\">in rounds.</span>",
-        "One request that adds a slide for managers, rewrites a slide in plainer words and adds speaker notes.", "Whether any time or number changed while Copilot edited.",
-        n=N(time="4 min, live", say="(Run the edit request on the deck from Demo 2.10.) A new slide, a plainer slide, notes everywhere. "
-                "After every round of edits, I check the numbers again, because each round is a new draft.")))
-    s.append(task("c6task2", "c6", "t211", n=N(say="Second exercise, and you choose. A: a deck someone made in a hurry, with nine problems in nine slides. Fix it in rounds. "
-                "B: your own meeting, from this morning's agenda and brief. Fourteen minutes. (Start the timer.)",
-                more=["A: the deck repeats the training slide with two numbers, shows names and salaries, and overstates the pilot.", "Source for the features: Microsoft Support, Create a presentation from a file, and Add speaker notes with Copilot."])))
-    s.append(check("c6chk", "c6", f"Slide 3 says Q3 training requests: <b>{D.TRAIN_ROWS_EXPORT}</b>. Your checked summary says <b>{D.TRAIN_TRUE}</b>. <b>What do you do?</b>",
-        [("Keep both numbers, with a footnote", 0, "Two numbers confuse the reader."),
-         ("Fix the slide to match the checked summary", 1, "Right. The checked figure wins, everywhere."),
-         ("Ask Copilot to make a new deck", 0, "A new deck can repeat the same mistake.")],
-        n=N(say="(Tap after hands.) The checked figure wins, on every page and every slide.")))
-    s.append(rule("c6deb", "c6", "Block 5 · debrief", "Copilot builds the deck. <span class=\"hl\">You check every slide.</span>",
-        "The decks that were ready to present had every number from the source, the open question asked on screen, and notes a colleague could present from.",
-        n=N(do="(Ask one person to show one slide and its notes.)", say="Look at the speaker notes. If a colleague had to present your deck tomorrow, could they? That is the test. One last block: the habit that protects everything you made today.")))
-    # Block 6 · Protecting employee data (last block of the day, Aya 18 Nov 2026)
-    s.append(story("c1story", "c1", "Block 6 · Protecting employee data", "Tuesday 10 November, 14:20",
-        "A line manager emails HR a case note about a technician. Fatma wants a neat summary for the file. She is about to paste the whole note into Copilot: <b>two names, a civil ID, a mobile number, a salary and a medical reason.</b>",
-        "The summary would be fine. <span class=\"hl\">The prompt is not.</span>", "Sort every task as green, amber or red, and redact a note before Copilot sees it.",
-        n=N(time="14:20-14:50", say="All day you worked on practice files. In Task 2.9 one manager wrote an employee's name and his surgery into a comment box. Tomorrow you give agents files, and next week you go back to real work. So we end with the most important habit. (Read the story.) "
-              "Stop Fatma. What should she do before she presses Send? Call it out.", expect="Remove the names. Do not use Copilot. Ask IT.")))
-    s.append(rule("c1an", "c1", "Block 6 · the picture", "A traffic light <span class=\"hl\">before every prompt.</span>",
-        "Green: go ahead. Amber: only in your company's approved account, with names removed. Red: stop. It never goes into a prompt.",
-        n=N(say="Think of a traffic light at a junction. You do not decide at the last second; you look at the light first. "
-                "We do the same with every task, before we type a single word. Let us see what makes a task green, amber or red.")))
-    s.append(cards3("c1safe", "c1", "Block 6 · green, amber, red", "Look at the light <span class=\"hl\">before you type.</span>",
-        [(t, d, "; ".join(x), "") for _k, t, d, x in C.SAFE], "When you are not sure, treat it as red and ask.",
-        n=N(time="4 min", say="Here are the three lights. (Read one example from each card.) Notice amber: it depends on your company. "
-                "If your company has not approved a Copilot account for HR work, every amber task becomes red. Your company's policy always comes first.",
-            silent="Ask: which light is a salary list with names?")))
-    s.append(sortslide("c1sort", "c1", "Demo 2.12 · card sort", 'Green, amber or red? <span class="hl">Tap a card.</span>', C.SORT, C.SORT_LABELS, did="d21",
-        n=N(say="Eight tasks from real HR work. I read each card, you call the color, then I tap it. If the room disagrees, we stop and talk about it. (Read the first card.)")))
-    s.append(term("c1t1", "c1", "Block 6 · the idea", "Redact first. <span class=\"hl\">Then ask.</span>", "Redaction",
-        "Replacing names with roles, and removing IDs, phone numbers, salaries and medical details, <b>before</b> a document goes anywhere near a prompt.",
-        "A note about Bader and Sara…", "…becomes a note about <b>Employee A and Colleague B</b>.", "Redaction happens before the prompt, not inside it.",
-        n=N(say="Redaction is the skill that turns many red tasks into amber ones. You remove who the person is, and you keep what happened. "
-                "One warning: asking Copilot to keep a secret does not protect anything. The protection is what you never typed.")))
-    s.append(check("c1chk1", "c1", "Your company has an approved Copilot account. A manager asks you to summarize a grievance letter that names two employees. <b>What first?</b>",
-        [("Paste it as it is: the account is approved", 0, "An approved account still gets the minimum data."),
-         ("Replace the names and IDs, then use the approved account", 1, "Right. Redact first, then the approved account."),
-         ("Use your personal Copilot at home tonight", 0, "Never. Work data stays in the approved account.")],
-        n=N(say="Quick check. (Wait for hands, then tap.) Approved account and redaction: you need both.")))
-    s.append(live("c1live", "c1", "d21b", "Redact first. <span class=\"hl\">Then ask.</span>",
-        "A case note redacted on the trainer screen, then a summary request that holds only the redacted text.", "Whether the summary guesses anything that was removed.",
-        n=N(say="(Show the original note on your own screen only.) I am not pasting this anywhere. (Redact it aloud: names, ID, phone, salary, medical reason.) "
-                "Now Copilot sees only roles and facts. (Run the request.) Read the summary with me. Did it invent a reason for the absence? It should not, and if it does, we delete it.")))
-    s.append(task("c1task", "c1", "t21", n=N(say="Your turn. The same kind of note, on your own laptop, in Word. You redact by hand: no Copilot until nothing sensitive is left. "
-                                                "Ten minutes. (Start the timer.)")))
-    s.append(rule("c1deb", "c1", "Block 6 · debrief", "Six details out. <span class=\"hl\">The case is still clear.</span>",
-        "Redaction removed who the people are, not what happened. A summary of the redacted note is just as useful to the file.",
-        n=N(do="(Ask one person which item was hardest to spot.)", expect="The salary or the medical reason, because they sit inside a sentence.",
-            say="The easy ones are the names. The dangerous ones hide inside a sentence, like a salary in brackets, or a surgery in a survey comment. Read every sentence, not only the headings. Now, today on one slide.")))
-    # Wrap · which app for which job
-    s.append(tslide("c8apps", "c8", "Which app for which job", "Five apps. <span class=\"hl\">One habit.</span>", ["HR job", "Where", "Remember"],
-        [["Prepare a meeting", "Copilot Chat or Word", "Only approved facts"], ["Recap a meeting", "Teams (Premium) or Chat with the transcript", "What, who, by when"],
-         ["Follow up and remind", "Outlook", "Same owners, same dates"], ["Check a figure", "Excel, or Chat with the file", "Against a control total"],
-         ["Find training needs", "Forms, then Excel or Forms", "Every question serves a decision; clean, then count"], ["Present to managers", "PowerPoint, or Chat for the outline", "Every number matches its source"],
-         ["Anything with people's data", "Any app", "Green, amber or red first; redact, then ask"]],
-        "Copilot drafts. You check. Authorized HR staff decide.",
-        n=N(time="14:50-15:00", say="Here is today on one slide. Seven jobs, the app that fits, and the one check you never skip. "
-              "Take a photo if you like; it is also on the cheat sheet. Which row will you use first at work?", expect="Recaps and follow-ups.")))
-    s.append(wrap("w2", "c8", "Clear meetings, checked figures, <span class=\"hl\">safe data.</span>",
-        [(1, "You built", "A meeting pack and recap, follow-ups, checked figures and a chart, a training needs form and its findings, two decks and a redacted note."),
-         (2, "You found", "An idea nobody agreed, duplicate requests, payroll or overtime items to confirm, a ranking that changed after cleaning, and six sensitive details."),
-         (3, "The habit", "Copilot drafts. You check. Authorized HR staff decide.")],
-        "Tomorrow: built-in agents, your own HR agent, three Power Automate demos, and how to map an HR workflow.",
-        n=N(say="Look at what you made today. (Read the three cards.) Tomorrow we build tools that other people can use, and we look at whole HR processes, not single tasks.", do="(If time allows, go on to the extra: Copilot Notebooks. If not, go to the last slide.)")))
+                "(If time allows, go on to the Notebooks extra. If not, go to the last slide.)")))
     # Extra · Copilot Notebooks (moved from Day 1 Block 3, 14 Dec 2026, Aya: Day 1 covered Word only). Run it only if time allows.
-    s.append(story("c9story", "c9", "Extra · Copilot Notebooks", "Wednesday 11 November, 15:00",
+    s.append(story("c9story", "c9", "Extra · Copilot Notebooks", "Wednesday 11 November, 14:45",
         "Every week Personnel gets the same questions: carry-over, start times, how to ask for training. Each time, Fatma opens three policies and starts from zero.",
         "Same questions, <span class=\"hl\">same three files.</span>", "Build a Copilot Notebook from the policies, then use it to answer real questions and check every answer.",
-        n=N(time="15:00-16:05, if time allows", say="We have time for one extra. (Read the story.) Same questions, same three files, every week. Each of you builds a notebook, and then uses it to answer real questions.",
+        n=N(time="14:45-15:50, if time allows", say="One more extra, if we have time. (Read the story.) Same questions, same three files, every week. Each of you builds a notebook, and then uses it to answer real questions.",
             more=["This block is optional. If time is short, skip to the last slide. The steps are on the Day 2 lab page, so people can do it on their own later."])))
     s.append(term("c9t1", "c9", "Extra · the idea", "Your files and your rules, <span class=\"hl\">in one place.</span>", "Copilot Notebook",
         "A workspace in Copilot that keeps your files, your instructions and your chats together. It answers only from the files you add, not from the web.",
@@ -706,7 +706,7 @@ def day2():
 def day3():
     s = opening(3)
     s.append(rule("e0rule", "e0", "Callback · Day 2", "Safe data, checked figures, <span class=\"hl\">clear slides.</span>",
-        "Yesterday you recapped a meeting into actions, checked a training count, built a training needs form and read its answers, made two decks and redacted a note. Three questions, then today.",
+        "Yesterday you recapped a meeting into actions, checked a training count, made two decks and redacted a note. Three questions, then today.",
         n=N(time="09:00-09:10", do="(Ask for hands.) Who used Copilot at work after yesterday?", say="Good morning, and welcome to the last day. Three quick questions on yesterday first.")))
     s.append(check("e0chk1", "e0", "A colleague wants Copilot to check a salary list <b>with every employee's name</b>. <b>What color is it?</b>",
         [("Green: it stays inside HR", 0, "Inside HR is not the test. Named salaries are red."),
@@ -950,8 +950,8 @@ def day3():
 
 TOPICS = {1: {"open": "Opening", "b1": "Block 1 · How generative AI and Copilot work", "b2": "Block 2 · Writing a clear prompt", "b4": "Block 3 · Copilot in Word, then Outlook", "b5": "Prompt Bank and wrap", "close": "Close"},
           2: {"open": "Opening", "c0": "Callback quiz", "c2": "Block 1 · Before and after the meeting", "c3": "Block 2 · Follow-ups and reminders",
-              "c4": "Block 3 · Excel: figures you can check", "c5": "Block 4 · Microsoft Forms: find the training needs", "c6": "Block 5 · PowerPoint: present what you found",
-              "c1": "Block 6 · Protecting employee data", "c8": "Which app for which job", "c9": "Extra · Copilot Notebooks: your policies in one place", "close": "Close"},
+              "c4": "Block 3 · Excel: figures you can check", "c5": "Extra · Microsoft Forms: find the training needs", "c6": "Block 4 · PowerPoint: build and check a deck",
+              "c1": "Block 5 · Protecting employee data", "c8": "Which app for which job", "c9": "Extra · Copilot Notebooks: your policies in one place", "close": "Close"},
           3: {"open": "Opening", "e0": "Callback quiz", "e1": "Block 1 · Scheduled prompts and built-in agents", "e2": "Block 2 · Build your own agent", "e3": "Block 3 · Power Automate: when to automate",
               "e4": "Block 4 · From one task to a workflow", "e5": "Copilot, agent or flow?", "e6": "Share-outs", "e7": "Post-MAP and survey", "close": "Close"}}
 DAYFN = {1: day1, 2: day2, 3: day3}

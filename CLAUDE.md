@@ -174,3 +174,12 @@ Cohort 1 (AIFHR-Nov/Nov-26) ran 17 to 19 November 2026. See Decision 43.
     the wrap 13:35-13:55. The Day 2 callback and the Day 1 Prompt Bank and wrap no longer mention a notebook. The Day 2 wrap slide
     (w2) uses topic c8, so the deck sections run Wrap, Extra, Close. Slides: Day 1 61, Day 2 70, Day 3 57. Sample files,
     MAP questions and survey payloads did not change.
+46. 14 Dec 2026, 08:42, before Day 2 (Aya): "Remove Forms. Outlook, Excel and PowerPoint. Forms and Notebooks are extra."
+    Day 2 core: callback, Block 1 meetings (2.1, 2.2), Block 2 Outlook (2.3, 2.4), Block 3 Excel (2.5, 2.6), lunch, Block 4 PowerPoint
+    (12:15-13:00, Tasks 2.7 and 2.8), Block 5 protecting employee data (13:00-13:30, Task 2.9), wrap 13:30-13:40, so the day fits
+    09:00-14:00. Extras after the wrap, if time allows: Microsoft Forms (13:40-14:45, Tasks 2.10 to 2.12) and Copilot Notebooks
+    (14:45-15:50, Tasks 2.13 and 2.14). Day 2 numbers were remapped (old 2.7-2.9 = new 2.10-2.12, old 2.10-2.12 = new 2.7-2.9);
+    demo keys did not change. Task 2.7 now builds slides from the Q3 HR report (data.Q3), not from the Forms findings. The safe data
+    story, card sort script and debrief no longer point to the survey comment. The afternoon break is gone. The Day 3 callback
+    no longer mentions a training needs form. The sample files' About boxes carry the new numbers. MAP questions (none on Forms)
+    and survey payloads did not change. Slides: Day 1 61, Day 2 70, Day 3 57.

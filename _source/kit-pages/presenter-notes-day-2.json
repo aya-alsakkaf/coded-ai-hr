@@ -1,19 +1,19 @@
 [
 {
-"say": "Good morning, and welcome back. Yesterday you learned to ask clearly and check everything. Today we run meetings, check numbers, build a training needs form, make slides, and finish with the most important habit: protecting people's data. Please open Copilot Chat while I start.",
+"say": "Good morning, and welcome back. Yesterday you learned to ask clearly and check everything. Today we run meetings, check numbers, make slides, and finish with the most important habit: protecting people's data. Please open Copilot Chat while I start.",
 "do": "(Before 09:00: check that every laptop has Copilot Chat open, and that people downloaded today's files from the Day 2 page.)",
 "expect": null,
 "silent": null,
 "fallback": null,
 "more": [
-"Housekeeping: breaks at 10:45 and 13:20, lunch and Dhuhr at 11:35.",
-"Block 4 needs Microsoft Forms: ask people to open forms.cloud.microsoft once before lunch and check they can sign in."
+"Housekeeping: a break at 10:45, lunch and Dhuhr at 11:35. We finish by 14:00.",
+"Forms and Notebooks are extras at the end, only if time allows."
 ],
 "time": "09:00",
 "t": "open",
 "k": "cover",
 "h": "Cover: welcome",
-"flat": "09:00. · Do: (Before 09:00: check that every laptop has Copilot Chat open, and that people downloaded today's files from the Day 2 page.) · Housekeeping: breaks at 10:45 and 13:20, lunch and Dhuhr at 11:35. · Block 4 needs Microsoft Forms: ask people to open forms.cloud.microsoft once before lunch and check they can sign in. · Say: “Good morning, and welcome back. Yesterday you learned to ask clearly and check everything. Today we run meetings, check numbers, build a training needs form, make slides, and finish with the most important habit: protecting people's data. Please open Copilot Chat while I start.”"
+"flat": "09:00. · Do: (Before 09:00: check that every laptop has Copilot Chat open, and that people downloaded today's files from the Day 2 page.) · Housekeeping: a break at 10:45, lunch and Dhuhr at 11:35. We finish by 14:00. · Forms and Notebooks are extras at the end, only if time allows. · Say: “Good morning, and welcome back. Yesterday you learned to ask clearly and check everything. Today we run meetings, check numbers, make slides, and finish with the most important habit: protecting people's data. Please open Copilot Chat while I start.”"
 },
 {
 "say": "These are the four things you will be able to do by the end of today, on fictional Mutla files. Which one matters most for your own job? Tell your neighbor in one sentence.",
@@ -425,181 +425,17 @@
 "flat": "Do: (Ask each pair for one sentence: what was wrong, and how they found it.) · Say: “Two points from this block. First, the payroll system calculates salaries; Copilot should never recalculate them. It is a second pair of eyes before the file goes to the bank. Second, a fixed rule, like flag any change above a set amount, catches big numbers. Copilot can also say which change has no approved reason behind it, and ask why. Lunch and Dhuhr now. We start again at 12:15.”"
 },
 {
-"say": "Welcome back. Remember the memo you wrote yesterday about the 2027 training needs survey? Today we build the survey itself. (Read the story.) Who has sent a survey and then struggled with the answers? (Take two answers.)",
-"do": null,
-"expect": "Answers in many formats, people who never replied, free text that cannot be counted.",
-"silent": null,
-"fallback": null,
-"more": [],
-"time": "12:15-13:20",
-"t": "c5",
-"k": "story",
-"h": "Block 4 · Microsoft Forms: find the training needs",
-"flat": "12:15-13:20. · Expect: Answers in many formats, people who never replied, free text that cannot be counted. · Say: “Welcome back. Remember the memo you wrote yesterday about the 2027 training needs survey? Today we build the survey itself. (Read the story.) Who has sent a survey and then struggled with the answers? (Take two answers.)”"
-},
-{
-"say": "Forms is the tool many of you already use for registrations. With Copilot it can draft the whole form from a description, review it, and help you read the answers. But a form is only useful if it asks the right questions. So we start before the form: with the decisions.",
-"do": null,
-"expect": null,
-"silent": null,
-"fallback": null,
-"more": [
-"Copilot in Forms needs a Microsoft 365 Copilot license (Microsoft Support, Welcome to Copilot in Forms). Everyone else: Copilot Chat for the questions, then Quick import.",
-"Quick import takes a Word or PDF file from your computer and converts choice and text questions (Microsoft Support, Convert a Word or PDF form or quiz to Microsoft Forms)."
-],
-"time": "3 min",
-"t": "c5",
-"k": "list",
-"h": "What Copilot can do in Forms.",
-"flat": "3 min. · Copilot in Forms needs a Microsoft 365 Copilot license (Microsoft Support, Welcome to Copilot in Forms). Everyone else: Copilot Chat for the questions, then Quick import. · Quick import takes a Word or PDF file from your computer and converts choice and text questions (Microsoft Support, Convert a Word or PDF form or quiz to Microsoft Forms). · Say: “Forms is the tool many of you already use for registrations. With Copilot it can draft the whole form from a description, review it, and help you read the answers. But a form is only useful if it asks the right questions. So we start before the form: with the decisions.”"
-},
-{
-"say": "Three tests. Any question that fails one of them goes. The third one matters most in HR: a training needs form asks about teams, not about one named person.",
-"do": null,
-"expect": null,
-"silent": null,
-"fallback": null,
-"more": [],
-"time": "2 min",
-"t": "c5",
-"k": "cards",
-"h": "Three tests for every question.",
-"flat": "2 min. · Say: “Three tests. Any question that fails one of them goes. The third one matters most in HR: a training needs form asks about teams, not about one named person.”"
-},
-{
-"say": "(Run the weak request.) A survey in ten seconds. Read it with me. Who answers this? Which decision does it help? (Point to any name or rating question.) (New chat, attach the brief, run the requirements request.) Now every question has a decision next to it.",
-"do": null,
-"expect": "The weak request gives a generic employee survey: name, job title, rate your skills, which courses you like. Nothing ties to a decision, and some questions collect personal data. The requirements request gives the five decisions in the brief and eight or nine questions: unit, section, team size, the skill needed now, how many need it, the skill for two years, how to learn, the best quarter, and an optional comment.",
-"silent": null,
-"fallback": "Show the backup table on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.7.",
-"more": [
-"Click steps: (1) Open a new Copilot Chat. Paste the weak request first, with no file. Read the questions aloud. (2) Ask the room: which of these questions helps L&D decide anything? Who would answer it, staff or managers? (3) Open a new chat. Attach mutla-training-needs-brief-2027.docx. Paste the requirements request. Read the table row by row. (4) Point to each question and ask: which decision does it serve? Delete any question with no decision behind it."
-],
-"time": "4 min, live",
-"t": "c5",
-"k": "list",
-"h": "From a vague ask to requirements.",
-"flat": "4 min, live. · Expect: The weak request gives a generic employee survey: name, job title, rate your skills, which courses you like. Nothing ties to a decision, and some questions collect personal data. The requirements request gives the five decisions in the brief and eight or nine questions: unit, section, team size, the skill needed now, how many need it, the skill for two years, how to learn, the best quarter, and an optional comment. · Click steps: (1) Open a new Copilot Chat. Paste the weak request first, with no file. Read the questions aloud. (2) Ask the room: which of these questions helps L&D decide anything? Who would answer it, staff or managers? (3) Open a new chat. Attach mutla-training-needs-brief-2027.docx. Paste the requirements request. Read the table row by row. (4) Point to each question and ask: which decision does it serve? Delete any question with no decision behind it. · Fallback: Show the backup table on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.7. · Say: “(Run the weak request.) A survey in ten seconds. Read it with me. Who answers this? Which decision does it help? (Point to any name or rating question.) (New chat, attach the brief, run the requirements request.) Now every question has a decision next to it.”"
-},
-{
-"say": "Your turn, in pairs. A: the company survey from the brief. B: a form for your own unit. Decisions first, then questions, then cut to eight. Twelve minutes. (Start the timer.)",
-"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "A: the five decisions in the brief, and eight or nine questions with the 8 units and the course list as choices, no personal data, and the comment question optional. B: a short plan for one unit where every question serves a decision and nothing asks about one named person.",
-"silent": null,
-"fallback": "No Copilot: write the decisions and questions by hand from the brief. The method matters more than the tool.",
-"more": [
-"Give the hint at about 4 min.",
-"Fast finishers have an extra task on the slide."
-],
-"time": "12 min work, then share",
-"t": "c5",
-"k": "task",
-"h": "Your turn 2.7: Brainstorm the requirements (12 min, in pairs)",
-"flat": "12 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A: the five decisions in the brief, and eight or nine questions with the 8 units and the course list as choices, no personal data, and the comment question optional. B: a short plan for one unit where every question serves a decision and nothing asks about one named person. · Give the hint at about 4 min. · Fast finishers have an extra task on the slide. · Fallback: No Copilot: write the decisions and questions by hand from the brief. The method matters more than the tool. · Say: “Your turn, in pairs. A: the company survey from the brief. B: a form for your own unit. Decisions first, then questions, then cut to eight. Twelve minutes. (Start the timer.)”"
-},
-{
-"say": "(New Form, paste the request, Keep it.) Copilot follows a list best. Now I check every question against the plan. (Fix one thing by hand.) (Settings.) Only people in our organization. Do we record names? (Take answers.) (Show the QR code.) Please answer my form now with made-up answers. Two minutes.",
-"do": null,
-"expect": "A nine-question form called Mutla 2027 training needs survey. Copilot may add a question (often name or email), turn a number into ranges, or make the comment required. Each of these gets fixed by hand before the link goes out.",
-"silent": null,
-"fallback": "No Copilot in Forms: Copilot Chat writes the questions, then Quick import from Word (choice and text questions only), or build the nine questions by hand. The backup is on the Day 2 backup results page, Demo 2.8.",
-"more": [
-"Click steps: (1) Open forms.cloud.microsoft (or forms.office.com) with the training account. Select New Form. In the Draft with Copilot box, paste the request. Select Keep it. (2) Check every question against the plan: the type, the 8 units, the course list with Other, the numbers, required or not. Fix one thing by hand on screen. (3) Open Settings: only people in my organization can respond. Talk about whether to record names (see the discussion). (4) Select Collect responses, then copy the link or show the QR code. The room answers once with made-up answers: two minutes. Keep the form open for Demo 2.9. (5) No Draft with Copilot: ask Copilot Chat for the same questions as a numbered list with each choice on its own line, paste it into Word, save it, then Forms > Quick import."
-],
-"time": "5 min, live",
-"t": "c5",
-"k": "list",
-"h": "Draft the form with Copilot in Forms.",
-"flat": "5 min, live. · Expect: A nine-question form called Mutla 2027 training needs survey. Copilot may add a question (often name or email), turn a number into ranges, or make the comment required. Each of these gets fixed by hand before the link goes out. · Click steps: (1) Open forms.cloud.microsoft (or forms.office.com) with the training account. Select New Form. In the Draft with Copilot box, paste the request. Select Keep it. (2) Check every question against the plan: the type, the 8 units, the course list with Other, the numbers, required or not. Fix one thing by hand on screen. (3) Open Settings: only people in my organization can respond. Talk about whether to record names (see the discussion). (4) Select Collect responses, then copy the link or show the QR code. The room answers once with made-up answers: two minutes. Keep the form open for Demo 2.9. (5) No Draft with Copilot: ask Copilot Chat for the same questions as a numbered list with each choice on its own line, paste it into Word, save it, then Forms > Quick import. · Fallback: No Copilot in Forms: Copilot Chat writes the questions, then Quick import from Word (choice and text questions only), or build the nine questions by hand. The backup is on the Day 2 backup results page, Demo 2.8. · Say: “(New Form, paste the request, Keep it.) Copilot follows a list best. Now I check every question against the plan. (Fix one thing by hand.) (Settings.) Only people in our organization. Do we record names? (Take answers.) (Show the QR code.) Please answer my form now with made-up answers. Two minutes.”"
-},
-{
-"say": "Your turn. Your plan becomes your form. Check every question, then swap links with your partner and answer each other's form twice. Thirteen minutes. (Start the timer.)",
-"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "A working form that matches the plan from Task 2.7, shared with a partner, with at least two test answers.",
-"silent": null,
-"fallback": "No Copilot in Forms: Quick import from Word, or build it by hand. No Forms at all: write the form in Word as a table and pair with a neighbor who has Forms.",
-"more": [
-"Give the hint at about 5 min.",
-"Fast finishers have an extra task on the slide.",
-"No Draft with Copilot: Copilot Chat writes the questions as a numbered list, paste into Word, save, then Quick import in Forms."
-],
-"time": "15 min work, then share",
-"t": "c5",
-"k": "task",
-"h": "Your turn 2.8: Build your form (15 min, on your own)",
-"flat": "15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A working form that matches the plan from Task 2.7, shared with a partner, with at least two test answers. · Give the hint at about 5 min. · Fast finishers have an extra task on the slide. · No Draft with Copilot: Copilot Chat writes the questions as a numbered list, paste into Word, save, then Quick import in Forms. · Fallback: No Copilot in Forms: Quick import from Word, or build it by hand. No Forms at all: write the form in Word as a table and pair with a neighbor who has Forms. · Say: “Your turn. Your plan becomes your form. Check every question, then swap links with your partner and answer each other's form twice. Thirteen minutes. (Start the timer.)”"
-},
-{
-"say": "(Responses page, Copilot in Forms.) Your answers, summarized. Check one number with me. (Open the practice export, run the first count, write the top three on the board.) (Run the problems request. Point to the personal comment by its row number only.) (Run the clean count.) Look at the board. Excel is first now. Nothing in the data changed. Only the cleaning did.",
-"do": null,
-"expect": "Count as it is: Safety leadership 10, Supervisory skills 8, Excel for HR reporting 6. Problems: row 1 is a test; rows 34 and 35 are the same manager; Excel is written five ways; row 4 names a person and a health detail. Cleaned: Excel for HR reporting 11 answers, 59 people; Safety leadership 10 answers, 53 people; Supervisory skills 8 answers, 47 people. 44 of 52 managers answered (85%); IT 2 of 6.",
-"silent": null,
-"fallback": "If Copilot in Forms is not available, use Open results in Excel. If the upload fails, show the backup tables. The backup is on the Day 2 backup results page, Demo 2.9.",
-"more": [
-"Click steps: (1) In the demo form, open Responses. Show the room's answers. Open Copilot in Forms and ask for the main training needs by unit, with the number of answers behind each point. Check one number against the chart. (2) Then: imagine it is Thursday 17 December 2026 and the survey has closed. Open mutla-training-needs-responses-2027.xlsx in Excel with Copilot, or attach it to Copilot Chat. (3) Run the count request. Write the top three on the board. (4) Run the problems request. Show the test row, the manager who answered twice and Excel written five ways. Do not read the personal comment aloud: point to its row ID only. (5) Run the clean count. Compare the new top three with the board."
-],
-"time": "5 min, live",
-"t": "c5",
-"k": "list",
-"h": "From answers to findings.",
-"flat": "5 min, live. · Expect: Count as it is: Safety leadership 10, Supervisory skills 8, Excel for HR reporting 6. Problems: row 1 is a test; rows 34 and 35 are the same manager; Excel is written five ways; row 4 names a person and a health detail. Cleaned: Excel for HR reporting 11 answers, 59 people; Safety leadership 10 answers, 53 people; Supervisory skills 8 answers, 47 people. 44 of 52 managers answered (85%); IT 2 of 6. · Click steps: (1) In the demo form, open Responses. Show the room's answers. Open Copilot in Forms and ask for the main training needs by unit, with the number of answers behind each point. Check one number against the chart. (2) Then: imagine it is Thursday 17 December 2026 and the survey has closed. Open mutla-training-needs-responses-2027.xlsx in Excel with Copilot, or attach it to Copilot Chat. (3) Run the count request. Write the top three on the board. (4) Run the problems request. Show the test row, the manager who answered twice and Excel written five ways. Do not read the personal comment aloud: point to its row ID only. (5) Run the clean count. Compare the new top three with the board. · Fallback: If Copilot in Forms is not available, use Open results in Excel. If the upload fails, show the backup tables. The backup is on the Day 2 backup results page, Demo 2.9. · Say: “(Responses page, Copilot in Forms.) Your answers, summarized. Check one number with me. (Open the practice export, run the first count, write the top three on the board.) (Run the problems request. Point to the personal comment by its row number only.) (Run the clean count.) Look at the board. Excel is first now. Nothing in the data changed. Only the cleaning did.”"
-},
-{
-"say": "Your turn, in pairs. A: the closed 2027 survey: clean it, count it, check it against who was invited, then write your findings. B: your own form with Copilot in Forms, if you have three answers. Fifteen minutes. (Start the timer.)",
-"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "A: two rows not counted (rows 34 and 1), Excel counted once, Excel for HR reporting 11 answers and 59 people; Safety leadership 10 answers and 53 people; Supervisory skills 8 answers and 47 people; 44 of 52 answered; IT answered least; the personal comment left out. B: a summary where two numbers match the raw answers.",
-"silent": null,
-"fallback": "If the upload fails: in Excel, filter the skill column and read every value in the list. Short of time: show the backup tables.",
-"more": [
-"Give the hint at about 5 min.",
-"Fast finishers have an extra task on the slide.",
-"A: HR has more answers than HR managers. That is the clue to the test answer and the manager who answered twice.",
-"A: row 4 names a person and a health detail. It never goes into a summary or a slide."
-],
-"time": "15 min work, then share",
-"t": "c5",
-"k": "task",
-"h": "Your turn 2.9: Analyze the 2027 responses (15 min, in pairs)",
-"flat": "15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A: two rows not counted (rows 34 and 1), Excel counted once, Excel for HR reporting 11 answers and 59 people; Safety leadership 10 answers and 53 people; Supervisory skills 8 answers and 47 people; 44 of 52 answered; IT answered least; the personal comment left out. B: a summary where two numbers match the raw answers. · Give the hint at about 5 min. · Fast finishers have an extra task on the slide. · A: HR has more answers than HR managers. That is the clue to the test answer and the manager who answered twice. · A: row 4 names a person and a health detail. It never goes into a summary or a slide. · Fallback: If the upload fails: in Excel, filter the skill column and read every value in the list. Short of time: show the backup tables. · Say: “Your turn, in pairs. A: the closed 2027 survey: clean it, count it, check it against who was invited, then write your findings. B: your own form with Copilot in Forms, if you have three answers. Fifteen minutes. (Start the timer.)”"
-},
-{
-"say": "(Tap after hands.) Clean, then count. And write down what you cleaned, so someone else gets the same number.",
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "c5",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice. · Say: “(Tap after hands.) Clean, then count. And write down what you cleaned, so someone else gets the same number.”"
-},
-{
-"say": "Two lessons. A good form prevents messy answers: choices wherever you have a list. And a check against who was invited finds what should not be counted. Keep your findings: you present them after the break. (Press the cup button.)",
-"do": "(Ask one pair for their five findings.)",
-"expect": "Most pairs found the test answer; fewer found the manager who answered twice.",
-"silent": null,
-"fallback": null,
-"more": [],
-"time": null,
-"t": "c5",
-"k": "rule",
-"h": "Clean, then count. The ranking changed.",
-"flat": "Do: (Ask one pair for their five findings.) · Expect: Most pairs found the test answer; fewer found the manager who answered twice. · Say: “Two lessons. A good form prevents messy answers: choices wherever you have a list. And a check against who was invited finds what should not be counted. Keep your findings: you present them after the break. (Press the cup button.)”"
-},
-{
-"say": "Welcome back. A tool many of you asked about: PowerPoint. Your training needs findings become slides. (Read the story.) How long does a ten-slide deck take you today?",
+"say": "Welcome back. A tool many of you asked about: PowerPoint. (Read the story.) How long does a ten-slide deck take you today?",
 "do": null,
 "expect": "Two hours, half a day.",
 "silent": null,
 "fallback": null,
 "more": [],
-"time": "13:35-14:20",
+"time": "12:15-13:00",
 "t": "c6",
 "k": "story",
-"h": "Block 5 · PowerPoint: present what you found",
-"flat": "13:35-14:20. · Expect: Two hours, half a day. · Say: “Welcome back. A tool many of you asked about: PowerPoint. Your training needs findings become slides. (Read the story.) How long does a ten-slide deck take you today?”"
+"h": "Block 4 · PowerPoint: build and check a deck",
+"flat": "12:15-13:00. · Expect: Two hours, half a day. · Say: “Welcome back. A tool many of you asked about: PowerPoint. (Read the story.) How long does a ten-slide deck take you today?”"
 },
 {
 "say": "Four things to know. It can build a first deck from a request or from a document, edit it in rounds, and summarize a deck you received. If your label does not include Copilot in PowerPoint, Copilot Chat writes the outline and you paste it in. The result is the same: a first draft you check.",
@@ -621,7 +457,7 @@
 "do": null,
 "expect": "From the prompt: tidy slides with times and rules Copilot made up (often a start between 7:00 and 9:00) and no pilot result. From the brief: five slides: why the change, the new times, permissions, the pilot result (38% fewer late arrivals in 8 weeks), and where to send questions.",
 "silent": null,
-"fallback": "Show the backup outline on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.10.",
+"fallback": "Show the backup outline on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.7.",
 "more": [
 "Click steps: (1) First, from a prompt only: in PowerPoint, Copilot > Create a presentation about..., with the one-line request and no file. Read the times on the slides aloud. (2) Then from a document: Create a presentation from file, and pick the brief. In Copilot Chat: attach the brief and paste the full request. (3) Put the two decks side by side. Check the times and the pilot number against the brief."
 ],
@@ -629,37 +465,37 @@
 "t": "c6",
 "k": "list",
 "h": "From a prompt, then from a document.",
-"flat": "6 min, live. · Expect: From the prompt: tidy slides with times and rules Copilot made up (often a start between 7:00 and 9:00) and no pilot result. From the brief: five slides: why the change, the new times, permissions, the pilot result (38% fewer late arrivals in 8 weeks), and where to send questions. · Click steps: (1) First, from a prompt only: in PowerPoint, Copilot > Create a presentation about..., with the one-line request and no file. Read the times on the slides aloud. (2) Then from a document: Create a presentation from file, and pick the brief. In Copilot Chat: attach the brief and paste the full request. (3) Put the two decks side by side. Check the times and the pilot number against the brief. · Fallback: Show the backup outline on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.10. · Say: “(Run the one-line request, no file.) Tidy slides in a minute. Read the start times with me. Where did they come from? Nowhere: Copilot guessed. (Create the deck from the brief.) Now every time comes from the brief. (Check each time and number against the brief.) A prompt gives you a structure. A document gives you the facts.”"
+"flat": "6 min, live. · Expect: From the prompt: tidy slides with times and rules Copilot made up (often a start between 7:00 and 9:00) and no pilot result. From the brief: five slides: why the change, the new times, permissions, the pilot result (38% fewer late arrivals in 8 weeks), and where to send questions. · Click steps: (1) First, from a prompt only: in PowerPoint, Copilot > Create a presentation about..., with the one-line request and no file. Read the times on the slides aloud. (2) Then from a document: Create a presentation from file, and pick the brief. In Copilot Chat: attach the brief and paste the full request. (3) Put the two decks side by side. Check the times and the pilot number against the brief. · Fallback: Show the backup outline on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.7. · Say: “(Run the one-line request, no file.) Tidy slides in a minute. Read the start times with me. Where did they come from? Nowhere: Copilot guessed. (Create the deck from the brief.) Now every time comes from the brief. (Check each time and number against the brief.) A prompt gives you a structure. A document gives you the facts.”"
 },
 {
-"say": "Your turn, the same two ways. First a deck from one line, and you circle what it made up. Then the deck from your Task 2.9 findings. Check every number on every slide. Twelve minutes. (Start the timer.)",
+"say": "Your turn, the same two ways. First a deck from one line, and you circle what it made up. Then the deck from the Q3 HR report. Check every number on every slide. Twelve minutes. (Start the timer.)",
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "The prompt-only deck has needs and numbers Copilot made up. The deck from the findings shows 44 of 52 answers, Excel for HR reporting 11 answers and 59 people; Safety leadership 10 answers and 53 people; Supervisory skills 8 answers and 47 people, IT to follow up, and the next step, every number matching the findings.",
+"expect": "The prompt-only deck has figures Copilot made up. The deck from the report uses the report's own figures: Headcount 2,463 on 30 June and 2,486 on 30 September: 61 joiners, 38 leavers, turnover 1.5%. 58 vacancies open, 22 filled in the quarter; 68 days to fill against a 60-day target. 398 training requests (checked), 34 courses, 1,184 participant days. Overtime 4,920 hours, KWD 41,300. Job evaluation: 21 of 36 jobs evaluated. Open questions stay questions: Ramadan hours, and field staff on rotation.",
 "silent": null,
-"fallback": "Without Copilot in PowerPoint, the outline from Copilot Chat is enough. No findings from Task 2.9: use the findings on the trainer screen.",
+"fallback": "Without Copilot in PowerPoint, the outline from Copilot Chat is enough.",
 "more": [
 "Give the hint at about 4 min."
 ],
 "time": "12 min work, then share",
 "t": "c6",
 "k": "task",
-"h": "Your turn 2.10: From a prompt, then from your findings (12 min, on your own)",
-"flat": "12 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: The prompt-only deck has needs and numbers Copilot made up. The deck from the findings shows 44 of 52 answers, Excel for HR reporting 11 answers and 59 people; Safety leadership 10 answers and 53 people; Supervisory skills 8 answers and 47 people, IT to follow up, and the next step, every number matching the findings. · Give the hint at about 4 min. · Fallback: Without Copilot in PowerPoint, the outline from Copilot Chat is enough. No findings from Task 2.9: use the findings on the trainer screen. · Say: “Your turn, the same two ways. First a deck from one line, and you circle what it made up. Then the deck from your Task 2.9 findings. Check every number on every slide. Twelve minutes. (Start the timer.)”"
+"h": "Your turn 2.7: From a prompt, then from the Q3 HR report (12 min, on your own)",
+"flat": "12 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: The prompt-only deck has figures Copilot made up. The deck from the report uses the report's own figures: Headcount 2,463 on 30 June and 2,486 on 30 September: 61 joiners, 38 leavers, turnover 1.5%. 58 vacancies open, 22 filled in the quarter; 68 days to fill against a 60-day target. 398 training requests (checked), 34 courses, 1,184 participant days. Overtime 4,920 hours, KWD 41,300. Job evaluation: 21 of 36 jobs evaluated. Open questions stay questions: Ramadan hours, and field staff on rotation. · Give the hint at about 4 min. · Fallback: Without Copilot in PowerPoint, the outline from Copilot Chat is enough. · Say: “Your turn, the same two ways. First a deck from one line, and you circle what it made up. Then the deck from the Q3 HR report. Check every number on every slide. Twelve minutes. (Start the timer.)”"
 },
 {
-"say": "(Run the edit request on the deck from Demo 2.10.) A new slide, a plainer slide, notes everywhere. After every round of edits, I check the numbers again, because each round is a new draft.",
+"say": "(Run the edit request on the deck from Demo 2.7.) A new slide, a plainer slide, notes everywhere. After every round of edits, I check the numbers again, because each round is a new draft.",
 "do": null,
 "expect": "A new slide 3 with three bullets for managers, a plainer slide 4, and speaker notes on every slide. The times (6:30 to 8:00) and the pilot result (38%) are unchanged.",
 "silent": null,
-"fallback": "Show the backup on the trainer screen. Without Copilot in PowerPoint, run the request in Copilot Chat on the outline. The backup is on the Day 2 backup results page, Demo 2.11.",
+"fallback": "Show the backup on the trainer screen. Without Copilot in PowerPoint, run the request in Copilot Chat on the outline. The backup is on the Day 2 backup results page, Demo 2.8.",
 "more": [
-"Click steps: (1) Stay in the deck from Demo 2.10. Open Copilot in PowerPoint. (Without it: paste the outline into Copilot Chat with the same request.) (2) Paste the edit request. Show the new slide, the rewritten slide and the notes. (3) Use Designer for a layout if it is available. Then check every number on screen against the brief."
+"Click steps: (1) Stay in the deck from Demo 2.7. Open Copilot in PowerPoint. (Without it: paste the outline into Copilot Chat with the same request.) (2) Paste the edit request. Show the new slide, the rewritten slide and the notes. (3) Use Designer for a layout if it is available. Then check every number on screen against the brief."
 ],
 "time": "4 min, live",
 "t": "c6",
 "k": "list",
 "h": "Edit the deck in rounds.",
-"flat": "4 min, live. · Expect: A new slide 3 with three bullets for managers, a plainer slide 4, and speaker notes on every slide. The times (6:30 to 8:00) and the pilot result (38%) are unchanged. · Click steps: (1) Stay in the deck from Demo 2.10. Open Copilot in PowerPoint. (Without it: paste the outline into Copilot Chat with the same request.) (2) Paste the edit request. Show the new slide, the rewritten slide and the notes. (3) Use Designer for a layout if it is available. Then check every number on screen against the brief. · Fallback: Show the backup on the trainer screen. Without Copilot in PowerPoint, run the request in Copilot Chat on the outline. The backup is on the Day 2 backup results page, Demo 2.11. · Say: “(Run the edit request on the deck from Demo 2.10.) A new slide, a plainer slide, notes everywhere. After every round of edits, I check the numbers again, because each round is a new draft.”"
+"flat": "4 min, live. · Expect: A new slide 3 with three bullets for managers, a plainer slide 4, and speaker notes on every slide. The times (6:30 to 8:00) and the pilot result (38%) are unchanged. · Click steps: (1) Stay in the deck from Demo 2.7. Open Copilot in PowerPoint. (Without it: paste the outline into Copilot Chat with the same request.) (2) Paste the edit request. Show the new slide, the rewritten slide and the notes. (3) Use Designer for a layout if it is available. Then check every number on screen against the brief. · Fallback: Show the backup on the trainer screen. Without Copilot in PowerPoint, run the request in Copilot Chat on the outline. The backup is on the Day 2 backup results page, Demo 2.8. · Say: “(Run the edit request on the deck from Demo 2.7.) A new slide, a plainer slide, notes everywhere. After every round of edits, I check the numbers again, because each round is a new draft.”"
 },
 {
 "say": "Second exercise, and you choose. A: a deck someone made in a hurry, with nine problems in nine slides. Fix it in rounds. B: your own meeting, from this morning's agenda and brief. Fourteen minutes. (Start the timer.)",
@@ -676,7 +512,7 @@
 "time": "18 min work, then share",
 "t": "c6",
 "k": "task",
-"h": "Your turn 2.11: Fix a messy deck, or build your own (18 min, on your own)",
+"h": "Your turn 2.8: Fix a messy deck, or build your own (18 min, on your own)",
 "flat": "18 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A: nine slides become eight: one training slide with 398, no names or salaries, the pilot at 38% for one division, owners or [to confirm] on the next steps, and speaker notes throughout. B: a deck that follows the agenda, a slide that asks the open question, speaker notes, and every date and number as in the case file. · Give the hint at about 6 min. · Fast finishers have an extra task on the slide. · A: the deck repeats the training slide with two numbers, shows names and salaries, and overstates the pilot. · Source for the features: Microsoft Support, Create a presentation from a file, and Add speaker notes with Copilot. · Fallback: Without Copilot in PowerPoint: A, paste the fix list from Copilot Chat and edit by hand. B, ask Copilot Chat for the outline first. · Say: “Second exercise, and you choose. A: a deck someone made in a hurry, with nine problems in nine slides. Fix it in rounds. B: your own meeting, from this morning's agenda and brief. Fourteen minutes. (Start the timer.)”"
 },
 {
@@ -706,17 +542,17 @@
 "flat": "Do: (Ask one person to show one slide and its notes.) · Say: “Look at the speaker notes. If a colleague had to present your deck tomorrow, could they? That is the test. One last block: the habit that protects everything you made today.”"
 },
 {
-"say": "All day you worked on practice files. In Task 2.9 one manager wrote an employee's name and his surgery into a comment box. Tomorrow you give agents files, and next week you go back to real work. So we end with the most important habit. (Read the story.) Stop Fatma. What should she do before she presses Send? Call it out.",
+"say": "All day you worked on practice files. The messy deck even had names and salaries on a slide for a committee. Tomorrow you give agents files, and next week you go back to real work. So we end with the most important habit. (Read the story.) Stop Fatma. What should she do before she presses Send? Call it out.",
 "do": null,
 "expect": "Remove the names. Do not use Copilot. Ask IT.",
 "silent": null,
 "fallback": null,
 "more": [],
-"time": "14:20-14:50",
+"time": "13:00-13:30",
 "t": "c1",
 "k": "story",
-"h": "Block 6 · Protecting employee data",
-"flat": "14:20-14:50. · Expect: Remove the names. Do not use Copilot. Ask IT. · Say: “All day you worked on practice files. In Task 2.9 one manager wrote an employee's name and his surgery into a comment box. Tomorrow you give agents files, and next week you go back to real work. So we end with the most important habit. (Read the story.) Stop Fatma. What should she do before she presses Send? Call it out.”"
+"h": "Block 5 · Protecting employee data",
+"flat": "13:00-13:30. · Expect: Remove the names. Do not use Copilot. Ask IT. · Say: “All day you worked on practice files. The messy deck even had names and salaries on a slide for a committee. Tomorrow you give agents files, and next week you go back to real work. So we end with the most important habit. (Read the story.) Stop Fatma. What should she do before she presses Send? Call it out.”"
 },
 {
 "say": "Think of a traffic light at a junction. You do not decide at the last second; you look at the light first. We do the same with every task, before we type a single word. Let us see what makes a task green, amber or red.",
@@ -788,7 +624,7 @@
 "do": null,
 "expect": "A three-line summary (what happened, the request, the next step) that names nobody and does not guess the removed detail.",
 "silent": null,
-"fallback": "Show the backup table on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.12b.",
+"fallback": "Show the backup table on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.9b.",
 "more": [
 "Click steps: (1) Show the note before redaction on the trainer screen only. Never paste it. (2) Redact it aloud: roles for names, no ID, phone, salary or medical detail. (3) Open a new Copilot Chat. Paste the request with the redacted note in it. Read the summary: does it guess the removed detail?"
 ],
@@ -796,7 +632,7 @@
 "t": "c1",
 "k": "list",
 "h": "Redact first. Then ask.",
-"flat": "5 min, live. · Expect: A three-line summary (what happened, the request, the next step) that names nobody and does not guess the removed detail. · Click steps: (1) Show the note before redaction on the trainer screen only. Never paste it. (2) Redact it aloud: roles for names, no ID, phone, salary or medical detail. (3) Open a new Copilot Chat. Paste the request with the redacted note in it. Read the summary: does it guess the removed detail? · Fallback: Show the backup table on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.12b. · Say: “(Show the original note on your own screen only.) I am not pasting this anywhere. (Redact it aloud: names, ID, phone, salary, medical reason.) Now Copilot sees only roles and facts. (Run the request.) Read the summary with me. Did it invent a reason for the absence? It should not, and if it does, we delete it.”"
+"flat": "5 min, live. · Expect: A three-line summary (what happened, the request, the next step) that names nobody and does not guess the removed detail. · Click steps: (1) Show the note before redaction on the trainer screen only. Never paste it. (2) Redact it aloud: roles for names, no ID, phone, salary or medical detail. (3) Open a new Copilot Chat. Paste the request with the redacted note in it. Read the summary: does it guess the removed detail? · Fallback: Show the backup table on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.9b. · Say: “(Show the original note on your own screen only.) I am not pasting this anywhere. (Redact it aloud: names, ID, phone, salary, medical reason.) Now Copilot sees only roles and facts. (Run the request.) Read the summary with me. Did it invent a reason for the absence? It should not, and if it does, we delete it.”"
 },
 {
 "say": "Your turn. The same kind of note, on your own laptop, in Word. You redact by hand: no Copilot until nothing sensitive is left. Ten minutes. (Start the timer.)",
@@ -811,11 +647,11 @@
 "time": "11 min work, then share",
 "t": "c1",
 "k": "task",
-"h": "Your turn 2.12: Redact a case note (11 min, on your own)",
+"h": "Your turn 2.9: Redact a case note (11 min, on your own)",
 "flat": "11 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Six items removed or replaced: employee's full name → Employee A; colleague's full name → Colleague B; civil id number → [civil ID removed]; mobile number → [phone removed]; salary figure → [salary removed]; medical reason → [medical reason removed]. · Give the hint at about 3 min. · Fast finishers have an extra task on the slide. · Fallback: If Word is not available, mark the items in the file preview and list them in a note. · Say: “Your turn. The same kind of note, on your own laptop, in Word. You redact by hand: no Copilot until nothing sensitive is left. Ten minutes. (Start the timer.)”"
 },
 {
-"say": "The easy ones are the names. The dangerous ones hide inside a sentence, like a salary in brackets, or a surgery in a survey comment. Read every sentence, not only the headings. Now, today on one slide.",
+"say": "The easy ones are the names. The dangerous ones hide inside a sentence, like a salary in brackets, or a medical reason in the middle of a line. Read every sentence, not only the headings. Now, today on one slide.",
 "do": "(Ask one person which item was hardest to spot.)",
 "expect": "The salary or the medical reason, because they sit inside a sentence.",
 "silent": null,
@@ -825,24 +661,24 @@
 "t": "c1",
 "k": "rule",
 "h": "Six details out. The case is still clear.",
-"flat": "Do: (Ask one person which item was hardest to spot.) · Expect: The salary or the medical reason, because they sit inside a sentence. · Say: “The easy ones are the names. The dangerous ones hide inside a sentence, like a salary in brackets, or a surgery in a survey comment. Read every sentence, not only the headings. Now, today on one slide.”"
+"flat": "Do: (Ask one person which item was hardest to spot.) · Expect: The salary or the medical reason, because they sit inside a sentence. · Say: “The easy ones are the names. The dangerous ones hide inside a sentence, like a salary in brackets, or a medical reason in the middle of a line. Read every sentence, not only the headings. Now, today on one slide.”"
 },
 {
-"say": "Here is today on one slide. Seven jobs, the app that fits, and the one check you never skip. Take a photo if you like; it is also on the cheat sheet. Which row will you use first at work?",
+"say": "Here is today on one slide. Six jobs, the app that fits, and the one check you never skip. Take a photo if you like; it is also on the cheat sheet. Which row will you use first at work?",
 "do": null,
 "expect": "Recaps and follow-ups.",
 "silent": null,
 "fallback": null,
 "more": [],
-"time": "14:50-15:00",
+"time": "13:30-13:40",
 "t": "c8",
 "k": "table",
 "h": "Five apps. One habit.",
-"flat": "14:50-15:00. · Expect: Recaps and follow-ups. · Say: “Here is today on one slide. Seven jobs, the app that fits, and the one check you never skip. Take a photo if you like; it is also on the cheat sheet. Which row will you use first at work?”"
+"flat": "13:30-13:40. · Expect: Recaps and follow-ups. · Say: “Here is today on one slide. Six jobs, the app that fits, and the one check you never skip. Take a photo if you like; it is also on the cheat sheet. Which row will you use first at work?”"
 },
 {
 "say": "Look at what you made today. (Read the three cards.) Tomorrow we build tools that other people can use, and we look at whole HR processes, not single tasks.",
-"do": "(If time allows, go on to the extra: Copilot Notebooks. If not, go to the last slide.)",
+"do": "(If time allows, go on to the extras: Microsoft Forms, then Copilot Notebooks. If not, go to the last slide.)",
 "expect": null,
 "silent": "say what you will use yourself first.",
 "fallback": null,
@@ -851,10 +687,174 @@
 "t": "c8",
 "k": "wrap",
 "h": "Day wrap-up",
-"flat": "Do: (If time allows, go on to the extra: Copilot Notebooks. If not, go to the last slide.) · If the room is silent: say what you will use yourself first. · Say: “Look at what you made today. (Read the three cards.) Tomorrow we build tools that other people can use, and we look at whole HR processes, not single tasks.”"
+"flat": "Do: (If time allows, go on to the extras: Microsoft Forms, then Copilot Notebooks. If not, go to the last slide.) · If the room is silent: say what you will use yourself first. · Say: “Look at what you made today. (Read the three cards.) Tomorrow we build tools that other people can use, and we look at whole HR processes, not single tasks.”"
 },
 {
-"say": "We have time for one extra. (Read the story.) Same questions, same three files, every week. Each of you builds a notebook, and then uses it to answer real questions.",
+"say": "We have time for an extra. Remember the memo you wrote yesterday about the 2027 training needs survey? Now we build the survey itself. (Read the story.) Who has sent a survey and then struggled with the answers? (Take two answers.)",
+"do": null,
+"expect": "Answers in many formats, people who never replied, free text that cannot be counted.",
+"silent": null,
+"fallback": null,
+"more": [],
+"time": "13:40-14:45, if time allows",
+"t": "c5",
+"k": "story",
+"h": "Extra · Microsoft Forms: find the training needs",
+"flat": "13:40-14:45, if time allows. · Expect: Answers in many formats, people who never replied, free text that cannot be counted. · Say: “We have time for an extra. Remember the memo you wrote yesterday about the 2027 training needs survey? Now we build the survey itself. (Read the story.) Who has sent a survey and then struggled with the answers? (Take two answers.)”"
+},
+{
+"say": "Forms is the tool many of you already use for registrations. With Copilot it can draft the whole form from a description, review it, and help you read the answers. But a form is only useful if it asks the right questions. So we start before the form: with the decisions.",
+"do": null,
+"expect": null,
+"silent": null,
+"fallback": null,
+"more": [
+"Copilot in Forms needs a Microsoft 365 Copilot license (Microsoft Support, Welcome to Copilot in Forms). Everyone else: Copilot Chat for the questions, then Quick import.",
+"Quick import takes a Word or PDF file from your computer and converts choice and text questions (Microsoft Support, Convert a Word or PDF form or quiz to Microsoft Forms)."
+],
+"time": "3 min",
+"t": "c5",
+"k": "list",
+"h": "What Copilot can do in Forms.",
+"flat": "3 min. · Copilot in Forms needs a Microsoft 365 Copilot license (Microsoft Support, Welcome to Copilot in Forms). Everyone else: Copilot Chat for the questions, then Quick import. · Quick import takes a Word or PDF file from your computer and converts choice and text questions (Microsoft Support, Convert a Word or PDF form or quiz to Microsoft Forms). · Say: “Forms is the tool many of you already use for registrations. With Copilot it can draft the whole form from a description, review it, and help you read the answers. But a form is only useful if it asks the right questions. So we start before the form: with the decisions.”"
+},
+{
+"say": "Three tests. Any question that fails one of them goes. The third one matters most in HR: a training needs form asks about teams, not about one named person.",
+"do": null,
+"expect": null,
+"silent": null,
+"fallback": null,
+"more": [],
+"time": "2 min",
+"t": "c5",
+"k": "cards",
+"h": "Three tests for every question.",
+"flat": "2 min. · Say: “Three tests. Any question that fails one of them goes. The third one matters most in HR: a training needs form asks about teams, not about one named person.”"
+},
+{
+"say": "(Run the weak request.) A survey in ten seconds. Read it with me. Who answers this? Which decision does it help? (Point to any name or rating question.) (New chat, attach the brief, run the requirements request.) Now every question has a decision next to it.",
+"do": null,
+"expect": "The weak request gives a generic employee survey: name, job title, rate your skills, which courses you like. Nothing ties to a decision, and some questions collect personal data. The requirements request gives the five decisions in the brief and eight or nine questions: unit, section, team size, the skill needed now, how many need it, the skill for two years, how to learn, the best quarter, and an optional comment.",
+"silent": null,
+"fallback": "Show the backup table on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.10.",
+"more": [
+"Click steps: (1) Open a new Copilot Chat. Paste the weak request first, with no file. Read the questions aloud. (2) Ask the room: which of these questions helps L&D decide anything? Who would answer it, staff or managers? (3) Open a new chat. Attach mutla-training-needs-brief-2027.docx. Paste the requirements request. Read the table row by row. (4) Point to each question and ask: which decision does it serve? Delete any question with no decision behind it."
+],
+"time": "4 min, live",
+"t": "c5",
+"k": "list",
+"h": "From a vague ask to requirements.",
+"flat": "4 min, live. · Expect: The weak request gives a generic employee survey: name, job title, rate your skills, which courses you like. Nothing ties to a decision, and some questions collect personal data. The requirements request gives the five decisions in the brief and eight or nine questions: unit, section, team size, the skill needed now, how many need it, the skill for two years, how to learn, the best quarter, and an optional comment. · Click steps: (1) Open a new Copilot Chat. Paste the weak request first, with no file. Read the questions aloud. (2) Ask the room: which of these questions helps L&D decide anything? Who would answer it, staff or managers? (3) Open a new chat. Attach mutla-training-needs-brief-2027.docx. Paste the requirements request. Read the table row by row. (4) Point to each question and ask: which decision does it serve? Delete any question with no decision behind it. · Fallback: Show the backup table on the trainer screen. The backup is on the Day 2 backup results page, Demo 2.10. · Say: “(Run the weak request.) A survey in ten seconds. Read it with me. Who answers this? Which decision does it help? (Point to any name or rating question.) (New chat, attach the brief, run the requirements request.) Now every question has a decision next to it.”"
+},
+{
+"say": "Your turn, in pairs. A: the company survey from the brief. B: a form for your own unit. Decisions first, then questions, then cut to eight. Twelve minutes. (Start the timer.)",
+"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
+"expect": "A: the five decisions in the brief, and eight or nine questions with the 8 units and the course list as choices, no personal data, and the comment question optional. B: a short plan for one unit where every question serves a decision and nothing asks about one named person.",
+"silent": null,
+"fallback": "No Copilot: write the decisions and questions by hand from the brief. The method matters more than the tool.",
+"more": [
+"Give the hint at about 4 min.",
+"Fast finishers have an extra task on the slide."
+],
+"time": "12 min work, then share",
+"t": "c5",
+"k": "task",
+"h": "Your turn 2.10: Brainstorm the requirements (12 min, in pairs)",
+"flat": "12 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A: the five decisions in the brief, and eight or nine questions with the 8 units and the course list as choices, no personal data, and the comment question optional. B: a short plan for one unit where every question serves a decision and nothing asks about one named person. · Give the hint at about 4 min. · Fast finishers have an extra task on the slide. · Fallback: No Copilot: write the decisions and questions by hand from the brief. The method matters more than the tool. · Say: “Your turn, in pairs. A: the company survey from the brief. B: a form for your own unit. Decisions first, then questions, then cut to eight. Twelve minutes. (Start the timer.)”"
+},
+{
+"say": "(New Form, paste the request, Keep it.) Copilot follows a list best. Now I check every question against the plan. (Fix one thing by hand.) (Settings.) Only people in our organization. Do we record names? (Take answers.) (Show the QR code.) Please answer my form now with made-up answers. Two minutes.",
+"do": null,
+"expect": "A nine-question form called Mutla 2027 training needs survey. Copilot may add a question (often name or email), turn a number into ranges, or make the comment required. Each of these gets fixed by hand before the link goes out.",
+"silent": null,
+"fallback": "No Copilot in Forms: Copilot Chat writes the questions, then Quick import from Word (choice and text questions only), or build the nine questions by hand. The backup is on the Day 2 backup results page, Demo 2.11.",
+"more": [
+"Click steps: (1) Open forms.cloud.microsoft (or forms.office.com) with the training account. Select New Form. In the Draft with Copilot box, paste the request. Select Keep it. (2) Check every question against the plan: the type, the 8 units, the course list with Other, the numbers, required or not. Fix one thing by hand on screen. (3) Open Settings: only people in my organization can respond. Talk about whether to record names (see the discussion). (4) Select Collect responses, then copy the link or show the QR code. The room answers once with made-up answers: two minutes. Keep the form open for Demo 2.12. (5) No Draft with Copilot: ask Copilot Chat for the same questions as a numbered list with each choice on its own line, paste it into Word, save it, then Forms > Quick import."
+],
+"time": "5 min, live",
+"t": "c5",
+"k": "list",
+"h": "Draft the form with Copilot in Forms.",
+"flat": "5 min, live. · Expect: A nine-question form called Mutla 2027 training needs survey. Copilot may add a question (often name or email), turn a number into ranges, or make the comment required. Each of these gets fixed by hand before the link goes out. · Click steps: (1) Open forms.cloud.microsoft (or forms.office.com) with the training account. Select New Form. In the Draft with Copilot box, paste the request. Select Keep it. (2) Check every question against the plan: the type, the 8 units, the course list with Other, the numbers, required or not. Fix one thing by hand on screen. (3) Open Settings: only people in my organization can respond. Talk about whether to record names (see the discussion). (4) Select Collect responses, then copy the link or show the QR code. The room answers once with made-up answers: two minutes. Keep the form open for Demo 2.12. (5) No Draft with Copilot: ask Copilot Chat for the same questions as a numbered list with each choice on its own line, paste it into Word, save it, then Forms > Quick import. · Fallback: No Copilot in Forms: Copilot Chat writes the questions, then Quick import from Word (choice and text questions only), or build the nine questions by hand. The backup is on the Day 2 backup results page, Demo 2.11. · Say: “(New Form, paste the request, Keep it.) Copilot follows a list best. Now I check every question against the plan. (Fix one thing by hand.) (Settings.) Only people in our organization. Do we record names? (Take answers.) (Show the QR code.) Please answer my form now with made-up answers. Two minutes.”"
+},
+{
+"say": "Your turn. Your plan becomes your form. Check every question, then swap links with your partner and answer each other's form twice. Thirteen minutes. (Start the timer.)",
+"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
+"expect": "A working form that matches the plan from Task 2.10, shared with a partner, with at least two test answers.",
+"silent": null,
+"fallback": "No Copilot in Forms: Quick import from Word, or build it by hand. No Forms at all: write the form in Word as a table and pair with a neighbor who has Forms.",
+"more": [
+"Give the hint at about 5 min.",
+"Fast finishers have an extra task on the slide.",
+"No Draft with Copilot: Copilot Chat writes the questions as a numbered list, paste into Word, save, then Quick import in Forms."
+],
+"time": "15 min work, then share",
+"t": "c5",
+"k": "task",
+"h": "Your turn 2.11: Build your form (15 min, on your own)",
+"flat": "15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A working form that matches the plan from Task 2.10, shared with a partner, with at least two test answers. · Give the hint at about 5 min. · Fast finishers have an extra task on the slide. · No Draft with Copilot: Copilot Chat writes the questions as a numbered list, paste into Word, save, then Quick import in Forms. · Fallback: No Copilot in Forms: Quick import from Word, or build it by hand. No Forms at all: write the form in Word as a table and pair with a neighbor who has Forms. · Say: “Your turn. Your plan becomes your form. Check every question, then swap links with your partner and answer each other's form twice. Thirteen minutes. (Start the timer.)”"
+},
+{
+"say": "(Responses page, Copilot in Forms.) Your answers, summarized. Check one number with me. (Open the practice export, run the first count, write the top three on the board.) (Run the problems request. Point to the personal comment by its row number only.) (Run the clean count.) Look at the board. Excel is first now. Nothing in the data changed. Only the cleaning did.",
+"do": null,
+"expect": "Count as it is: Safety leadership 10, Supervisory skills 8, Excel for HR reporting 6. Problems: row 1 is a test; rows 34 and 35 are the same manager; Excel is written five ways; row 4 names a person and a health detail. Cleaned: Excel for HR reporting 11 answers, 59 people; Safety leadership 10 answers, 53 people; Supervisory skills 8 answers, 47 people. 44 of 52 managers answered (85%); IT 2 of 6.",
+"silent": null,
+"fallback": "If Copilot in Forms is not available, use Open results in Excel. If the upload fails, show the backup tables. The backup is on the Day 2 backup results page, Demo 2.12.",
+"more": [
+"Click steps: (1) In the demo form, open Responses. Show the room's answers. Open Copilot in Forms and ask for the main training needs by unit, with the number of answers behind each point. Check one number against the chart. (2) Then: imagine it is Thursday 17 December 2026 and the survey has closed. Open mutla-training-needs-responses-2027.xlsx in Excel with Copilot, or attach it to Copilot Chat. (3) Run the count request. Write the top three on the board. (4) Run the problems request. Show the test row, the manager who answered twice and Excel written five ways. Do not read the personal comment aloud: point to its row ID only. (5) Run the clean count. Compare the new top three with the board."
+],
+"time": "5 min, live",
+"t": "c5",
+"k": "list",
+"h": "From answers to findings.",
+"flat": "5 min, live. · Expect: Count as it is: Safety leadership 10, Supervisory skills 8, Excel for HR reporting 6. Problems: row 1 is a test; rows 34 and 35 are the same manager; Excel is written five ways; row 4 names a person and a health detail. Cleaned: Excel for HR reporting 11 answers, 59 people; Safety leadership 10 answers, 53 people; Supervisory skills 8 answers, 47 people. 44 of 52 managers answered (85%); IT 2 of 6. · Click steps: (1) In the demo form, open Responses. Show the room's answers. Open Copilot in Forms and ask for the main training needs by unit, with the number of answers behind each point. Check one number against the chart. (2) Then: imagine it is Thursday 17 December 2026 and the survey has closed. Open mutla-training-needs-responses-2027.xlsx in Excel with Copilot, or attach it to Copilot Chat. (3) Run the count request. Write the top three on the board. (4) Run the problems request. Show the test row, the manager who answered twice and Excel written five ways. Do not read the personal comment aloud: point to its row ID only. (5) Run the clean count. Compare the new top three with the board. · Fallback: If Copilot in Forms is not available, use Open results in Excel. If the upload fails, show the backup tables. The backup is on the Day 2 backup results page, Demo 2.12. · Say: “(Responses page, Copilot in Forms.) Your answers, summarized. Check one number with me. (Open the practice export, run the first count, write the top three on the board.) (Run the problems request. Point to the personal comment by its row number only.) (Run the clean count.) Look at the board. Excel is first now. Nothing in the data changed. Only the cleaning did.”"
+},
+{
+"say": "Your turn, in pairs. A: the closed 2027 survey: clean it, count it, check it against who was invited, then write your findings. B: your own form with Copilot in Forms, if you have three answers. Fifteen minutes. (Start the timer.)",
+"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
+"expect": "A: two rows not counted (rows 34 and 1), Excel counted once, Excel for HR reporting 11 answers and 59 people; Safety leadership 10 answers and 53 people; Supervisory skills 8 answers and 47 people; 44 of 52 answered; IT answered least; the personal comment left out. B: a summary where two numbers match the raw answers.",
+"silent": null,
+"fallback": "If the upload fails: in Excel, filter the skill column and read every value in the list. Short of time: show the backup tables.",
+"more": [
+"Give the hint at about 5 min.",
+"Fast finishers have an extra task on the slide.",
+"A: HR has more answers than HR managers. That is the clue to the test answer and the manager who answered twice.",
+"A: row 4 names a person and a health detail. It never goes into a summary or a slide."
+],
+"time": "15 min work, then share",
+"t": "c5",
+"k": "task",
+"h": "Your turn 2.12: Analyze the 2027 responses (15 min, in pairs)",
+"flat": "15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A: two rows not counted (rows 34 and 1), Excel counted once, Excel for HR reporting 11 answers and 59 people; Safety leadership 10 answers and 53 people; Supervisory skills 8 answers and 47 people; 44 of 52 answered; IT answered least; the personal comment left out. B: a summary where two numbers match the raw answers. · Give the hint at about 5 min. · Fast finishers have an extra task on the slide. · A: HR has more answers than HR managers. That is the clue to the test answer and the manager who answered twice. · A: row 4 names a person and a health detail. It never goes into a summary or a slide. · Fallback: If the upload fails: in Excel, filter the skill column and read every value in the list. Short of time: show the backup tables. · Say: “Your turn, in pairs. A: the closed 2027 survey: clean it, count it, check it against who was invited, then write your findings. B: your own form with Copilot in Forms, if you have three answers. Fifteen minutes. (Start the timer.)”"
+},
+{
+"say": "(Tap after hands.) Clean, then count. And write down what you cleaned, so someone else gets the same number.",
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "c5",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice. · Say: “(Tap after hands.) Clean, then count. And write down what you cleaned, so someone else gets the same number.”"
+},
+{
+"say": "Two lessons. A good form prevents messy answers: choices wherever you have a list. And a check against who was invited finds what should not be counted. (If time allows, go on to the Notebooks extra. If not, go to the last slide.)",
+"do": "(Ask one pair for their five findings.)",
+"expect": "Most pairs found the test answer; fewer found the manager who answered twice.",
+"silent": null,
+"fallback": null,
+"more": [],
+"time": null,
+"t": "c5",
+"k": "rule",
+"h": "Clean, then count. The ranking changed.",
+"flat": "Do: (Ask one pair for their five findings.) · Expect: Most pairs found the test answer; fewer found the manager who answered twice. · Say: “Two lessons. A good form prevents messy answers: choices wherever you have a list. And a check against who was invited finds what should not be counted. (If time allows, go on to the Notebooks extra. If not, go to the last slide.)”"
+},
+{
+"say": "One more extra, if we have time. (Read the story.) Same questions, same three files, every week. Each of you builds a notebook, and then uses it to answer real questions.",
 "do": null,
 "expect": null,
 "silent": null,
@@ -862,11 +862,11 @@
 "more": [
 "This block is optional. If time is short, skip to the last slide. The steps are on the Day 2 lab page, so people can do it on their own later."
 ],
-"time": "15:00-16:05, if time allows",
+"time": "14:45-15:50, if time allows",
 "t": "c9",
 "k": "story",
 "h": "Extra · Copilot Notebooks",
-"flat": "15:00-16:05, if time allows. · This block is optional. If time is short, skip to the last slide. The steps are on the Day 2 lab page, so people can do it on their own later. · Say: “We have time for one extra. (Read the story.) Same questions, same three files, every week. Each of you builds a notebook, and then uses it to answer real questions.”"
+"flat": "14:45-15:50, if time allows. · This block is optional. If time is short, skip to the last slide. The steps are on the Day 2 lab page, so people can do it on their own later. · Say: “One more extra, if we have time. (Read the story.) Same questions, same three files, every week. Each of you builds a notebook, and then uses it to answer real questions.”"
 },
 {
 "say": "A notebook is like a shared folder that can answer questions. You choose the files. You write the rules for how it answers. Everything stays together for next week.",

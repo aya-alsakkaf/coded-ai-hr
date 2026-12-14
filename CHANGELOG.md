@@ -1,5 +1,11 @@
 # Changelog
 
+## 14 December 2026 · Day 2: Forms becomes an extra
+
+- Day 2 core is meetings, Outlook, Excel, PowerPoint and protecting employee data, and it fits 09:00-14:00 (wrap at 13:30).
+- Microsoft Forms (Tasks 2.10 to 2.12) and Copilot Notebooks (Tasks 2.13 and 2.14) are extras after the wrap, if time allows.
+- PowerPoint is Tasks 2.7 and 2.8 and builds slides from the Q3 HR report; protecting employee data is Task 2.9.
+
 ## 14 December 2026 · Copilot Notebooks moves to the end of Day 2, as an extra
 
 - Day 1 did not cover Notebooks, so the block is now an optional extra after the Day 2 wrap (if time allows): Demo 2.13,
