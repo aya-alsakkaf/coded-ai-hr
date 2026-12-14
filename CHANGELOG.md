@@ -1,5 +1,12 @@
 # Changelog
 
+## 14 December 2026 · Copilot Notebooks moves to the end of Day 2, as an extra
+
+- Day 1 did not cover Notebooks, so the block is now an optional extra after the Day 2 wrap (if time allows): Demo 2.13,
+  Task 2.13 (build the notebook) and Task 2.14 (answer three employees). The two steps are at the end of the Day 2 lab.
+- Day 1: Copilot in Word, then Outlook is now Block 3 (12:15-13:20), with Tasks 1.3 to 1.6. Break 13:20, wrap 13:35-13:55.
+- The Day 2 callback slide says "drafted in Word" instead of "built a policy notebook". Decks: Day 1 61, Day 2 70 slides.
+
 ## 13 December 2026 · Cohort 2 runs 09:00-14:00
 
 - The site, decks, day pages and trainer pages show 09:00-14:00. The run of show and slide times did not change: the trainer

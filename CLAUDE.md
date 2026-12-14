@@ -166,3 +166,11 @@ Cohort 1 (AIFHR-Nov/Nov-26) ran 17 to 19 November 2026. See Decision 43.
 44. 13 Dec 2026, morning of Day 1 (Aya): cohort 2 runs 09:00-14:00. Only `HOURS` changed (headers, day pages, decks, lesson
     plan, class plan). The run of show, block times, segments and slide-note times still follow the 09:00-15:00 plan; Aya runs
     the clock live. Content, MAP and surveys did not change.
+45. 14 Dec 2026, morning of Day 2 (Aya): cohort 2's Day 1 covered Word, not Notebooks, so the Copilot Notebooks block moved to
+    the end of Day 2 as an optional extra (topic c9, "Extra · Copilot Notebooks", 15:00-16:05 after the wrap, if time allows).
+    Keys d13, t13, t14 did not change; they are now Demo 2.13, Task 2.13 and Task 2.14 (BLOCK sec 17), and the two lab steps
+    moved to the end of the Day 2 lab. On the Task 2.14 slide the Ramadan question is a step, not a prompt bubble, so the slide
+    fits. Day 1: Word, then Outlook is Block 3 (12:15-13:20, topic key still b4), its tasks are 1.3 to 1.6, the break is 13:20 and
+    the wrap 13:35-13:55. The Day 2 callback and the Day 1 Prompt Bank and wrap no longer mention a notebook. The Day 2 wrap slide
+    (w2) uses topic c8, so the deck sections run Wrap, Extra, Close. Slides: Day 1 61, Day 2 70, Day 3 57. Sample files,
+    MAP questions and survey payloads did not change.

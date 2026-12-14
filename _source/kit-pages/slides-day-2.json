@@ -74,7 +74,10 @@
 "Green, amber, red; redact, then ask · Task 2.12",
 "14:50-15:00",
 "Which app for which job, and wrap",
-"Outlook, Teams, Excel, Forms, PowerPoint"
+"Outlook, Teams, Excel, Forms, PowerPoint",
+"15:00-16:05",
+"Extra · Copilot Notebooks: your policies in one place",
+"If time allows. Build a notebook from three policies, then answer three employees from it · Tasks 2.13 and 2.14"
 ],
 "chrome": [
 "The shape of Day"
@@ -89,7 +92,7 @@
 "kit": [
 "Callback · Day 1",
 "A full brief in, a source for every line out.",
-"Yesterday you wrote with the checklist, built a policy notebook and checked every answer against its source. Three quick questions, then today."
+"Yesterday you wrote with the checklist, drafted in Word and checked every line against its source. Three quick questions, then today."
 ],
 "chrome": []
 },
@@ -300,7 +303,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -398,7 +402,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -489,7 +494,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -534,7 +540,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -673,7 +680,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -724,7 +732,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -875,7 +884,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -935,7 +945,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -1001,7 +1012,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -1128,7 +1140,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -1192,7 +1205,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -1410,7 +1424,8 @@
 "Excel",
 "Forms",
 "PowerPoint",
-"Safe data"
+"Safe data",
+"Extra"
 ]
 },
 {
@@ -1468,7 +1483,7 @@
 "id": "w2",
 "kind": "wrap",
 "title": "Wrap-up",
-"topic": "close",
+"topic": "c8",
 "kit": [
 "Clear meetings, checked figures, safe data.",
 "Tomorrow: built-in agents, your own HR agent, three Power Automate demos, and how to map an HR workflow.",
@@ -1490,6 +1505,241 @@
 },
 {
 "n": 61,
+"id": "c9story",
+"kind": "story",
+"title": "Extra · Copilot Notebooks",
+"topic": "c9",
+"kit": [
+"Extra · Copilot Notebooks",
+"Wednesday 11 November, 15:00",
+"Every week Personnel gets the same questions: carry-over, start times, how to ask for training. Each time, Fatma opens three policies and starts from zero.",
+"Same questions, same three files.",
+"Build a Copilot Notebook from the policies, then use it to answer real questions and check every answer.",
+"·"
+],
+"chrome": [
+"The starting point",
+"By the end of this block:"
+]
+},
+{
+"n": 62,
+"id": "c9t1",
+"kind": "term",
+"title": "Your files and your rules, in one place.",
+"topic": "c9",
+"kit": [
+"Extra · the idea",
+"Your files and your rules, in one place.",
+"Copilot Notebook",
+"A workspace in Copilot that keeps your files, your instructions and your chats together. It answers only from the files you add, not from the web.",
+"Three policies open in three windows, every week.",
+"One notebook with the three policies and your rules for answering.",
+"Set it up once. Check every answer."
+],
+"chrome": [
+"The idea"
+]
+},
+{
+"n": 63,
+"id": "c9fu",
+"kind": "cards",
+"title": "Three parts of every notebook.",
+"topic": "c9",
+"kit": [
+"Extra · three parts",
+"Three parts of every notebook.",
+"The instructions are your prompt checklist, written once.",
+"References",
+"The files",
+"The policies it may answer from. Nothing else: no web, no other files.",
+"Instructions",
+"The rules",
+"How it answers: name the file and section, never guess, say when it does not know.",
+"Chats",
+"The questions",
+"Every question you ask stays in the notebook, so the next answer starts from the same files."
+],
+"chrome": []
+},
+{
+"n": 64,
+"id": "c9live1",
+"kind": "list",
+"title": "A notebook in four steps.",
+"topic": "c9",
+"kit": [
+"Demo 2.13 · live in Copilot Notebooks",
+"A notebook in four steps.",
+"Copilot answers only from the files you add. It names the file and the section, and you open it.",
+"What I will show: Notebooks, a new notebook, three policies, the instruction, then one test question.",
+"Watch for: The file and the section in the answer, and whether the number matches.",
+"Files: mutla-leave-policy-2026.docx, mutla-attendance-rules-2026.docx, mutla-training-policy-2026.docx"
+],
+"chrome": []
+},
+{
+"n": 65,
+"id": "c9task",
+"kind": "task",
+"title": "Your turn 2.13",
+"topic": "c9",
+"kit": [
+"Task 2.13",
+"on your own",
+"Copilot Notebooks",
+"Can't find a file under Add references? Check it is in OneDrive, or upload it in the same panel.",
+"Add the allowances policies (version 3 and version 4). Ask: will my housing allowance change in January?",
+"mutla-leave-policy-2026.docx",
+"mutla-attendance-rules-2026.docx",
+"mutla-training-policy-2026.docx",
+"Save the three policies to OneDrive. In m365.cloud.microsoft, select Notebooks, then New notebook.",
+"Name it Mutla HR policies (practice). Add the three files as references, then Create.",
+"Paste the notebook instruction into the notebook's instructions.",
+"Test it: one question for each file. Check the file and section in every answer.",
+"Notebook instruction",
+"You answer employees' questions about Mutla Oil Company's HR policies. Use only the files in this notebook. For every answer, name the file and the section. If the files do not answer the question, say so and suggest the employee asks Personnel. Never guess a number or a date. Plain English, short sentences.",
+"Copilot slow, or a daily limit reached? Continue from the backup on the screen.",
+"Your turn: build your HR policy notebook.",
+"Extra · Copilot Notebooks: your policies in one place"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"Copy",
+"copy, paste, then check",
+"is on your",
+"prompt sheet",
+"If the tool is slow, continue from the backup on the screen.",
+"Where we are",
+"Meetings",
+"Outlook",
+"Excel",
+"Forms",
+"PowerPoint",
+"Safe data",
+"Extra"
+]
+},
+{
+"n": 66,
+"id": "c9chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "c9",
+"kit": [
+"Your notebook gives a number but names no file or section. What do you do?",
+"Trust it: the notebook only uses your files",
+"Ask for the file and section, then open it",
+"Delete the notebook and start again"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 67,
+"id": "c9task2",
+"kind": "task",
+"title": "Your turn 2.14",
+"topic": "c9",
+"kit": [
+"Task 2.14",
+"on your own",
+"Copilot Notebooks · Outlook",
+"If an answer has no file or section, ask for them. Then open the file yourself.",
+"Ask the notebook for a one-page FAQ for new joiners from the three files. Check five answers.",
+"Ask your notebook each question, one at a time. Open each file at the section named and check it.",
+"Then ask: What are the working hours in Ramadan?",
+"Draft a reply to one employee in Outlook or Word with Copilot. Start with the DRAFT line.",
+"Noura, Drilling",
+"I still have 22 days of annual leave. How many can I carry into next year, and by when must I use them?",
+"Saad, Finance",
+"When the new rules start, can I come in at 6:45 and leave earlier? What hours must I be at work?",
+"Mariam, HSE",
+"How do I ask for a training course, and who has to approve it?",
+"Copilot slow, or a daily limit reached? Continue from the backup on the screen.",
+"Your turn: answer three employees from your notebook.",
+"Extra · Copilot Notebooks: your policies in one place"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"Copy",
+"copy, paste, then check",
+"is on your",
+"prompt sheet",
+"If the tool is slow, continue from the backup on the screen.",
+"Where we are",
+"Meetings",
+"Outlook",
+"Excel",
+"Forms",
+"PowerPoint",
+"Safe data",
+"Extra"
+]
+},
+{
+"n": 68,
+"id": "c9chk2",
+"kind": "check",
+"title": "Quick check",
+"topic": "c9",
+"kit": [
+"An employee asks about Ramadan hours. The notebook says the files do not cover it. What do you reply?",
+"Last year's hours; they are probably the same",
+"Ask Copilot again without the notebook",
+"Personnel will confirm, and when"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 69,
+"id": "c9deb",
+"kind": "rule",
+"title": "One place for the files. One habit for every answer.",
+"topic": "c9",
+"kit": [
+"Extra · debrief",
+"One place for the files. One habit for every answer.",
+"Name the file and section. Open it. Check the number. Say when you do not know."
+],
+"chrome": []
+},
+{
+"n": 70,
 "id": "close2",
 "kind": "close",
 "title": "Close",

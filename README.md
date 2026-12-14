@@ -12,7 +12,7 @@ Live site: https://coded-ai-hr.vercel.app
 | --- | --- | --- |
 | `/` | Workshop home (all 3 days, MAP QR codes, files) | Participants |
 | `/day1`, `/day2`, `/day3` | Day pages: run of show, outcomes, slides, prompt sheet, lab, files | Participants |
-| `/slides1`, `/slides2`, `/slides3` | Slide decks (61, 64 and 40 slides). Arrows to move, F for full screen | Room |
+| `/slides1`, `/slides2`, `/slides3` | Slide decks (61, 70 and 57 slides). Arrows to move, F for full screen | Room |
 | `/prompt-sheet-day-1` to `-3` | Every prompt of the day with COPY buttons | Participants |
 | `/lab-day-1` to `-3` | Self-paced labs with done marks and checks | Participants |
 | `/cheat-sheet`, `/safe-use-card`, `/take-home-guide` | Reference pages | Participants |

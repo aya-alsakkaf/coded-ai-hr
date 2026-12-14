@@ -9,13 +9,13 @@ from content_demos import DEMOS
 import data as D
 
 SECTIONS = {
- 1: [("Opening", "g-mark", ["open"]), ("How AI works", "g-code", ["b1"]), ("Prompting", "g-frame", ["b2"]), ("Notebooks", "g-impact", ["b3"]), ("Word and Outlook", "g-code", ["b4"]), ("Close", "g-progress", ["b5", "close"])],
- 2: [("Opening", "g-mark", ["open", "c0"]), ("Meetings", "g-frame", ["c2", "c3"]), ("Excel", "g-impact", ["c4"]), ("Forms", "g-code", ["c5"]), ("PowerPoint", "g-frame", ["c6"]), ("Safe data", "g-code", ["c1"]), ("Close", "g-progress", ["c8", "close"])],
+ 1: [("Opening", "g-mark", ["open"]), ("How AI works", "g-code", ["b1"]), ("Prompting", "g-frame", ["b2"]), ("Word and Outlook", "g-code", ["b4"]), ("Close", "g-progress", ["b5", "close"])],
+ 2: [("Opening", "g-mark", ["open", "c0"]), ("Meetings", "g-frame", ["c2", "c3"]), ("Excel", "g-impact", ["c4"]), ("Forms", "g-code", ["c5"]), ("PowerPoint", "g-frame", ["c6"]), ("Safe data", "g-code", ["c1"]), ("Wrap", "g-progress", ["c8"]), ("Extra", "g-impact", ["c9"]), ("Close", "g-progress", ["close"])],
  3: [("Opening", "g-mark", ["open", "e0"]), ("Agents", "g-code", ["e1", "e2"]), ("Power Automate", "g-frame", ["e3"]), ("Workflows", "g-impact", ["e4"]), ("Close", "g-progress", ["e5", "e6", "e7", "close"])],
 }
 FLOW = {
- 1: (["AI", "Prompt", "Notebook", "Word, Outlook", "Save"], {"b1": 0, "b2": 1, "b3": 2, "b4": 3, "b5": 4}),
- 2: (["Meetings", "Outlook", "Excel", "Forms", "PowerPoint", "Safe data"], {"c2": 0, "c3": 1, "c4": 2, "c5": 3, "c6": 4, "c1": 5}),
+ 1: (["AI", "Prompt", "Word, Outlook", "Save"], {"b1": 0, "b2": 1, "b4": 2, "b5": 3}),
+ 2: (["Meetings", "Outlook", "Excel", "Forms", "PowerPoint", "Safe data", "Extra"], {"c2": 0, "c3": 1, "c4": 2, "c5": 3, "c6": 4, "c1": 5, "c9": 6}),
  3: (["Ready-made", "Your agent", "Automate", "Map", "Compare"], {"e1": 0, "e2": 1, "e3": 2, "e4": 3, "e5": 4}),
 }
 COVER_NOTES = {
@@ -316,52 +316,13 @@ def day1():
         n=N(do="(Ask two people to read a rewrite aloud. Ask the room which part is strongest and which is missing.)",
             say="The strongest rewrites used plain words, and every part had a job. Lunch now, and Dhuhr. We start again at 12:15 sharp.",
             expect="Most rewrites miss constraints or the output format at first.")))
-    # Block 3 · Copilot Notebooks: your policies in one place
-    s.append(story("b3story", "b3", "Block 3 · Copilot Notebooks", "Wednesday 11 November, 12:15",
-        "Every week Personnel gets the same questions: carry-over, start times, how to ask for training. Each time, Fatma opens three policies and starts from zero.",
-        "Same questions, <span class=\"hl\">same three files.</span>", "Build a Copilot Notebook from the policies, then use it to answer real questions and check every answer.",
-        n=N(time="12:15-13:20", say="Welcome back. (Read the story.) Same questions, same three files, every week. You saw the notebook before lunch. Now each of you builds one, and then uses it to answer real questions.")))
-    s.append(term("b3t1", "b3", "Block 3 · the idea", "Your files and your rules, <span class=\"hl\">in one place.</span>", "Copilot Notebook",
-        "A workspace in Copilot that keeps your files, your instructions and your chats together. It answers only from the files you add, not from the web.",
-        "Three policies open in three windows, every week.", "One notebook with the three policies and your rules for answering.", "Set it up once. Check every answer.",
-        n=N(time="2 min", say="A notebook is like a shared folder that can answer questions. You choose the files. You write the rules for how it answers. Everything stays together for next week.")))
-    s.append(cards3("b3fu", "b3", "Block 3 · three parts", "Three parts <span class=\"hl\">of every notebook.</span>",
-        [("References", "The files", "The policies it may answer from. Nothing else: no web, no other files.", ""),
-         ("Instructions", "The rules", "How it answers: name the file and section, never guess, say when it does not know.", ""),
-         ("Chats", "The questions", "Every question you ask stays in the notebook, so the next answer starts from the same files.", "")],
-        "The instructions are your prompt checklist, written once.",
-        n=N(time="2 min", say="(Point to each card.) References, instructions, chats. Look at the instructions: it is the checklist from this morning, saved so you never type it again.")))
-    s.append(live("b3live1", "b3", "d13", "A notebook <span class=\"hl\">in four steps.</span>",
-        "Notebooks, a new notebook, three policies, the instruction, then one test question.", "The file and the section in the answer, and whether the number matches.",
-        n=N(time="5 min, live", say="(Build it on screen, step by step.) Notice the instruction goes into the notebook, not into one chat. (Ask the test question.) "
-                "It says fifteen days and names section 4. Now my part: (open the leave policy at section 4) and check.")))
-    s.append(task("b3task", "b3", "t13", n=N(say="Your turn. Build your own notebook with the same three policies and the instruction from the prompt sheet. Then test it with one question for each file. "
-                                                 "Twenty-two minutes. The steps are on the Day 1 lab page. (Start the timer.)",
-                                             more=["If Notebooks is not on someone's account, they use Copilot Chat with the three files attached and the instruction as the first message."])))
-    s.append(check("b3chk", "b3", "Your notebook gives a number but names <b>no file or section</b>. What do you do?",
-        [("Trust it: the notebook only uses your files", 0, "Only your files, but it can still pick the wrong line."),
-         ("Ask for the file and section, then open it", 1, "Right. The source decides, not the answer."),
-         ("Delete the notebook and start again", 0, "The notebook is fine. The answer needs a check.")],
-        n=N(say="Quick check. (Tap after hands.) Your own files can still give a wrong answer if nobody opens them.")))
-    s.append(task("b3task2", "b3", "t14", n=N(say="Now use it. Three employees asked questions this week, and one more question is not in any file. "
-                                                  "Ask your notebook, check every answer, then draft one reply. Twenty minutes. (Start the timer.)",
-                                              more=["The Ramadan question is the test: a good notebook says the files do not answer it."])))
-    s.append(check("b3chk2", "b3", "An employee asks about <b>Ramadan hours</b>. The notebook says the files do not cover it. What do you reply?",
-        [("Last year's hours; they are probably the same", 0, "That is a guess, and HR cannot send guesses."),
-         ("Ask Copilot again without the notebook", 0, "Without the files, it will guess from the web."),
-         ("Personnel will confirm, and when", 1, "Right. Saying you do not know yet is a correct answer.")],
-        n=N(say="One more. (Tap after hands.) The notebook did its job when it said it did not know.")))
-    s.append(rule("b3deb", "b3", "Block 3 · debrief", "One place for the files. <span class=\"hl\">One habit for every answer.</span>",
-        "Name the file and section. Open it. Check the number. Say when you do not know.",
-        n=N(time="7 min", do="(Ask two people to read one answer aloud, with the file and section it named.)", expect="Most answers name the file; some miss the section.",
-            say="You built it once, and it will answer the same way next week. The checking is still yours. Break now. (Press the cup button.)")))
-    # Block 4 · From policy to people: Word, then Outlook
-    s.append(story("b4story", "b4", "Block 4 · Copilot in Word", "Thursday 12 November, 13:35",
+    # Block 3 · Copilot in Word, then Outlook (Block 4 until 14 Dec 2026; the Notebooks block moved to the end of Day 2)
+    s.append(story("b4story", "b4", "Block 3 · Copilot in Word", "Thursday 12 November, 12:15",
         "Three jobs land on the same afternoon: a memo to every line manager about the training needs survey, a 360 summary for a review meeting, and a welcome letter for new graduates that still sounds like 2019.",
         "Three jobs, <span class=\"hl\">one app.</span>", "Draft, summarize and rewrite with Copilot in Word, and check every fact before it leaves you.",
-        n=N(time="13:35-14:40", say="Last block of the day, and it is all Word, then Outlook if we have time. (Read the story.) "
+        n=N(time="12:15-13:20", say="Welcome back. Last block of the day, and it is all Word, then Outlook if we have time. (Read the story.) "
               "Three jobs most of you do every month. Who wrote a memo to managers this month?", expect="Several hands.")))
-    s.append(cards3("b4can", "b4", "Block 4 · three features", "Three things Copilot <span class=\"hl\">does in Word.</span>",
+    s.append(cards3("b4can", "b4", "Block 3 · three features", "Three things Copilot <span class=\"hl\">does in Word.</span>",
         [("Draft", "A blank page", "Describe what you need. Copilot writes a first draft in the document.", ""),
          ("Summarize", "A long document", "Copilot lists the main points of the file you have open.", ""),
          ("Rewrite", "Your own text", "Select a paragraph. Copilot offers versions: shorter, warmer, more formal.", "")],
@@ -387,15 +348,15 @@ def day1():
          ("Delete it; the manager and HR decide ratings", 1, "Right. Copilot drafts. Authorized HR staff decide.")],
         n=N(say="Quick check. (Tap after hands.) A rating is a decision about a person, so it is never Copilot's, and never only one peer's.")))
     s.append(live("b4live4", "b4", "d18", "Rewrite: <span class=\"hl\">new words, same facts.</span>",
-        "One paragraph of the memo from Demo 1.5, rewritten shorter and warmer.", "The date and the minutes, before and after.",
+        "One paragraph of the memo from Demo 1.3, rewritten shorter and warmer.", "The date and the minutes, before and after.",
         n=N(time="3 min, live", say="(Select the first paragraph, Copilot, Rewrite.) Three versions. (Pick one.) Before I press Replace: (read the date and the minutes). Same? Then it can go in.")))
     s.append(task("b4task4", "b4", "t18", n=N(say="Your turn: the 2019 welcome letter, rewritten for a new graduate. Rewrite one paragraph at a time, then check it against the 2026 onboarding checklist. "
                                                   "Twelve minutes. (Start the timer.)",
                                               more=["The 2019 letter has three facts that the checklist changed: the first day, the documents and the probation period."])))
-    s.append(term("b4t2", "b4", "Block 4 · tone", "Turn the tone dial. <span class=\"hl\">Keep the facts.</span>", "Tone dial",
+    s.append(term("b4t2", "b4", "Block 3 · tone", "Turn the tone dial. <span class=\"hl\">Keep the facts.</span>", "Tone dial",
         "The same facts written for <b>employees, line managers or senior leadership</b>. You name the facts that must not change.",
         "“Make it friendlier.”", "“Rewrite it for managers; keep every date and rule.”", "The reader changes the order and the voice, never the facts.",
-        n=N(time="14:25", say="Now Outlook, if we have time; if not, we start here tomorrow. The same facts often go to three different readers: staff, their managers, and senior leadership. "
+        n=N(time="13:05", say="Now Outlook, if we have time; if not, we start here tomorrow. The same facts often go to three different readers: staff, their managers, and senior leadership. "
               "Each needs a different order and a different voice. Nobody gets different facts.")))
     s.append(live("b4live2", "b4", "d16", "One reminder, <span class=\"hl\">three readers.</span>",
         "The carry-over reminder from Demo 1.2, rewritten for line managers and for senior leadership.", "The number and the date. They must be the same in every version.",
@@ -413,18 +374,18 @@ def day1():
          ("What managers must do, such as approving permissions", 1, "Right. The reader changes the focus, not the facts."),
          ("The number of permissions, so managers can plan", 0, "A rule does not change with the reader.")],
         n=N(say="And for managers, what changed in your version? (Tap after hands.) The focus moves to what they must do. The rules stay.")))
-    s.append(rule("b4deb", "b4", "Block 4 · debrief", "Change the tone, <span class=\"hl\">keep the rules.</span>",
+    s.append(rule("b4deb", "b4", "Block 3 · debrief", "Change the tone, <span class=\"hl\">keep the rules.</span>",
         "Read each version once for tone, and once for every date, time and rule. Two readings, two different checks.",
         n=N(do="(Ask two people to read their reply to Mubarak.)", expect="One reply promises an exception: discuss why it should not.",
-            say="Did anyone promise Mubarak an exception? It is easy to do when you are trying to be kind, but HR cannot promise what the rules do not allow.")))
+            say="Did anyone promise Mubarak an exception? It is easy to do when you are trying to be kind, but HR cannot promise what the rules do not allow. Break now. (Press the cup button.)")))
     # Prompt Bank and wrap
     s.append(listslide("b5bank", "b5", "Prompt Bank", "A request you checked <span class=\"hl\">is worth saving.</span>",
         ["<b>Task:</b> what it is for, in one line.", "<b>Request:</b> the five parts, with [brackets] for what changes each time.", "<b>Files:</b> which approved files it needs.", "<b>Check:</b> how you check the result."],
         "Tomorrow you start from your bank, not from a blank page.",
-        n=N(time="14:40-15:00", say="You wrote some excellent requests today. Do not lose them. Your Prompt Bank is a Word file with four columns. "
+        n=N(time="13:35-13:55", say="You wrote some excellent requests today. Do not lose them. Your Prompt Bank is a Word file with four columns. "
               "Put brackets where the details change, so next month you only fill in the brackets.")))
     s.append(timer_slide("b5go", "b5", "Prompt Bank · 8 minutes", "Save two entries, <span class=\"hl\">then read one to a neighbor.</span>",
-        f"Fill two entries in {CD.F['bank']}: your memo request and your notebook instruction. Then read one to the person next to you.", 8,
+        f"Fill two entries in {CD.F['bank']}: your memo request and one more request you checked today. Then read one to the person next to you.", 8,
         n=N(say="Eight minutes. Save your two best requests from today. Then read one aloud to your neighbor: could they use it without asking you anything? (Start the timer.)",
             expect="Most entries miss the Check column at first.")))
     s.append(listslide("b5seats", "b5", "Where Copilot sits", "One checklist, <span class=\"hl\">many seats.</span>",
@@ -437,7 +398,7 @@ def day1():
         [[a, b] for a, b in D.GCSE], "Use whichever words you remember. Give Copilot all of it.",
         n=N(say="If you read Microsoft's own guidance, you will see four words: goal, context, source, expectations. Same idea, grouped differently. Use whichever you remember.")))
     s.append(wrap("w1", "close", "Ask clearly, check everything: <span class=\"hl\">the habit for every HR draft.</span>",
-        [(1, "You built", "A policy notebook with checked answers, a policy summary and one announcement for three readers."), (2, "You found", "Three wrong numbers, a question the files could not answer, and a date that changed."), (3, "The habit", "Copilot drafts. You check. Authorized HR staff decide.")],
+        [(1, "You built", "A checked memo, a 360 summary, a rewritten welcome letter and one announcement for three readers."), (2, "You found", "Three wrong numbers, a rating Copilot should not suggest, and a date that changed."), (3, "The habit", "Copilot drafts. You check. Authorized HR staff decide.")],
         "Tomorrow: safe data first, then meetings, Outlook follow-ups, Excel, Word and PowerPoint.",
         n=N(say="Look at what you made today. (Read the three cards.) Tomorrow starts with what you may and may not put into Copilot. Then you use it on meetings, figures and slides.")))
     return s
@@ -446,7 +407,7 @@ def day1():
 def day2():
     s = opening(2)
     s.append(rule("c0rule", "c0", "Callback · Day 1", "A full brief in, <span class=\"hl\">a source for every line out.</span>",
-        "Yesterday you wrote with the checklist, built a policy notebook and checked every answer against its source. Three quick questions, then today.",
+        "Yesterday you wrote with the checklist, drafted in Word and checked every line against its source. Three quick questions, then today.",
         n=N(time="09:00-09:10", do="(Ask for hands.) Who used Copilot at work after yesterday's session?",
             say="Good morning. Before anything new, three questions on yesterday. Answer with your hands, and do not look at your notes.", expect="One or two hands.")))
     s.append(check("c0chk1", "c0", "Copilot's job description adds <b>a team of six</b> that is not in the role information. <b>Which part of the checklist was weak?</b>",
@@ -693,12 +654,52 @@ def day2():
         "Copilot drafts. You check. Authorized HR staff decide.",
         n=N(time="14:50-15:00", say="Here is today on one slide. Seven jobs, the app that fits, and the one check you never skip. "
               "Take a photo if you like; it is also on the cheat sheet. Which row will you use first at work?", expect="Recaps and follow-ups.")))
-    s.append(wrap("w2", "close", "Clear meetings, checked figures, <span class=\"hl\">safe data.</span>",
+    s.append(wrap("w2", "c8", "Clear meetings, checked figures, <span class=\"hl\">safe data.</span>",
         [(1, "You built", "A meeting pack and recap, follow-ups, checked figures and a chart, a training needs form and its findings, two decks and a redacted note."),
          (2, "You found", "An idea nobody agreed, duplicate requests, payroll or overtime items to confirm, a ranking that changed after cleaning, and six sensitive details."),
          (3, "The habit", "Copilot drafts. You check. Authorized HR staff decide.")],
         "Tomorrow: built-in agents, your own HR agent, three Power Automate demos, and how to map an HR workflow.",
-        n=N(say="Look at what you made today. (Read the three cards.) Tomorrow we build tools that other people can use, and we look at whole HR processes, not single tasks.")))
+        n=N(say="Look at what you made today. (Read the three cards.) Tomorrow we build tools that other people can use, and we look at whole HR processes, not single tasks.", do="(If time allows, go on to the extra: Copilot Notebooks. If not, go to the last slide.)")))
+    # Extra · Copilot Notebooks (moved from Day 1 Block 3, 14 Dec 2026, Aya: Day 1 covered Word only). Run it only if time allows.
+    s.append(story("c9story", "c9", "Extra · Copilot Notebooks", "Wednesday 11 November, 15:00",
+        "Every week Personnel gets the same questions: carry-over, start times, how to ask for training. Each time, Fatma opens three policies and starts from zero.",
+        "Same questions, <span class=\"hl\">same three files.</span>", "Build a Copilot Notebook from the policies, then use it to answer real questions and check every answer.",
+        n=N(time="15:00-16:05, if time allows", say="We have time for one extra. (Read the story.) Same questions, same three files, every week. Each of you builds a notebook, and then uses it to answer real questions.",
+            more=["This block is optional. If time is short, skip to the last slide. The steps are on the Day 2 lab page, so people can do it on their own later."])))
+    s.append(term("c9t1", "c9", "Extra · the idea", "Your files and your rules, <span class=\"hl\">in one place.</span>", "Copilot Notebook",
+        "A workspace in Copilot that keeps your files, your instructions and your chats together. It answers only from the files you add, not from the web.",
+        "Three policies open in three windows, every week.", "One notebook with the three policies and your rules for answering.", "Set it up once. Check every answer.",
+        n=N(time="2 min", say="A notebook is like a shared folder that can answer questions. You choose the files. You write the rules for how it answers. Everything stays together for next week.")))
+    s.append(cards3("c9fu", "c9", "Extra · three parts", "Three parts <span class=\"hl\">of every notebook.</span>",
+        [("References", "The files", "The policies it may answer from. Nothing else: no web, no other files.", ""),
+         ("Instructions", "The rules", "How it answers: name the file and section, never guess, say when it does not know.", ""),
+         ("Chats", "The questions", "Every question you ask stays in the notebook, so the next answer starts from the same files.", "")],
+        "The instructions are your prompt checklist, written once.",
+        n=N(time="2 min", say="(Point to each card.) References, instructions, chats. Look at the instructions: it is the checklist from yesterday, saved so you never type it again.")))
+    s.append(live("c9live1", "c9", "d13", "A notebook <span class=\"hl\">in four steps.</span>",
+        "Notebooks, a new notebook, three policies, the instruction, then one test question.", "The file and the section in the answer, and whether the number matches.",
+        n=N(time="5 min, live", say="(Build it on screen, step by step.) Notice the instruction goes into the notebook, not into one chat. (Ask the test question.) "
+                "It says fifteen days and names section 4. Now my part: (open the leave policy at section 4) and check.")))
+    s.append(task("c9task", "c9", "t13", n=N(say="Your turn. Build your own notebook with the same three policies and the instruction from the prompt sheet. Then test it with one question for each file. "
+                                                 "Twenty-two minutes. The steps are on the Day 2 lab page. (Start the timer.)",
+                                             more=["If Notebooks is not on someone's account, they use Copilot Chat with the three files attached and the instruction as the first message."])))
+    s.append(check("c9chk", "c9", "Your notebook gives a number but names <b>no file or section</b>. What do you do?",
+        [("Trust it: the notebook only uses your files", 0, "Only your files, but it can still pick the wrong line."),
+         ("Ask for the file and section, then open it", 1, "Right. The source decides, not the answer."),
+         ("Delete the notebook and start again", 0, "The notebook is fine. The answer needs a check.")],
+        n=N(say="Quick check. (Tap after hands.) Your own files can still give a wrong answer if nobody opens them.")))
+    s.append(task("c9task2", "c9", "t14", n=N(say="Now use it. Three employees asked questions this week, and one more question is not in any file. "
+                                                  "Ask your notebook, check every answer, then draft one reply. Twenty minutes. (Start the timer.)",
+                                              more=["The Ramadan question is the test: a good notebook says the files do not answer it."])))
+    s.append(check("c9chk2", "c9", "An employee asks about <b>Ramadan hours</b>. The notebook says the files do not cover it. What do you reply?",
+        [("Last year's hours; they are probably the same", 0, "That is a guess, and HR cannot send guesses."),
+         ("Ask Copilot again without the notebook", 0, "Without the files, it will guess from the web."),
+         ("Personnel will confirm, and when", 1, "Right. Saying you do not know yet is a correct answer.")],
+        n=N(say="One more. (Tap after hands.) The notebook did its job when it said it did not know.")))
+    s.append(rule("c9deb", "c9", "Extra · debrief", "One place for the files. <span class=\"hl\">One habit for every answer.</span>",
+        "Name the file and section. Open it. Check the number. Say when you do not know.",
+        n=N(time="7 min", do="(Ask two people to read one answer aloud, with the file and section it named.)", expect="Most answers name the file; some miss the section.",
+            say="You built it once, and it will answer the same way next week. The checking is still yours. That is all for today.")))
     return s
 
 # ------------------------------------------------------------------ Day 3 · HR Agents and an Introduction to Power Automate
@@ -947,10 +948,10 @@ def day3():
                 "(Read the three cards.) Please keep the habit. It matters more than any tool.")))
     return s
 
-TOPICS = {1: {"open": "Opening", "b1": "Block 1 · How generative AI and Copilot work", "b2": "Block 2 · Writing a clear prompt", "b3": "Block 3 · Copilot Notebooks: your policies in one place", "b4": "Block 4 · Copilot in Word, then Outlook", "b5": "Prompt Bank and wrap", "close": "Close"},
+TOPICS = {1: {"open": "Opening", "b1": "Block 1 · How generative AI and Copilot work", "b2": "Block 2 · Writing a clear prompt", "b4": "Block 3 · Copilot in Word, then Outlook", "b5": "Prompt Bank and wrap", "close": "Close"},
           2: {"open": "Opening", "c0": "Callback quiz", "c2": "Block 1 · Before and after the meeting", "c3": "Block 2 · Follow-ups and reminders",
               "c4": "Block 3 · Excel: figures you can check", "c5": "Block 4 · Microsoft Forms: find the training needs", "c6": "Block 5 · PowerPoint: present what you found",
-              "c1": "Block 6 · Protecting employee data", "c8": "Which app for which job", "close": "Close"},
+              "c1": "Block 6 · Protecting employee data", "c8": "Which app for which job", "c9": "Extra · Copilot Notebooks: your policies in one place", "close": "Close"},
           3: {"open": "Opening", "e0": "Callback quiz", "e1": "Block 1 · Scheduled prompts and built-in agents", "e2": "Block 2 · Build your own agent", "e3": "Block 3 · Power Automate: when to automate",
               "e4": "Block 4 · From one task to a workflow", "e5": "Copilot, agent or flow?", "e6": "Share-outs", "e7": "Post-MAP and survey", "close": "Close"}}
 DAYFN = {1: day1, 2: day2, 3: day3}

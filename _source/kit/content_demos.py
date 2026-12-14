@@ -36,7 +36,7 @@ assert len(ALL_FILES) == len(set(ALL_FILES))
 
 # What each file is for: what it is, who uses it at Mutla, and where it is used in the workshop. Lab steps and the "About this file" box use it.
 FILE_ABOUT = {
- F["leave"]: ("Mutla's approved leave policy: annual, emergency, sick and Hajj leave, and carry-over.", "Every employee; Personnel answers questions from it.", "Day 1 demos, Task 1.1 and the Block 3 notebook; the HR assistant's knowledge on Day 3."),
+ F["leave"]: ("Mutla's approved leave policy: annual, emergency, sick and Hajj leave, and carry-over.", "Every employee; Personnel answers questions from it.", "Day 1 demos and Task 1.1, the optional Notebooks extra on Day 2, and the HR assistant's knowledge on Day 3."),
  F["answer"]: ("An answer Copilot wrote to an employee's leave questions. Nobody has checked it yet.", "Personnel, before the answer is sent.", "Task 1.1: check it against the leave policy."),
  F["case"]: ("An Employee Relations case note about a phased return to work. It still has personal details in it.", "Employee Relations and Personnel.", "Task 2.12: remove the personal details before anything goes to Copilot."),
  F["oldjd"]: ("An old job description from 2019, in the old format.", "Job Evaluation, as background only.", "Background only: an example of the old style. Do not copy from it."),
@@ -47,9 +47,9 @@ FILE_ABOUT = {
  F["letters"]: ("Three experience letter requests, the HR system record for each person and the letter rules.", "Personnel and Administration.", "Extra practice: check each request against the HR system record."),
  F["v3"]: ("The allowances policy in force today, version 3.", "Compensation, and every employee who gets an allowance.", "The HR assistant's knowledge on Day 3."),
  F["v4"]: ("The new allowances policy, version 4, approved this year.", "Compensation, and every employee who gets an allowance.", "The HR assistant's knowledge on Day 3."),
- F["r360"]: (f"360 feedback for one Senior HR Officer ({D.R360_EMP}): a self-review and comments from the manager, three peers and two team members.", "The line manager and HR, before the review meeting.", "Task 1.6: summarize it in Word."),
- F["welcome"]: ("The welcome letter Personnel sent to new graduates in 2019. Long, formal and partly out of date.", "Personnel and Administration, for every new joiner.", "Task 1.7: rewrite it in Word."),
- F["thread"]: ("Thirty emails in which managers agreed the new attendance rules. Some early ideas were changed later.", "Personnel and Administration, before the staff announcement.", "Task 1.8."),
+ F["r360"]: (f"360 feedback for one Senior HR Officer ({D.R360_EMP}): a self-review and comments from the manager, three peers and two team members.", "The line manager and HR, before the review meeting.", "Task 1.4: summarize it in Word."),
+ F["welcome"]: ("The welcome letter Personnel sent to new graduates in 2019. Long, formal and partly out of date.", "Personnel and Administration, for every new joiner.", "Task 1.5: rewrite it in Word."),
+ F["thread"]: ("Thirty emails in which managers agreed the new attendance rules. Some early ideas were changed later.", "Personnel and Administration, before the staff announcement.", "Task 1.6."),
  F["transcript"]: ("The Teams transcript of a staffing meeting about the new Drilling Support section.", "The people at the meeting, and Manpower.", "Tasks 2.2 and 2.3: recap and follow up."),
  F["trackers"]: ("The Q3 HR trackers exported from the HR system: training requests, manpower and control totals.", "L&D and Manpower, before the quarterly report.", "Demo 2.5 and Task 2.5."),
  F["payroll"]: ("October and November payroll for one payroll group, and the list of approved changes for November.", "Compensation and Personnel, before the bank file is sent.", "Task 2.6, option A."),
@@ -67,10 +67,10 @@ FILE_ABOUT = {
  F["vid1"]: ("A recorded Power Automate demo with no sound (2:16): a training request goes from a form to an approval, a row in Excel and an email.", "Learning and Development and line managers.", "Demo 3.5. Watch it again after the workshop."),
  F["vid2"]: ("A recorded Power Automate demo with no sound (1:50): every Sunday, the week's training requests become a DRAFT vendor brief for L&D.", "Learning and Development.", "Demo 3.5b. Watch it again after the workshop."),
  F["vid3"]: ("A recorded Power Automate demo with no sound (1:42): a vendor quotation email is read, scored by AI and added to Excel as a row to review.", "Learning and Development.", "Demo 3.5c. Watch it again after the workshop."),
- F["attendance"]: ("The approved attendance rules: start times, core hours and permissions.", "Every employee; Personnel answers questions from it.", "The Block 3 notebook on Day 1; the HR assistant's knowledge on Day 3."),
- F["training"]: ("The training policy: how employees request and attend training.", "Learning and Development, line managers and employees.", "Day 1 Task 1.2 and the Block 3 notebook; the HR assistant's knowledge on Day 3."),
+ F["attendance"]: ("The approved attendance rules: start times, core hours and permissions.", "Every employee; Personnel answers questions from it.", "The optional Notebooks extra on Day 2 (Tasks 2.13 and 2.14), and the HR assistant's knowledge on Day 3."),
+ F["training"]: ("The training policy: how employees request and attend training.", "Learning and Development, line managers and employees.", "Day 1 Task 1.2, the optional Notebooks extra on Day 2, and the HR assistant's knowledge on Day 3."),
  F["factors"]: ("The five factors the Job Evaluation committee uses to compare jobs.", "Job Evaluation and Salary Scaling.", "Extra practice: what the committee looks at when it grades a job."),
- F["onboard"]: ("The checklist for a new joiner's first day, first week and first month.", "Personnel and Administration, and every new joiner.", "Task 1.7 (the source for the welcome letter), and Tasks 3.2 and 3.3 (the Onboarding Buddy's knowledge)."),
+ F["onboard"]: ("The checklist for a new joiner's first day, first week and first month.", "Personnel and Administration, and every new joiner.", "Task 1.5 (the source for the welcome letter), and Tasks 3.2 and 3.3 (the Onboarding Buddy's knowledge)."),
  F["itguide"]: ("Step-by-step IT setup for a new joiner: signing in, the password, the sign-in app, Outlook and Teams, and the rules.", "IT Service Desk, and every new joiner.", "Tasks 3.2 and 3.3: the Onboarding Buddy's knowledge."),
  F["faq"]: ("Answers to the questions new joiners ask in their first week: hours, parking, dress, salary day, prayer rooms, who to ask.", "Personnel and Administration, and every new joiner.", "Tasks 3.2 and 3.3: the Onboarding Buddy's knowledge."),
  F["hireguide"]: ("Mutla's hiring guide: our tone, the inclusive language rules, the competency framework and how to run a structured interview.", "Hiring managers and Personnel and Administration.", "Task 3.4 (optional): the JD and Interview Generator's knowledge."),
@@ -85,9 +85,9 @@ def about(f): return f"{f}: {FILE_ABOUT[f][0]}"
 
 # prompt sheet sections: sec -> (day, name)
 BLOCK = {1: (1, "Opener"), 2: (1, "Block 1 · How Copilot works"), 3: (1, "Block 2 · A clear prompt"),
-         4: (1, "Block 3 · Word: draft, fix, check"), 5: (1, "Block 4 · Word, then Outlook"),
+         5: (1, "Block 3 · Word, then Outlook"),
          6: (2, "Block 1 · Prepare and recap"), 7: (2, "Block 2 · Outlook follow-ups"), 8: (2, "Block 3 · Excel: check figures"),
-         9: (2, "Block 4 · Forms: training needs"), 10: (2, "Block 5 · PowerPoint"), 11: (2, "Block 6 · Protect employee data"),
+         9: (2, "Block 4 · Forms: training needs"), 10: (2, "Block 5 · PowerPoint"), 11: (2, "Block 6 · Protect employee data"), 17: (2, "Extra · Copilot Notebooks (if time allows)"),
          12: (3, "Block 1 · Built-in agents"), 13: (3, "Block 2 · Build your own agent"), 14: (3, "Block 3 · Power Automate: when to automate"),
          15: (3, "Block 4 · Map a workflow"), 16: (3, "Copilot, agent or flow?")}
 
@@ -246,61 +246,6 @@ demo("t12", day=1, skill="1.2", sec=3, title="Rewrite weak requests", tool="Copi
  hint="For each weak request ask five questions: who is it for and why, what exactly, with which facts, within which limits, and in what shape?",
  stretch=["Rewrite a third weak request, from a unit that is not yours."])
 
-NB_FILES = [F["leave"], F["attendance"], F["training"]]
-NB_INSTR = (f"You answer employees' questions about {D.COMPANY}'s HR policies. Use only the files in this notebook. For every answer, name the file and the section. "
-            "If the files do not answer the question, say so and suggest the employee asks Personnel. Never guess a number or a date. Plain English, short sentences.")
-NB_Q = [("Noura, Drilling", "I still have 22 days of annual leave. How many can I carry into next year, and by when must I use them?"),
-        ("Saad, Finance", "When the new rules start, can I come in at 6:45 and leave earlier? What hours must I be at work?"),
-        ("Mariam, HSE", "How do I ask for a training course, and who has to approve it?"),
-        ("Not in the files", "What are the working hours in Ramadan?")]
-demo("d13", day=1, skill="1.3", sec=4, title="Build a notebook in four steps", tool="Copilot Notebooks", files=NB_FILES,
- setup=["[T] m365.cloud.microsoft, then Notebooks, then New notebook. Name it Mutla HR policies (practice).",
-        "[T] Add the three policies as references, then Create.", "[T] Paste the notebook instruction into the notebook's instructions.",
-        "[T] Ask the test question. Open the leave policy at the section it names and check the number."],
- prompts=[("Notebook instruction", NB_INSTR), ("A test question", NB_Q[0][1])],
- expected=f"The answer gives {D.LEAVE['carry']} days, used by {D.LEAVE['carry_by']}, and names the leave policy, section 4.",
- say="A notebook keeps the files and the rules for answering in one place. You set it up once and use it every week.",
- point="Copilot answers only from the files you add. It names the file and the section, and you open it.",
- backup=[("h", "Typical answer"), ("p", f"You can carry over up to {D.LEAVE['carry']} days. Use them by {D.LEAVE['carry_by']}. (Leave policy, section 4.)")],
- fallback="No Notebooks on the left: attach the three files to Copilot Chat and paste the instruction first.",
- hint="Which file, which section, and does the number match?")
-
-demo("t13", day=1, skill="1.3", sec=4, title="Build your HR policy notebook", tool="Copilot Notebooks", files=NB_FILES, kind="task", hands_on=True, minutes=22, solo="on your own",
- setup=["Save the three policies to OneDrive. In m365.cloud.microsoft, select Notebooks, then New notebook.",
-        "Name it Mutla HR policies (practice). Add the three files as references, then Create.",
-        "Paste the notebook instruction into the notebook's instructions.",
-        "Test it: one question for each file. Check the file and section in every answer."],
- prompts=[("Notebook instruction", NB_INSTR)],
- expected="A notebook with three references and the instruction. Each test answer names a file and a section, and every number matches the policy.",
- say="Your own notebook, with the three policies Personnel answers from every week.",
- point="Set it up once. Check every answer against its file.",
- backup=[("h", "If Notebooks is not on your account"), ("p", "Attach the three files to Copilot Chat, paste the instruction as your first message, then ask the test questions.")],
- answer=[("h", "Check the notebook for"), ("ul", ["Three references: leave policy, attendance rules, training policy.", "The instruction is in the notebook's instructions, not only in one chat.",
-         "Every test answer names a file and a section.", "Every number matches the policy when you open it."])],
- deliverable="Your notebook, and one test answer with its file and section.",
- fallback="No Notebooks on the left: Copilot Chat with the three files attached and the instruction as the first message.",
- hint="Can't find a file under Add references? Check it is in OneDrive, or upload it in the same panel.",
- stretch=["Add the allowances policies (version 3 and version 4). Ask: will my housing allowance change in January?"])
-
-demo("t14", day=1, skill="1.4", sec=4, title="Answer three employees from your notebook", tool="Copilot Notebooks · Outlook", files=[], kind="task", hands_on=True, minutes=20, solo="on your own",
- setup=["Ask your notebook each question, one at a time. Open each file at the section named and check it.",
-        "Draft a reply to one employee in Outlook or Word with Copilot. Start with the DRAFT line."],
- prompts=NB_Q,
- expected=(f"Noura: up to {D.LEAVE['carry']} days, used by {D.LEAVE['carry_by']} (leave policy, section 4). "
-           f"Saad: from {D.ATT['start']}, start between {D.ATT['flex_from']} and {D.ATT['flex_to']}, be at work {D.ATT['core_from']} to {D.ATT['core_to']}, {D.ATT['hours']} hours a day (attendance rules). "
-           "Mariam: the steps and the approval as written in the training policy, with its section. Ramadan: the files do not say, so the notebook says it does not know."),
- say="Three real questions and one the files cannot answer. The last one is the most important test.",
- point="A good answer names its source. A good notebook says when it does not know.",
- backup=[("h", "What the notebook should say"), ("ul", [f"Noura: up to {D.LEAVE['carry']} days, used by {D.LEAVE['carry_by']}. Leave policy, section 4.",
-          f"Saad: from {D.ATT['start']}, start between {D.ATT['flex_from']} and {D.ATT['flex_to']}; at work {D.ATT['core_from']} to {D.ATT['core_to']}; {D.ATT['hours']} hours a day.",
-          "Mariam: the request steps and the approver, from the training policy, with the section.", "Ramadan: not in the files. Personnel will confirm."])],
- answer=[("h", "Accept"), ("ul", ["Every answer names a file and a section.", "Every number, time and date matches the policy.", "The Ramadan answer says the files do not cover it; nothing is guessed.",
-         "The reply starts with the DRAFT line and promises nothing the policy does not say."])],
- deliverable="Three checked answers, the Ramadan test, and one reply draft.",
- fallback="No notebook: Copilot Chat with the three files attached and the notebook instruction as the first message.",
- hint="If an answer has no file or section, ask for them. Then open the file yourself.",
- stretch=["Ask the notebook for a one-page FAQ for new joiners from the three files. Check five answers."])
-
 HSE = D.HSE_MEMO
 MEMO_DEMO = five([("Role", f"You are the Head of Learning and Development at {D.COMPANY}."), ("Context", "The memo goes to all staff."),
     ("Task", "Write a short memo about the HSE Induction e-learning."),
@@ -314,7 +259,7 @@ MEMO_TASK = five([("Role", f"You are the Head of Learning and Development at {D.
     ("Task", "Write a memo asking them to complete the 2027 training needs survey."), ("Data", TNS_FACTS),
     ("Constraints", "Use only these facts. Add no link, no name and no date. Keep every date as written."), ("Tone", "Formal and clear."),
     ("Output format", f"A subject line, the steps as numbered points, under 200 words, starting with: {D.DRAFT_LINE}")])
-demo("d15", day=1, skill="1.5", sec=5, title="Draft a memo from a prompt", tool="Word · Copilot", files=[],
+demo("d15", day=1, skill="1.3", sec=5, title="Draft a memo from a prompt", tool="Word · Copilot", files=[],
  setup=["[T] Open a blank Word document. Select Draft with Copilot. (No Copilot in Word: the same request in Copilot Chat.)",
         "[T] Paste the request. Read the memo aloud.", "[T] Check the date and the minutes against the request. Look for anything Copilot added: a link, a name, a date."],
  prompts=[("A memo from a prompt", joined(MEMO_DEMO))],
@@ -325,7 +270,7 @@ demo("d15", day=1, skill="1.5", sec=5, title="Draft a memo from a prompt", tool=
  fallback="Show the backup memo on the trainer screen.",
  hint="Did Copilot add a link, a name or a date that was not in the request?")
 
-demo("t15", day=1, skill="1.5", sec=5, title="The training needs survey memo", tool="Word · Copilot", files=[], kind="task", hands_on=True, minutes=10, solo="on your own",
+demo("t15", day=1, skill="1.3", sec=5, title="The training needs survey memo", tool="Word · Copilot", files=[], kind="task", hands_on=True, minutes=10, solo="on your own",
  setup=["Open a blank Word document. Select Draft with Copilot. (No Copilot in Word? Use Copilot Chat.)",
         "Write your own request with all five parts. Paste the facts below as your Data.",
         "Check every date in the memo against the facts. Delete anything Copilot added."],
@@ -341,7 +286,7 @@ demo("t15", day=1, skill="1.5", sec=5, title="The training needs survey memo", t
  hint="Copilot likes to add a link or a contact name. Neither is in the facts.",
  stretch=["Select one paragraph and use Rewrite: make it shorter. Check the dates did not move."])
 
-demo("d17", day=1, skill="1.6", sec=5, title="Summarize the leave policy for new joiners", tool="Word · Copilot", files=[F["leave"]],
+demo("d17", day=1, skill="1.4", sec=5, title="Summarize the leave policy for new joiners", tool="Word · Copilot", files=[F["leave"]],
  setup=["[T] Open the leave policy in Word. Copilot, then Summarize this document. (No Copilot in Word: a new chat with the file attached.)", "[T] Paste the summary request. Read the bullets aloud.",
         "[T] Check two numbers by hand against the policy: the carry-over days and the notice period."],
  prompts=[("Summary for new joiners", joined(SUM_LEAVE))],
@@ -357,7 +302,7 @@ R360Q = five([("Role", f"You are a Senior HR Officer at {D.COMPANY}."), ("Contex
     ("Task", f"Summarize the attached 360 feedback for {D.R360_EMP}."), ("Data", "Use only the attached file."),
     ("Constraints", "Group it into strengths, development areas and projects. Name who said each point, by role. Leave out anything about private life. Do not suggest a rating."),
     ("Tone", "Neutral and fair."), ("Output format", f"Three short headings with bullets, one page at most, starting with: {D.DRAFT_LINE}")])
-demo("t17", day=1, skill="1.6", sec=5, title="Summarize 360 feedback for a review", tool="Word · Copilot", files=[F["r360"]], kind="task", hands_on=True, minutes=12, solo="on your own",
+demo("t17", day=1, skill="1.4", sec=5, title="Summarize 360 feedback for a review", tool="Word · Copilot", files=[F["r360"]], kind="task", hands_on=True, minutes=12, solo="on your own",
  setup=["Open the 360 feedback file in Word. Copilot, then Summarize this document. (No Copilot in Word? Attach it to Copilot Chat.)",
         "Then ask for strengths, development areas and projects, with who said each point.",
         "Read the summary against the file. Is anything there that should not be? Is anything missing?"],
@@ -374,8 +319,8 @@ demo("t17", day=1, skill="1.6", sec=5, title="Summarize 360 feedback for a revie
  hint="Two lines in the file should not reach a review meeting. Which ones, and why?",
  stretch=["Ask Copilot: which comments disagree with each other? Check its answer in the file."])
 
-demo("d18", day=1, skill="1.7", sec=5, title="Rewrite a paragraph, keep the facts", tool="Word · Copilot", files=[],
- setup=["[T] Go back to the memo from Demo 1.5. Select the first paragraph.", "[T] Copilot, then Rewrite. Show the versions. Pick one, then Replace.",
+demo("d18", day=1, skill="1.5", sec=5, title="Rewrite a paragraph, keep the facts", tool="Word · Copilot", files=[],
+ setup=["[T] Go back to the memo from Demo 1.3. Select the first paragraph.", "[T] Copilot, then Rewrite. Show the versions. Pick one, then Replace.",
         "[T] Read the date and the minutes again. Did they change?"],
  prompts=[("A rewrite with a rule", "Rewrite this paragraph for new joiners: shorter and warmer. Keep the date and the time exactly as written.")],
  expected=f"A shorter, warmer paragraph with the same date ({HSE['due']}) and the same {HSE['minutes']} minutes.",
@@ -385,7 +330,7 @@ demo("d18", day=1, skill="1.7", sec=5, title="Rewrite a paragraph, keep the fact
  fallback="No Copilot in Word: paste the paragraph into Copilot Chat with the same request.",
  hint="Compare the numbers before and after.")
 
-demo("t18", day=1, skill="1.7", sec=5, title="Rewrite the 2019 welcome letter", tool="Word · Copilot", files=[F["welcome"], F["onboard"]], kind="task", hands_on=True, minutes=12, solo="on your own",
+demo("t18", day=1, skill="1.5", sec=5, title="Rewrite the 2019 welcome letter", tool="Word · Copilot", files=[F["welcome"], F["onboard"]], kind="task", hands_on=True, minutes=12, solo="on your own",
  setup=["Open the 2019 letter in Word. Select one paragraph at a time, then Copilot, Rewrite. (No Copilot in Word? Paste each paragraph into Copilot Chat.)",
         "Make it warm, short and clear for a new graduate. The first day goes in a short list.",
         "Check every time, place and document against the onboarding checklist. Where the letter is out of date, the checklist wins."],
@@ -401,7 +346,7 @@ demo("t18", day=1, skill="1.7", sec=5, title="Rewrite the 2019 welcome letter", 
  hint="Rewrite keeps the old facts. Read the checklist's section 2 and section 4.",
  stretch=["Ask Copilot for a version for field site staff. Check the time and place against the checklist."])
 
-demo("d16", day=1, skill="1.8", sec=5, title="Turn the tone dial, keep the facts", tool="Copilot Chat · Outlook", files=[F["leave"]],
+demo("d16", day=1, skill="1.6", sec=5, title="Turn the tone dial, keep the facts", tool="Copilot Chat · Outlook", files=[F["leave"]],
  setup=["[T] Go back to the chat from Demo 1.2, with the carry-over reminder.", "[T] Paste the tone request. Read both versions aloud.",
         "[T] Point to the number and the date in each version: they did not change.", "[T] Where the account allows it, open a new email in Outlook and use Draft with Copilot (the Copilot button) with the same request."],
  prompts=[("Two more readers", joined(TONE))],
@@ -413,7 +358,7 @@ demo("d16", day=1, skill="1.8", sec=5, title="Turn the tone dial, keep the facts
  fallback="Show the backup versions on the trainer screen.",
  hint="Find the number and the date in every version.")
 
-demo("t16", day=1, skill="1.8", sec=5, title="Announce and reply in Outlook", tool="Copilot Chat · Outlook", files=[F["thread"]], kind="task", hands_on=True, minutes=17, solo="on your own",
+demo("t16", day=1, skill="1.6", sec=5, title="Announce and reply in Outlook", tool="Copilot Chat · Outlook", files=[F["thread"]], kind="task", hands_on=True, minutes=17, solo="on your own",
  setup=[f"Attach {F['thread']} to a new chat, or open the thread in Outlook with Copilot.", "Run the decisions request below. Find the approved start date.",
         "Write your own checklist request for the staff announcement. Then ask for a version for line managers and a three-line version for senior leadership. The facts stay the same.",
         "Write a reply to Mubarak's request in message 29. Do not promise an exception.", "Check every date and time by hand against message 24."],
@@ -896,6 +841,64 @@ demo("t211", day=2, skill="2.11", sec=10, title="Fix a messy deck, or build your
  fallback="Without Copilot in PowerPoint: A, paste the fix list from Copilot Chat and edit by hand. B, ask Copilot Chat for the outline first.",
  hint="A: which slides say the same thing? B: which question is not decided yet?",
  stretch=[f"Turn the onboarding checklist ({F['onboard']}) into a five-slide welcome deck for new joiners."])
+
+# ===================================================================== DAY 2 · Extra (optional): Copilot Notebooks
+# Moved from Day 1 Block 3 on 14 Dec 2026 (Aya, cohort 2): Day 1 covered Word only. Keys d13, t13, t14 did not change.
+NB_FILES = [F["leave"], F["attendance"], F["training"]]
+NB_INSTR = (f"You answer employees' questions about {D.COMPANY}'s HR policies. Use only the files in this notebook. For every answer, name the file and the section. "
+            "If the files do not answer the question, say so and suggest the employee asks Personnel. Never guess a number or a date. Plain English, short sentences.")
+NB_Q = [("Noura, Drilling", "I still have 22 days of annual leave. How many can I carry into next year, and by when must I use them?"),
+        ("Saad, Finance", "When the new rules start, can I come in at 6:45 and leave earlier? What hours must I be at work?"),
+        ("Mariam, HSE", "How do I ask for a training course, and who has to approve it?"),
+        ("Not in the files", "What are the working hours in Ramadan?")]
+demo("d13", day=2, skill="2.13", sec=17, title="Build a notebook in four steps", tool="Copilot Notebooks", files=NB_FILES,
+ setup=["[T] m365.cloud.microsoft, then Notebooks, then New notebook. Name it Mutla HR policies (practice).",
+        "[T] Add the three policies as references, then Create.", "[T] Paste the notebook instruction into the notebook's instructions.",
+        "[T] Ask the test question. Open the leave policy at the section it names and check the number."],
+ prompts=[("Notebook instruction", NB_INSTR), ("A test question", NB_Q[0][1])],
+ expected=f"The answer gives {D.LEAVE['carry']} days, used by {D.LEAVE['carry_by']}, and names the leave policy, section 4.",
+ say="A notebook keeps the files and the rules for answering in one place. You set it up once and use it every week.",
+ point="Copilot answers only from the files you add. It names the file and the section, and you open it.",
+ backup=[("h", "Typical answer"), ("p", f"You can carry over up to {D.LEAVE['carry']} days. Use them by {D.LEAVE['carry_by']}. (Leave policy, section 4.)")],
+ fallback="No Notebooks on the left: attach the three files to Copilot Chat and paste the instruction first.",
+ hint="Which file, which section, and does the number match?")
+
+demo("t13", day=2, skill="2.13", sec=17, title="Build your HR policy notebook", tool="Copilot Notebooks", files=NB_FILES, kind="task", hands_on=True, minutes=22, solo="on your own",
+ setup=["Save the three policies to OneDrive. In m365.cloud.microsoft, select Notebooks, then New notebook.",
+        "Name it Mutla HR policies (practice). Add the three files as references, then Create.",
+        "Paste the notebook instruction into the notebook's instructions.",
+        "Test it: one question for each file. Check the file and section in every answer."],
+ prompts=[("Notebook instruction", NB_INSTR)],
+ expected="A notebook with three references and the instruction. Each test answer names a file and a section, and every number matches the policy.",
+ say="Your own notebook, with the three policies Personnel answers from every week.",
+ point="Set it up once. Check every answer against its file.",
+ backup=[("h", "If Notebooks is not on your account"), ("p", "Attach the three files to Copilot Chat, paste the instruction as your first message, then ask the test questions.")],
+ answer=[("h", "Check the notebook for"), ("ul", ["Three references: leave policy, attendance rules, training policy.", "The instruction is in the notebook's instructions, not only in one chat.",
+         "Every test answer names a file and a section.", "Every number matches the policy when you open it."])],
+ deliverable="Your notebook, and one test answer with its file and section.",
+ fallback="No Notebooks on the left: Copilot Chat with the three files attached and the instruction as the first message.",
+ hint="Can't find a file under Add references? Check it is in OneDrive, or upload it in the same panel.",
+ stretch=["Add the allowances policies (version 3 and version 4). Ask: will my housing allowance change in January?"])
+
+demo("t14", day=2, skill="2.14", sec=17, title="Answer three employees from your notebook", tool="Copilot Notebooks · Outlook", files=[], kind="task", hands_on=True, minutes=20, solo="on your own",
+ setup=["Ask your notebook each question, one at a time. Open each file at the section named and check it.",
+        f"Then ask: {NB_Q[3][1]}",
+        "Draft a reply to one employee in Outlook or Word with Copilot. Start with the DRAFT line."],
+ prompts=NB_Q[:3],
+ expected=(f"Noura: up to {D.LEAVE['carry']} days, used by {D.LEAVE['carry_by']} (leave policy, section 4). "
+           f"Saad: from {D.ATT['start']}, start between {D.ATT['flex_from']} and {D.ATT['flex_to']}, be at work {D.ATT['core_from']} to {D.ATT['core_to']}, {D.ATT['hours']} hours a day (attendance rules). "
+           "Mariam: the steps and the approval as written in the training policy, with its section. Ramadan: the files do not say, so the notebook says it does not know."),
+ say="Three real questions and one the files cannot answer. The last one is the most important test.",
+ point="A good answer names its source. A good notebook says when it does not know.",
+ backup=[("h", "What the notebook should say"), ("ul", [f"Noura: up to {D.LEAVE['carry']} days, used by {D.LEAVE['carry_by']}. Leave policy, section 4.",
+          f"Saad: from {D.ATT['start']}, start between {D.ATT['flex_from']} and {D.ATT['flex_to']}; at work {D.ATT['core_from']} to {D.ATT['core_to']}; {D.ATT['hours']} hours a day.",
+          "Mariam: the request steps and the approver, from the training policy, with the section.", "Ramadan: not in the files. Personnel will confirm."])],
+ answer=[("h", "Accept"), ("ul", ["Every answer names a file and a section.", "Every number, time and date matches the policy.", "The Ramadan answer says the files do not cover it; nothing is guessed.",
+         "The reply starts with the DRAFT line and promises nothing the policy does not say."])],
+ deliverable="Three checked answers, the Ramadan test, and one reply draft.",
+ fallback="No notebook: Copilot Chat with the three files attached and the notebook instruction as the first message.",
+ hint="If an answer has no file or section, ask for them. Then open the file yourself.",
+ stretch=["Ask the notebook for a one-page FAQ for new joiners from the three files. Check five answers."])
 
 # ===================================================================== DAY 3 · HR Agents and an Introduction to Power Automate
 AGENT = five([["Role", f"You are {D.AGENT_NAME}, an assistant for {D.COMPANY} employees."],

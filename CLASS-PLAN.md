@@ -16,10 +16,9 @@ Ask clearly. Check everything. People decide.
 | 10:30-10:45 | Break |  |
 | 10:45-11:35 | Block 2 · Writing a clear prompt | The prompt checklist: five parts · Task 1.2 |
 | 11:35-12:15 | Lunch and Dhuhr prayer |  |
-| 12:15-13:20 | Block 3 · Copilot Notebooks: your policies in one place | Build a notebook from three policies, then answer three employees from it · Tasks 1.3 and 1.4 |
+| 12:15-13:20 | Block 3 · Copilot in Word, then Outlook | Draft a memo, summarize 360 feedback, rewrite a welcome letter, then one message for three readers · Tasks 1.3 to 1.6 |
 | 13:20-13:35 | Break |  |
-| 13:35-14:40 | Block 4 · Copilot in Word, then Outlook | Draft a memo, summarize 360 feedback, rewrite a welcome letter, then one message for three readers · Tasks 1.5 to 1.8 |
-| 14:40-15:00 | Prompt Bank and wrap | Save two requests, and where Copilot sits |
+| 13:35-13:55 | Prompt Bank and wrap | Save two requests, and where Copilot sits |
 
 **Tasks**
 
@@ -27,12 +26,10 @@ Ask clearly. Check everything. People decide.
 | --- | --- | --- | --- | --- | --- |
 | Task 1.1 | Spot the confident mistakes | 10 | in pairs | mutla-leave-policy-2026.docx, mutla-copilot-leave-answer.docx | Check every number against the approved source before it reaches an employee. |
 | Task 1.2 | Rewrite weak requests | 14 | on your own, then swap | mutla-leave-policy-2026.docx, mutla-allowances-policy-v4.docx, mutla-training-policy-2026.docx | Five parts: context, task, data, constraints, format. |
-| Task 1.3 | Build your HR policy notebook | 22 | on your own | mutla-leave-policy-2026.docx, mutla-attendance-rules-2026.docx, mutla-training-policy-2026.docx | Set it up once. Check every answer against its file. |
-| Task 1.4 | Answer three employees from your notebook | 20 | on your own |  | A good answer names its source. A good notebook says when it does not know. |
-| Task 1.5 | The training needs survey memo | 10 | on your own |  | Every fact in the memo comes from your request. Anything else gets deleted. |
-| Task 1.6 | Summarize 360 feedback for a review | 12 | on your own | mutla-360-feedback-emp-4127.docx | Each point says who said it. Private life and ratings stay out. |
-| Task 1.7 | Rewrite the 2019 welcome letter | 12 | on your own | mutla-welcome-letter-2019.docx, mutla-onboarding-checklist-2026.docx | Rewrite the words. The checklist decides the facts. |
-| Task 1.8 | Announce and reply in Outlook | 17 | on your own | mutla-email-thread-attendance.docx | Change the tone for each reader. Keep every date and rule. |
+| Task 1.3 | The training needs survey memo | 10 | on your own |  | Every fact in the memo comes from your request. Anything else gets deleted. |
+| Task 1.4 | Summarize 360 feedback for a review | 12 | on your own | mutla-360-feedback-emp-4127.docx | Each point says who said it. Private life and ratings stay out. |
+| Task 1.5 | Rewrite the 2019 welcome letter | 12 | on your own | mutla-welcome-letter-2019.docx, mutla-onboarding-checklist-2026.docx | Rewrite the words. The checklist decides the facts. |
+| Task 1.6 | Announce and reply in Outlook | 17 | on your own | mutla-email-thread-attendance.docx | Change the tone for each reader. Keep every date and rule. |
 
 ## Day 2: Meetings, Reporting and Presentations
 
@@ -51,6 +48,7 @@ Clear meetings, checked figures, safe data.
 | 13:35-14:20 | Block 5 · PowerPoint: present what you found | From a prompt, from your findings, fix a messy deck · Tasks 2.10 and 2.11 |
 | 14:20-14:50 | Block 6 · Protecting employee data | Green, amber, red; redact, then ask · Task 2.12 |
 | 14:50-15:00 | Which app for which job, and wrap | Outlook, Teams, Excel, Forms, PowerPoint |
+| 15:00-16:05 | Extra · Copilot Notebooks: your policies in one place | If time allows. Build a notebook from three policies, then answer three employees from it · Tasks 2.13 and 2.14 |
 
 **Tasks**
 
@@ -67,6 +65,8 @@ Clear meetings, checked figures, safe data.
 | Task 2.9 | Analyze the 2027 responses | 15 | in pairs | mutla-training-needs-responses-2027.xlsx | Clean, then count. Personal comments never travel. |
 | Task 2.10 | From a prompt, then from your findings | 12 | on your own | mutla-training-needs-responses-2027.xlsx | Every number on a slide matches the findings. |
 | Task 2.11 | Fix a messy deck, or build your own | 18 | on your own | mutla-q3-hr-update-messy.pptx, mutla-case-je-reevaluation-request.docx, mutla-case-compensation-allowance-update.docx, mutla-case-manpower-new-section.docx, mutla-case-personnel-attendance-change.docx, mutla-case-ld-training-requests.docx | Fix in rounds. Check every number after each round. |
+| Task 2.13 | Build your HR policy notebook | 22 | on your own | mutla-leave-policy-2026.docx, mutla-attendance-rules-2026.docx, mutla-training-policy-2026.docx | Set it up once. Check every answer against its file. |
+| Task 2.14 | Answer three employees from your notebook | 20 | on your own |  | A good answer names its source. A good notebook says when it does not know. |
 | Task 2.12 | Redact a case note | 11 | on your own | mutla-case-note-unredacted.docx | Replace names with roles. Remove IDs, numbers, salaries and medical details. |
 
 ## Day 3: HR Agents, Workflows and an Introduction to Power Automate

@@ -106,12 +106,9 @@
 "Block 2 · Writing a clear prompt",
 "The prompt checklist: five parts · Task 1.2",
 "12:15-13:20",
-"Block 3 · Copilot Notebooks: your policies in one place",
-"Build a notebook from three policies, then answer three employees from it · Tasks 1.3 and 1.4",
-"13:35-14:40",
-"Block 4 · Copilot in Word, then Outlook",
-"Draft a memo, summarize 360 feedback, rewrite a welcome letter, then one message for three readers · Tasks 1.5 to 1.8",
-"14:40-15:00",
+"Block 3 · Copilot in Word, then Outlook",
+"Draft a memo, summarize 360 feedback, rewrite a welcome letter, then one message for three readers · Tasks 1.3 to 1.6",
+"13:35-13:55",
 "Prompt Bank and wrap",
 "Save two requests, and where Copilot sits"
 ],
@@ -573,7 +570,6 @@
 "Where we are",
 "AI",
 "Prompt",
-"Notebook",
 "Word, Outlook",
 "Save"
 ]
@@ -853,7 +849,6 @@
 "Where we are",
 "AI",
 "Prompt",
-"Notebook",
 "Word, Outlook",
 "Save"
 ]
@@ -873,16 +868,16 @@
 },
 {
 "n": 41,
-"id": "b3story",
+"id": "b4story",
 "kind": "story",
-"title": "Block 3 · Copilot Notebooks",
-"topic": "b3",
+"title": "Block 3 · Copilot in Word",
+"topic": "b4",
 "kit": [
-"Block 3 · Copilot Notebooks",
-"Wednesday 11 November, 12:15",
-"Every week Personnel gets the same questions: carry-over, start times, how to ask for training. Each time, Fatma opens three policies and starts from zero.",
-"Same questions, same three files.",
-"Build a Copilot Notebook from the policies, then use it to answer real questions and check every answer.",
+"Block 3 · Copilot in Word",
+"Thursday 12 November, 12:15",
+"Three jobs land on the same afternoon: a memo to every line manager about the training needs survey, a 360 summary for a review meeting, and a welcome letter for new graduates that still sounds like 2019.",
+"Three jobs, one app.",
+"Draft, summarize and rewrite with Copilot in Word, and check every fact before it leaves you.",
 "03"
 ],
 "chrome": [
@@ -892,244 +887,12 @@
 },
 {
 "n": 42,
-"id": "b3t1",
-"kind": "term",
-"title": "Your files and your rules, in one place.",
-"topic": "b3",
-"kit": [
-"Block 3 · the idea",
-"Your files and your rules, in one place.",
-"Copilot Notebook",
-"A workspace in Copilot that keeps your files, your instructions and your chats together. It answers only from the files you add, not from the web.",
-"Three policies open in three windows, every week.",
-"One notebook with the three policies and your rules for answering.",
-"Set it up once. Check every answer."
-],
-"chrome": [
-"The idea"
-]
-},
-{
-"n": 43,
-"id": "b3fu",
-"kind": "cards",
-"title": "Three parts of every notebook.",
-"topic": "b3",
-"kit": [
-"Block 3 · three parts",
-"Three parts of every notebook.",
-"The instructions are your prompt checklist, written once.",
-"References",
-"The files",
-"The policies it may answer from. Nothing else: no web, no other files.",
-"Instructions",
-"The rules",
-"How it answers: name the file and section, never guess, say when it does not know.",
-"Chats",
-"The questions",
-"Every question you ask stays in the notebook, so the next answer starts from the same files."
-],
-"chrome": []
-},
-{
-"n": 44,
-"id": "b3live1",
-"kind": "list",
-"title": "A notebook in four steps.",
-"topic": "b3",
-"kit": [
-"Demo 1.3 · live in Copilot Notebooks",
-"A notebook in four steps.",
-"Copilot answers only from the files you add. It names the file and the section, and you open it.",
-"What I will show: Notebooks, a new notebook, three policies, the instruction, then one test question.",
-"Watch for: The file and the section in the answer, and whether the number matches.",
-"Files: mutla-leave-policy-2026.docx, mutla-attendance-rules-2026.docx, mutla-training-policy-2026.docx"
-],
-"chrome": []
-},
-{
-"n": 45,
-"id": "b3task",
-"kind": "task",
-"title": "Your turn 1.3",
-"topic": "b3",
-"kit": [
-"Task 1.3",
-"on your own",
-"Copilot Notebooks",
-"Can't find a file under Add references? Check it is in OneDrive, or upload it in the same panel.",
-"Add the allowances policies (version 3 and version 4). Ask: will my housing allowance change in January?",
-"mutla-leave-policy-2026.docx",
-"mutla-attendance-rules-2026.docx",
-"mutla-training-policy-2026.docx",
-"Save the three policies to OneDrive. In m365.cloud.microsoft, select Notebooks, then New notebook.",
-"Name it Mutla HR policies (practice). Add the three files as references, then Create.",
-"Paste the notebook instruction into the notebook's instructions.",
-"Test it: one question for each file. Check the file and section in every answer.",
-"Notebook instruction",
-"You answer employees' questions about Mutla Oil Company's HR policies. Use only the files in this notebook. For every answer, name the file and the section. If the files do not answer the question, say so and suggest the employee asks Personnel. Never guess a number or a date. Plain English, short sentences.",
-"Copilot slow, or a daily limit reached? Continue from the backup on the screen.",
-"Your turn: build your HR policy notebook.",
-"Block 3 · Copilot Notebooks: your policies in one place"
-],
-"chrome": [
-"Your turn",
-"Finished early?",
-"What to look for",
-"Weak prompt",
-"Your rewrite",
-"points",
-"+1 min",
-"Reset",
-"Your time",
-"min",
-"Time",
-"Copy",
-"copy, paste, then check",
-"is on your",
-"prompt sheet",
-"If the tool is slow, continue from the backup on the screen.",
-"Where we are",
-"AI",
-"Prompt",
-"Notebook",
-"Word, Outlook",
-"Save"
-]
-},
-{
-"n": 46,
-"id": "b3chk",
-"kind": "check",
-"title": "Quick check",
-"topic": "b3",
-"kit": [
-"Your notebook gives a number but names no file or section. What do you do?",
-"Trust it: the notebook only uses your files",
-"Ask for the file and section, then open it",
-"Delete the notebook and start again"
-],
-"chrome": [
-"Quick check",
-"A",
-"B",
-"C",
-"Correct",
-"Not quite"
-]
-},
-{
-"n": 47,
-"id": "b3task2",
-"kind": "task",
-"title": "Your turn 1.4",
-"topic": "b3",
-"kit": [
-"Task 1.4",
-"on your own",
-"Copilot Notebooks · Outlook",
-"If an answer has no file or section, ask for them. Then open the file yourself.",
-"Ask the notebook for a one-page FAQ for new joiners from the three files. Check five answers.",
-"Ask your notebook each question, one at a time. Open each file at the section named and check it.",
-"Draft a reply to one employee in Outlook or Word with Copilot. Start with the DRAFT line.",
-"Noura, Drilling",
-"I still have 22 days of annual leave. How many can I carry into next year, and by when must I use them?",
-"Saad, Finance",
-"When the new rules start, can I come in at 6:45 and leave earlier? What hours must I be at work?",
-"Mariam, HSE",
-"How do I ask for a training course, and who has to approve it?",
-"Not in the files",
-"What are the working hours in Ramadan?",
-"Copilot slow, or a daily limit reached? Continue from the backup on the screen.",
-"Your turn: answer three employees from your notebook.",
-"Block 3 · Copilot Notebooks: your policies in one place"
-],
-"chrome": [
-"Your turn",
-"Finished early?",
-"What to look for",
-"Weak prompt",
-"Your rewrite",
-"points",
-"+1 min",
-"Reset",
-"Your time",
-"min",
-"Time",
-"Copy",
-"copy, paste, then check",
-"is on your",
-"prompt sheet",
-"If the tool is slow, continue from the backup on the screen.",
-"Where we are",
-"AI",
-"Prompt",
-"Notebook",
-"Word, Outlook",
-"Save"
-]
-},
-{
-"n": 48,
-"id": "b3chk2",
-"kind": "check",
-"title": "Quick check",
-"topic": "b3",
-"kit": [
-"An employee asks about Ramadan hours. The notebook says the files do not cover it. What do you reply?",
-"Last year's hours; they are probably the same",
-"Ask Copilot again without the notebook",
-"Personnel will confirm, and when"
-],
-"chrome": [
-"Quick check",
-"A",
-"B",
-"C",
-"Correct",
-"Not quite"
-]
-},
-{
-"n": 49,
-"id": "b3deb",
-"kind": "rule",
-"title": "One place for the files. One habit for every answer.",
-"topic": "b3",
-"kit": [
-"Block 3 · debrief",
-"One place for the files. One habit for every answer.",
-"Name the file and section. Open it. Check the number. Say when you do not know."
-],
-"chrome": []
-},
-{
-"n": 50,
-"id": "b4story",
-"kind": "story",
-"title": "Block 4 · Copilot in Word",
-"topic": "b4",
-"kit": [
-"Block 4 · Copilot in Word",
-"Thursday 12 November, 13:35",
-"Three jobs land on the same afternoon: a memo to every line manager about the training needs survey, a 360 summary for a review meeting, and a welcome letter for new graduates that still sounds like 2019.",
-"Three jobs, one app.",
-"Draft, summarize and rewrite with Copilot in Word, and check every fact before it leaves you.",
-"04"
-],
-"chrome": [
-"The starting point",
-"By the end of this block:"
-]
-},
-{
-"n": 51,
 "id": "b4can",
 "kind": "cards",
 "title": "Three things Copilot does in Word.",
 "topic": "b4",
 "kit": [
-"Block 4 · three features",
+"Block 3 · three features",
 "Three things Copilot does in Word.",
 "No Copilot in Word? Do the same in Copilot Chat: type, attach or paste.",
 "Source: Microsoft Support, Welcome to Copilot in Word",
@@ -1146,13 +909,13 @@
 "chrome": []
 },
 {
-"n": 52,
+"n": 43,
 "id": "b4live1",
 "kind": "list",
 "title": "Draft from a prompt: a memo.",
 "topic": "b4",
 "kit": [
-"Demo 1.5 · live in Word · Copilot",
+"Demo 1.3 · live in Word · Copilot",
 "Draft from a prompt: a memo.",
 "Draft from a prompt: the facts in your request are the only facts.",
 "What I will show: A short memo to all staff from one request, in a blank Word document.",
@@ -1162,13 +925,13 @@
 "chrome": []
 },
 {
-"n": 53,
+"n": 44,
 "id": "b4task1",
 "kind": "task",
-"title": "Your turn 1.5",
+"title": "Your turn 1.3",
 "topic": "b4",
 "kit": [
-"Task 1.5",
+"Task 1.3",
 "on your own",
 "Word · Copilot",
 "Copilot likes to add a link or a contact name. Neither is in the facts.",
@@ -1180,7 +943,7 @@
 "The 2027 training needs survey opens on Monday 7 December 2026 and closes on Thursday 17 December 2026. It is in the HR portal, under Learning. Line managers add for each team member, one skill they need for their current job and one for the next two years, each marked needed now or later. L&D shares the 2027 training plan by Sunday 31 January 2027. Questions: Learning and Development, extension 4410.",
 "Copilot slow, or a daily limit reached? Continue from the backup on the screen.",
 "Your turn: the training needs survey memo.",
-"Block 4 · Copilot in Word, then Outlook"
+"Block 3 · Copilot in Word, then Outlook"
 ],
 "chrome": [
 "Your turn",
@@ -1202,19 +965,18 @@
 "Where we are",
 "AI",
 "Prompt",
-"Notebook",
 "Word, Outlook",
 "Save"
 ]
 },
 {
-"n": 54,
+"n": 45,
 "id": "b4live3",
 "kind": "list",
 "title": "Summarize: the leave policy.",
 "topic": "b4",
 "kit": [
-"Demo 1.6 · live in Word · Copilot",
+"Demo 1.4 · live in Word · Copilot",
 "Summarize: the leave policy.",
 "Every point gives its section. You check two numbers yourself.",
 "What I will show: Summarize this document on the leave policy, then the same summary for new joiners.",
@@ -1224,13 +986,13 @@
 "chrome": []
 },
 {
-"n": 55,
+"n": 46,
 "id": "b4task3",
 "kind": "task",
-"title": "Your turn 1.6",
+"title": "Your turn 1.4",
 "topic": "b4",
 "kit": [
-"Task 1.6",
+"Task 1.4",
 "on your own",
 "Word · Copilot",
 "Two lines in the file should not reach a review meeting. Which ones, and why?",
@@ -1241,7 +1003,7 @@
 "Read the summary against the file. Is anything there that should not be? Is anything missing?",
 "A one-page summary with three headings, each point with its reviewer.",
 "Your turn: summarize 360 feedback for a review.",
-"Block 4 · Copilot in Word, then Outlook"
+"Block 3 · Copilot in Word, then Outlook"
 ],
 "chrome": [
 "Your turn",
@@ -1259,13 +1021,12 @@
 "Where we are",
 "AI",
 "Prompt",
-"Notebook",
 "Word, Outlook",
 "Save"
 ]
 },
 {
-"n": 56,
+"n": 47,
 "id": "b4chk",
 "kind": "check",
 "title": "Quick check",
@@ -1286,29 +1047,29 @@
 ]
 },
 {
-"n": 57,
+"n": 48,
 "id": "b4live4",
 "kind": "list",
 "title": "Rewrite: new words, same facts.",
 "topic": "b4",
 "kit": [
-"Demo 1.7 · live in Word · Copilot",
+"Demo 1.5 · live in Word · Copilot",
 "Rewrite: new words, same facts.",
 "New words, same facts.",
-"What I will show: One paragraph of the memo from Demo 1.5, rewritten shorter and warmer.",
+"What I will show: One paragraph of the memo from Demo 1.3, rewritten shorter and warmer.",
 "Watch for: The date and the minutes, before and after.",
 "Files: none: the request is on the prompt sheet"
 ],
 "chrome": []
 },
 {
-"n": 58,
+"n": 49,
 "id": "b4task4",
 "kind": "task",
-"title": "Your turn 1.7",
+"title": "Your turn 1.5",
 "topic": "b4",
 "kit": [
-"Task 1.7",
+"Task 1.5",
 "on your own",
 "Word · Copilot",
 "Rewrite keeps the old facts. Read the checklist's section 2 and section 4.",
@@ -1320,7 +1081,7 @@
 "Check every time, place and document against the onboarding checklist. Where the letter is out of date, the checklist wins.",
 "A rewritten welcome letter with the first day, documents and probation from the checklist.",
 "Your turn: rewrite the 2019 welcome letter.",
-"Block 4 · Copilot in Word, then Outlook"
+"Block 3 · Copilot in Word, then Outlook"
 ],
 "chrome": [
 "Your turn",
@@ -1338,19 +1099,18 @@
 "Where we are",
 "AI",
 "Prompt",
-"Notebook",
 "Word, Outlook",
 "Save"
 ]
 },
 {
-"n": 59,
+"n": 50,
 "id": "b4t2",
 "kind": "term",
 "title": "Turn the tone dial. Keep the facts.",
 "topic": "b4",
 "kit": [
-"Block 4 · tone",
+"Block 3 · tone",
 "Turn the tone dial. Keep the facts.",
 "Tone dial",
 "The same facts written for employees, line managers or senior leadership. You name the facts that must not change.",
@@ -1363,13 +1123,13 @@
 ]
 },
 {
-"n": 60,
+"n": 51,
 "id": "b4live2",
 "kind": "list",
 "title": "One reminder, three readers.",
 "topic": "b4",
 "kit": [
-"Demo 1.8 · live in Copilot Chat · Outlook",
+"Demo 1.6 · live in Copilot Chat · Outlook",
 "One reminder, three readers.",
 "Change the tone. Keep the facts.",
 "What I will show: The carry-over reminder from Demo 1.2, rewritten for line managers and for senior leadership.",
@@ -1379,13 +1139,13 @@
 "chrome": []
 },
 {
-"n": 61,
+"n": 52,
 "id": "b4task2",
 "kind": "task",
-"title": "Your turn 1.8",
+"title": "Your turn 1.6",
 "topic": "b4",
 "kit": [
-"Task 1.8",
+"Task 1.6",
 "on your own",
 "Copilot Chat · Outlook",
 "The start date changed during the thread. The approved one is in message 24.",
@@ -1400,7 +1160,7 @@
 "I am writing the staff announcement and must not miss a decision. Summarize the attached email thread: every decision, then the open questions. Use only mutla-email-thread-attendance.docx. If a later message changed an earlier one, use the later decision and say so. Leave out personal notes that are not decisions. A table: decision, owner, date, message number. Then a list of open questions.",
 "Copilot slow, or a daily limit reached? Continue from the backup on the screen.",
 "Your turn: announce and reply in Outlook.",
-"Block 4 · Copilot in Word, then Outlook"
+"Block 3 · Copilot in Word, then Outlook"
 ],
 "chrome": [
 "Your turn",
@@ -1422,13 +1182,12 @@
 "Where we are",
 "AI",
 "Prompt",
-"Notebook",
 "Word, Outlook",
 "Save"
 ]
 },
 {
-"n": 62,
+"n": 53,
 "id": "b4chk2",
 "kind": "check",
 "title": "Quick check",
@@ -1449,7 +1208,7 @@
 ]
 },
 {
-"n": 63,
+"n": 54,
 "id": "b4chk3",
 "kind": "check",
 "title": "Quick check",
@@ -1470,20 +1229,20 @@
 ]
 },
 {
-"n": 64,
+"n": 55,
 "id": "b4deb",
 "kind": "rule",
 "title": "Change the tone, keep the rules.",
 "topic": "b4",
 "kit": [
-"Block 4 · debrief",
+"Block 3 · debrief",
 "Change the tone, keep the rules.",
 "Read each version once for tone, and once for every date, time and rule. Two readings, two different checks."
 ],
 "chrome": []
 },
 {
-"n": 65,
+"n": 56,
 "id": "b5bank",
 "kind": "list",
 "title": "A request you checked is worth saving.",
@@ -1500,7 +1259,7 @@
 "chrome": []
 },
 {
-"n": 66,
+"n": 57,
 "id": "b5go",
 "kind": "timer",
 "title": "Save two entries, then read one to a neighbor.",
@@ -1508,7 +1267,7 @@
 "kit": [
 "Prompt Bank · 8 minutes",
 "Save two entries, then read one to a neighbor.",
-"Fill two entries in mutla-prompt-bank-template.docx: your memo request and your notebook instruction. Then read one to the person next to you."
+"Fill two entries in mutla-prompt-bank-template.docx: your memo request and one more request you checked today. Then read one to the person next to you."
 ],
 "chrome": [
 "+1 min",
@@ -1519,7 +1278,7 @@
 ]
 },
 {
-"n": 67,
+"n": 58,
 "id": "b5seats",
 "kind": "list",
 "title": "One checklist, many seats.",
@@ -1536,7 +1295,7 @@
 "chrome": []
 },
 {
-"n": 68,
+"n": 59,
 "id": "b5gcse",
 "kind": "table",
 "title": "The same idea, in Microsoft's words.",
@@ -1559,7 +1318,7 @@
 "chrome": []
 },
 {
-"n": 69,
+"n": 60,
 "id": "w1",
 "kind": "wrap",
 "title": "Wrap-up",
@@ -1569,10 +1328,10 @@
 "Tomorrow: safe data first, then meetings, Outlook follow-ups, Excel, Word and PowerPoint.",
 "1",
 "You built",
-"A policy notebook with checked answers, a policy summary and one announcement for three readers.",
+"A checked memo, a 360 summary, a rewritten welcome letter and one announcement for three readers.",
 "2",
 "You found",
-"Three wrong numbers, a question the files could not answer, and a date that changed.",
+"Three wrong numbers, a rating Copilot should not suggest, and a date that changed.",
 "3",
 "The habit",
 "Copilot drafts. You check. Authorized HR staff decide."
@@ -1584,7 +1343,7 @@
 ]
 },
 {
-"n": 70,
+"n": 61,
 "id": "close1",
 "kind": "close",
 "title": "Close",
